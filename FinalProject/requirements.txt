@@ -1,0 +1,11 @@
+apache-airflow>=3.4.0
+fmi-weather-client
+kafka-python-ng
+pandas
+pandas-gbq
+google-cloud-bigquery
+google-auth
+pyarrow
+db-dtypes
+streamlit
+python-dotenv

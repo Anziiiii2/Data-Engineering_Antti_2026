@@ -1,0 +1,2727 @@
+Name,FMISID,lat,lon,start,finish
+Ahlainen Kirkonkylä,106206,61.7,21.7,1943,1946.0
+Ahlainen Lampaluoto,106115,61.6,21.5,1941,1948.0
+Akaa Kurisjärvi,106312,61.1,23.8,1941,1946.0
+Akaa Toijala,106068,61.2,23.9,1942,1949.0
+Alahärmä,105472,63.3,22.9,1924,1930.0
+Alahärmä Alaviitala,106431,63.3,22.9,1903,1944.0
+Alahärmä Kuoppala,101499,63.2,22.6,1933,1971.0
+Alahärmä Vakkuri,106443,63.3,22.7,1933,1939.0
+Alahärmä Vuoskoski,101500,63.3,22.7,1933,1981.0
+Alahärmä Yli-Eko,101498,63.2,22.7,1933,1979.0
+Alajärvi Kurejoki,105523,63.0,23.7,1927,1966.0
+Alajärvi Lippo,101524,62.8,24.0,1928,2013.0
+Alajärvi Menkijärvi,105749,63.0,23.5,1942,1957.0
+Alajärvi Möksy,105537,63.0,24.3,1942,1959.0
+Alajärvi Möksy,101533,63.1,24.3,1957,
+Alajärvi Möksy Huosianmaa,101522,63.1,24.3,1991,2008.0
+Alajärvi keskusta,101511,63.0,23.8,1966,1988.0
+Alajärwi Kirchdorf,106429,63.0,23.7,1908,1912.0
+Alastaro Hanhijoki,105668,60.9,22.8,1935,1942.0
+Alastaro Virttaa,101094,61.0,22.6,1975,1980.0
+Alatornio,106165,65.8,24.4,1948,1951.0
+Alatornio Kiviranta,105672,65.8,24.2,1908,1943.0
+Alavieska Kähtävä,101692,64.1,24.3,1933,1966.0
+Alavus Autionmäki,101507,62.6,23.6,1959,2009.0
+Alavus Kansakoulu,106301,62.7,23.2,1925,1926.0
+Alavus Kattelus,101306,62.5,23.8,1961,2005.0
+Alavus Niinimaa,101509,62.6,23.4,1948,1998.0
+Alavus Pollari,101505,62.5,23.7,1967,2009.0
+Alavus Rantatöysä,101508,62.6,23.6,1960,1980.0
+Alavus Salonkylä,101506,62.5,23.8,1965,2009.0
+Alavus Sulkavankylä,101305,62.4,23.6,1942,
+Alavus Taipale,106199,62.6,23.4,1930,1948.0
+Angelniemi Peksala,106436,60.3,23.0,1934,1936.0
+Anjalankoski,101209,60.7,26.8,1968,1996.0
+Anjalankoski Rautakorpi,101198,60.8,26.8,1958,2008.0
+Anjalankoski Sippola Haukkasuo,101201,60.9,26.9,1946,1978.0
+Anjalankoski Sippola Hirvelä,101226,60.8,27.1,1911,2008.0
+Antrea Jaakonsaari,106042,60.9,29.2,1926,1929.0
+Antrea Kirkonkylä,106204,60.9,29.2,1943,1945.0
+Anttola Pitkälahti,105515,61.6,27.6,1937,1953.0
+Anttola kk,101412,61.6,27.6,1970,1996.0
+Artjärvi Salmela,106439,60.8,26.1,1949,1958.0
+Artjärvi kk,101197,60.7,26.1,1909,2008.0
+Asikkala Iso-Äiniö,101182,61.2,25.3,1985,1990.0
+Asikkala Kurhila,105608,61.2,25.4,1935,1946.0
+Asikkala Pulkkilanharju,101185,61.3,25.5,1991,
+Asikkala Pulkkilanharju,101156,61.3,25.5,1967,2008.0
+Asikkala Urajärvi,105630,61.1,25.8,1942,1950.0
+Asikkala Urajärvi,101168,61.1,25.8,1968,2016.0
+Asikkala Vähä-Pulkkila,106225,61.3,25.6,1942,1948.0
+Asikkala Vähä-Äiniö,105538,61.3,25.4,1942,1966.0
+Asikkala maatal oppilaitos,101186,61.2,25.5,1992,2003.0
+Askainen Manna,105470,60.6,21.8,1942,1955.0
+Askola Monninkylä,105797,60.5,25.6,1922,1944.0
+Askola Vakkola,107615,60.5,25.6,1922,1923.0
+Aura,106336,60.6,22.5,1924,1926.0
+Aura Karviainen,105447,60.7,22.5,1942,1966.0
+Aura Lietsuo,101096,60.6,22.6,1978,1979.0
+Bergö,106052,63.0,21.2,1942,1952.0
+Bromarv Framnäs,105720,60.0,23.1,1925,1926.0
+Bromarv Framnäs,106529,60.0,23.0,1903,1911.0
+Bromarv Kivitok,100956,60.0,23.0,1931,1974.0
+Bromarv Kägra,105622,60.0,23.1,1924,1938.0
+Bromarv Sandö,106530,59.9,23.1,1935,1939.0
+Bromarv Wättlax,105507,59.9,22.9,1923,1951.0
+Brändö Lappo,105989,60.3,21.0,1935,1952.0
+Dragsfjärd Dalsbruk,106370,60.0,22.5,1922,1924.0
+Dragsfjärd Finnhova,105464,60.1,22.6,1950,1955.0
+Dragsfjärd Kulla,105938,60.1,22.7,1942,1949.0
+Dragsfjärd Långnäs,106339,60.1,22.5,1948,1950.0
+Dragsfjärd Skinnarvik,100943,60.1,22.4,1972,1984.0
+Dragsfjärd Söderlångvik,105830,60.0,22.4,1935,1957.0
+Eckerö Torp,100930,60.2,19.6,2008,2010.0
+Elimäki,105787,60.8,26.5,1942,1961.0
+Eno Kaltimo,101646,62.8,30.1,1981,2009.0
+Eno Kirkonkylä Eskelä,105632,62.8,30.1,1942,1963.0
+Eno Kirkonkylä Multimäki,106010,62.8,30.2,1942,1950.0
+Eno Kirkonkylä Siirtola,106040,62.8,30.2,1924,1929.0
+Eno Löytöjärvi,101647,62.6,30.3,1983,1985.0
+Eno Pamilo Luhtapohja,101639,62.8,30.4,1956,2009.0
+Eno kk,101638,62.8,30.1,1942,1974.0
+Enonkoski Hankamäki,106129,62.2,28.8,1929,1930.0
+Enonkoski Karvila,101433,62.1,28.8,1986,1987.0
+Enonkoski Simanala,105495,62.1,29.0,1925,1930.0
+Enonkoski Simanala,101446,62.1,29.0,1937,
+Enontekiö Hetta,101974,68.4,23.6,1981,2016.0
+Enontekiö Hetta,101972,68.4,23.6,1908,1972.0
+Enontekiö Kaaresuvanto,101968,68.4,22.5,1953,
+Enontekiö Kalmakaltio,108086,68.5,24.7,1960,1962.0
+Enontekiö Kalmankaltio,102021,68.5,24.7,1960,1974.0
+Enontekiö Karesuvanto,101967,68.5,22.5,1953,1980.0
+Enontekiö Kelottijärvi Iitto,102015,68.8,21.4,1976,1993.0
+Enontekiö Kelottijärvi Munnikurkkio,102018,69.0,22.1,1960,1991.0
+Enontekiö Kilpisjärvi,102014,69.1,20.8,1951,1979.0
+Enontekiö Kilpisjärvi Saana,102017,69.0,20.9,1991,
+Enontekiö Kilpisjärvi kyläkeskus,102016,69.0,20.8,1951,
+Enontekiö Näkkälä,102019,68.6,23.6,1960,
+Enontekiö Palojärvi,102020,68.6,23.3,1972,2000.0
+Enontekiö Peltovuoma,101988,68.4,24.2,1900,1965.0
+Enontekiö lentoasema,101976,68.4,23.4,1999,
+Espoo Esbogård,101006,60.2,24.6,1900,1965.0
+Espoo Kattilalaakso,104069,60.2,24.7,2011,2013.0
+Espoo Kauklahti,100978,60.2,24.6,1941,1993.0
+Espoo Kauklahti,104025,60.2,24.6,2003,2003.0
+Espoo Kivenlahti,104028,60.2,24.6,2004,2004.0
+Espoo Kytö,654910,60.1,24.7,2013,2025.0
+Espoo Laaksolahti,103995,60.2,24.7,1997,1997.0
+Espoo Lahnus,106104,60.3,24.7,1942,1945.0
+Espoo Latokaski,101000,60.2,24.6,1989,
+Espoo Leppävaara 1,104290,60.2,24.8,1993,1995.0
+Espoo Leppävaara 2,104335,60.2,24.8,1996,2004.0
+Espoo Leppävaara 3,104030,60.2,24.8,2005,2010.0
+Espoo Leppävaara Läkkisepänkuja,100691,60.2,24.8,2010,
+Espoo Lintuvaara,104032,60.2,24.8,2004,2005.0
+Espoo Lintuvaara 2,104084,60.2,24.8,2015,
+Espoo Luukki,100723,60.3,24.7,1987,
+Espoo Länsiväylä Friisilä,106949,60.2,24.7,2019,
+Espoo Mankkaa,103998,60.2,24.8,1998,1998.0
+Espoo Matinkylä,104340,60.2,24.8,1994,2022.0
+Espoo Matinkylä 2,104020,60.2,24.7,2002,2002.0
+Espoo Niittykumpu,104008,60.2,24.8,2001,2001.0
+Espoo Niittymaa,104062,60.2,24.8,2010,2010.0
+Espoo Nokkala,106261,60.2,24.7,1931,1936.0
+Espoo Nupuri,100986,60.2,24.6,1971,2011.0
+Espoo Nuuksio,852678,60.3,24.6,2014,
+Espoo Nuuksio Takala,100991,60.3,24.5,1981,1989.0
+Espoo Olari,106424,60.2,24.7,2016,2017.0
+Espoo Otaniemi,100972,60.2,24.8,1968,1979.0
+Espoo Otaniemi Kehä I,107148,60.2,24.8,2020,2021.0
+Espoo Pohjois-Tapiola,104037,60.2,24.8,2006,2006.0
+Espoo Pohjois-Tapiola 2,107399,60.2,24.8,2022,
+Espoo Sepänkylä,101005,60.2,24.7,2005,2015.0
+Espoo Småholm,105790,60.2,24.8,1925,1946.0
+Espoo Tapiola,874863,60.2,24.8,2013,
+Espoo Tapiola,104241,60.2,24.8,1985,1992.0
+Espoo Tapiola 2,104367,60.2,24.8,1996,1996.0
+Espoo Tapiola 3,103989,60.2,24.8,1999,1999.0
+Espoo Tuomarila,104052,60.2,24.7,2009,2009.0
+Espoon keskus,104047,60.2,24.7,2007,2007.0
+Eura Haveri,101092,61.0,22.2,1974,1996.0
+Eura Hinnerjoki,101063,61.0,22.0,1954,1966.0
+Eura Honkilahti Löyttylä,101074,61.0,22.1,1951,1990.0
+Eura Kauttua,101076,61.1,22.2,1925,1984.0
+Eurajoki Huhta,106194,61.2,21.9,1942,1945.0
+Eurajoki Lutta,107601,61.2,21.8,1954,1955.0
+Eurajoki Verkkokari,101057,61.2,21.6,1975,1993.0
+Evijärvi,105610,63.4,23.5,1942,1966.0
+Evijärvi Lahdenkylä,101514,63.4,23.4,1960,2006.0
+Forssa Kuhala,106562,60.8,23.6,1915,1954.0
+Forssa Linikkala,101125,60.8,23.6,1957,1967.0
+Forssa Talsola,106025,60.8,23.6,1951,1957.0
+Föglö Degerby,134252,60.0,20.4,1923,
+Föglö Jyddö,106019,60.1,20.5,1939,1949.0
+Geta Östergeta,100914,60.4,19.9,1913,2008.0
+Geta Östergeta,100922,60.4,19.9,1987,1997.0
+Haapajärvi,105922,63.8,25.3,1924,1948.0
+Haapajärvi Haapajärvenkylä,106394,63.8,25.3,1942,1943.0
+Haapajärvi Kalakangas,107614,63.7,25.2,1944,1947.0
+Haapajärvi Uusimaa,101699,63.8,25.4,1965,1983.0
+Haapajärvi Välioja Nokkous,101698,63.8,25.5,1967,2009.0
+Haapajärvi maamieskoulu,101694,63.8,25.3,1952,1986.0
+Haapavesi Karhukangas,106615,64.3,25.5,1909,1915.0
+Haapavesi Mustikkamäki,101695,64.1,25.4,1951,
+Haapavesi Piipsanneva,101707,64.1,25.6,1997,2000.0
+Haapavesi kk,101702,64.1,25.4,1942,1996.0
+Hailuoto Keskikylä,101776,65.0,24.7,1950,
+Hailuoto Kujalannurkka,104109,65.0,24.7,1995,
+Hailuoto Marjaniemi,101784,65.0,24.6,1881,
+Hailuoto Marjaniemi Luotsiaseman edusta,669769,65.0,24.6,1904,
+Hailuoto Ojakylä,105583,65.1,24.8,1922,1966.0
+Hailuoto lounaispuoli,669476,64.9,24.7,1904,
+Hakkila Järvikylä,106061,61.4,22.0,1945,1946.0
+Halikko Keravuori,106277,60.4,23.1,1928,1943.0
+Halsua Kanala Koski,101527,63.4,24.5,1961,2009.0
+Halsua Niemenkylä,105843,63.5,24.2,1922,1961.0
+Halsua Purola,101528,63.4,24.4,1958,
+Halsua kk,101532,63.5,24.2,1970,2000.0
+Hamina,105765,60.6,27.2,1942,1966.0
+Hamina Meltti/siirrettävä,107030,60.6,27.2,2018,2018.0
+Hamina Onkamaa,101224,60.7,27.4,1967,2009.0
+Hamina Pitäjänsaari,134254,60.6,27.2,1928,
+Hamina Poitsila,101222,60.6,27.1,1942,2005.0
+Hamina Raatihuoneentori/siirrettävä,104041,60.6,27.2,2007,2007.0
+Hamina Rautatienkatu/siirrettävä,104071,60.6,27.2,2012,2012.0
+Hamina Satama ratapiha,106415,60.5,27.2,2016,2023.0
+Haminan satama,104125,60.5,27.2,1989,2009.0
+Hammarland Frebbenby,107612,60.2,19.7,1955,1955.0
+Hammarland Märket,100919,60.3,19.1,1885,
+Hankasalmi,101391,62.3,26.5,1951,2010.0
+Hankasalmi Kovalanmäki,105895,62.3,26.5,1942,1951.0
+Hankasalmi Säkinmäki,106203,62.5,26.5,1932,1934.0
+Hankasalmi Säkinmäki,101389,62.5,26.5,1932,2008.0
+Hankasalmi kirkonkylä,106460,62.9,26.4,1903,1923.0
+Hanko Itälahti,103932,59.8,23.0,2015,
+Hanko Längden,654900,59.8,23.2,2013,
+Hanko Metsäkaivot,104317,59.9,23.2,1991,2006.0
+Hanko Pikku Kolalahti,134253,59.8,23.0,1887,
+Hanko Russarö,100932,59.8,22.9,1881,
+Hanko Santala,100959,59.9,23.1,1968,1996.0
+Hanko Syndalen,104318,59.9,23.2,1992,2012.0
+Hanko Tulliniemi,100946,59.8,22.9,1990,
+Hanko Tvärminne,100953,59.8,23.2,1962,
+Hanko kpki,100933,59.8,23.0,1881,1965.0
+Hanko majakka,104763,59.8,23.0,1867,1917.0
+Harjavalta Kaleva,103142,61.3,22.1,1978,
+Harjavalta Pirkkala,103143,61.3,22.1,1990,
+Harjavalta Torttila,101079,61.3,22.1,1955,2008.0
+Harjavalta Torttilan koulu 2,104221,61.3,22.1,1984,2008.0
+Harlu Läskelä,106112,61.8,31.0,1939,1940.0
+Hartola Hotila,105813,61.6,26.0,1931,1966.0
+Hartola Hotila,101343,61.5,26.0,1931,2008.0
+Hartola Kirkkola Ansio,101376,61.7,26.0,1967,1977.0
+Hartola Kirkkola Leppäkoski,101344,61.6,25.9,1967,1977.0
+Hartola Kuivajärvi,101207,61.5,26.2,1967,1999.0
+Hartola Murakka,101368,61.6,26.1,1967,1977.0
+Hartola Nokankylä,101373,61.6,26.2,1967,1977.0
+Hartola Putkijärvi,101346,61.8,25.9,1967,2008.0
+Hartola Ruskeala,101372,61.6,26.0,1967,2008.0
+Hartola Sauvuori,101369,61.6,26.2,1967,1977.0
+Hartola kk Vehkasalo,101374,61.6,26.1,1967,1977.0
+Hattula Ellilä,106503,61.0,24.4,1903,1915.0
+Hattula Lepaa,101151,61.1,24.3,1927,
+Hattula Lepaa,101132,61.1,24.3,1926,2008.0
+Hattula Leteensuo,101131,61.1,24.2,1908,2003.0
+Hattula Pelkola,106608,61.7,24.4,1903,1908.0
+Hattula Pelkola,106197,61.0,24.1,1942,1944.0
+Hauho Hahkiala,101133,61.2,24.6,1926,1991.0
+Hauho Vuolijoki,106205,61.3,24.6,1925,1926.0
+Haukipudas Martinniemi,101797,65.2,25.3,1959,1965.0
+Haukipudas kirkonkylä,106488,65.2,25.4,1902,1905.0
+Haukivuori Haukivuorenkylä,106182,62.0,27.2,1942,1945.0
+Haukivuori Haukivuori As,106409,62.0,27.2,1939,1946.0
+Haukivuori Kantala,106321,62.1,27.2,1951,1952.0
+Haukivuori Kirkonkylä,106467,62.0,27.1,1909,1932.0
+Haukivuori Nykälä,101388,62.1,27.0,1946,1993.0
+Hausjärvi Lavinto,101139,60.8,24.8,1907,2018.0
+Heinola Asemantaus,101196,61.2,26.0,1908,
+Heinola Imjärvi,106350,61.3,26.2,1943,1947.0
+Heinola Keskusta,778660,61.2,26.0,2010,2016.0
+Heinola Marjoniemi,105712,61.3,25.9,1942,1950.0
+Heinola Tiilitehtaankatu,105416,61.2,26.0,2018,
+Heinola Tommola,107392,61.2,26.0,2021,
+Heinola Vierumäki,107393,61.1,25.9,2021,
+Heinäsaari,105881,69.8,31.6,1939,1940.0
+Heinävesi Hasumäki,101428,62.4,28.7,1937,2000.0
+Heinävesi Palokki,101589,62.6,28.6,1908,
+Heinävesi Polvijärvi,106484,62.4,28.4,1937,1941.0
+Helsingin mlk Tammisto,100975,60.3,25.0,1925,1970.0
+Helsinki Eteläranta,104061,60.2,25.0,2010,2012.0
+Helsinki Eteläsatama,105406,60.2,25.0,2018,2018.0
+Helsinki Harmaja,100996,60.1,25.0,1989,
+Helsinki Helsingin majakka,101003,59.9,24.9,2003,2025.0
+Helsinki Herttoniemi,101026,60.2,25.0,1999,2005.0
+Helsinki Hämeentie,104031,60.2,25.0,2004,2014.0
+Helsinki Ilmala,100973,60.2,24.9,1911,1982.0
+Helsinki Jakomäki,104007,60.3,25.1,2001,2001.0
+Helsinki Kaisaniemi,100971,60.2,24.9,1844,
+Helsinki Kaivopuisto,132310,60.2,25.0,1904,
+Helsinki Kallio 2,100662,60.2,25.0,1999,
+Helsinki Kamppi,103997,60.2,24.9,1998,1998.0
+Helsinki Katajaluoto,100970,60.1,24.9,1953,1984.0
+Helsinki Katajanokka,104010,60.2,25.0,2000,2000.0
+Helsinki Katajanokka 2,104053,60.2,25.0,2009,
+Helsinki Kontula,104351,60.2,25.1,1982,1992.0
+Helsinki Kumpula,101004,60.2,25.0,2005,
+Helsinki Kustaa Vaasan tie,108158,60.2,25.0,2025,
+Helsinki Länsisatama 2,104067,60.1,24.9,2012,2016.0
+Helsinki Länsisatama 3,104079,60.2,24.9,2013,2014.0
+Helsinki Länsisatama 4,106948,60.2,24.9,2019,2021.0
+Helsinki Malmi,106540,60.3,25.1,1949,1958.0
+Helsinki Malmi,104019,60.3,25.0,2002,2002.0
+Helsinki Malmi 2,104068,60.2,25.0,2011,2012.0
+Helsinki Malmi lentokenttä,101009,60.3,25.0,1937,
+Helsinki Mannerheimintie,100742,60.2,24.9,2005,
+Helsinki Marjaniemi,101021,60.2,25.1,1970,1988.0
+Helsinki Mechelininkatu,106422,60.2,24.9,2016,2018.0
+Helsinki Mäkelänkatu,100762,60.2,25.0,2015,
+Helsinki Mäkelänkatu 52,104065,60.2,25.0,2011,2011.0
+Helsinki Pakila,104240,60.2,24.9,1978,1992.0
+Helsinki Paloheinä,107165,60.3,24.9,2019,
+Helsinki Pirkkola,106950,60.2,24.9,2019,2021.0
+Helsinki Punavuori,104237,60.2,24.9,1976,1992.0
+Helsinki Rautatieasema,104339,60.2,24.9,1994,1995.0
+Helsinki Rautatientori,101007,60.2,24.9,2009,2015.0
+Helsinki Runeberginkatu,103994,60.2,24.9,1997,2004.0
+Helsinki Seutula,106478,60.3,25.0,1954,1958.0
+Helsinki Suomenlinna aaltopoiju,103976,60.1,25.0,2016,
+Helsinki Sörnäinen,103977,60.2,25.0,1996,1996.0
+Helsinki Tapanila,104074,60.3,25.0,2012,
+Helsinki Tapanila 2,108069,60.3,25.0,2024,
+Helsinki Teollisuuskatu,108068,60.2,24.9,2024,
+Helsinki Tuomarinkylä,106523,60.3,25.0,1897,1897.0
+Helsinki Töölö,104239,60.2,24.9,1982,2005.0
+Helsinki Töölöntulli,104105,60.2,24.9,2006,2022.0
+Helsinki Unioninkatu,104046,60.2,25.0,2007,2007.0
+Helsinki Vallila Hauhonpuisto,100802,60.2,25.0,1976,2015.0
+Helsinki Vartiokylä Huivipolku,100803,60.2,25.1,2009,
+Helsinki Viikin koetila,101011,60.2,25.0,1958,1970.0
+Helsinki Vuosaaren satama,104089,60.2,25.2,2016,
+Helsinki Vuosaari Käärmeniementie,103943,60.2,25.2,2016,
+Helsinki Vuosaari satama,151028,60.2,25.2,2012,
+Helsinki kaupungin puutarha,107608,60.2,24.9,1922,1923.0
+Helsinki pohjoissatama,100655,60.2,25.0,1907,
+Hiitola Hiitolankylä,105671,61.2,29.7,1942,1945.0
+Hiitola Hännilä,105554,61.2,28.7,1939,1940.0
+Hiitola Vaavoja,106164,61.2,29.8,1922,1924.0
+Hiittinen,105655,59.9,22.5,1928,1966.0
+Himanka,105525,64.1,23.7,1942,1964.0
+Hirvensalmi Hämeenmäki,101375,61.7,26.6,1967,2008.0
+Hirvensalmi Kirkonkylä,106294,61.6,26.8,1939,1946.0
+Hirvensalmi Lahnaniemi,105547,61.6,27.0,1935,1966.0
+Hirvensalmi Puukonsaari,106232,61.8,26.7,1936,1937.0
+Hirvensalmi Puukonsaari,101380,61.8,26.8,1936,2008.0
+Hirvensalmi Syväsmäki,105928,61.6,27.0,1922,1929.0
+Hirvensalmi Vahvaselkä,101371,61.6,26.6,1967,1977.0
+Hollola Ala-Okeroinen,101181,60.9,25.6,1985,1997.0
+Hollola Herrala,106466,60.9,25.5,1909,1911.0
+Hollola Kansankatu siirrettävä,103814,61.0,25.5,2015,
+Hollola Korpikylä,106155,61.0,25.4,1942,1946.0
+Hollola Kuntotie,107623,61.0,25.5,2023,
+Hollola Muovitie,104096,61.0,25.5,2015,
+Hollola Okeroinen,105852,61.0,25.5,1946,1950.0
+Hollola Sairakkala,101169,61.0,25.3,1968,1972.0
+Hollola Toivola,101178,61.0,25.3,1972,2008.0
+Hollola kirkonkylä,101160,61.1,25.4,1903,2008.0
+Hongonjoki Pappila,106214,62.0,22.3,1926,1934.0
+Honkajoki Antila,101279,61.9,22.2,1935,1993.0
+Honkajoki Antila,105532,61.9,22.2,1935,1966.0
+Honkajoki Honko,105639,62.0,22.3,1942,1966.0
+Honkajoki Lauhala,101280,62.1,22.2,1961,1978.0
+Honkajoki kirkonkylä,106482,62.0,22.3,1908,1923.0
+Honkilahti Kirkonkylä,105573,61.0,22.1,1934,1951.0
+Houtskari Hyppeis,100912,60.2,21.3,1908,2008.0
+Huittinen Lauha,101089,61.2,22.6,1943,1996.0
+Huittinen Lauttakylä,101067,61.2,22.8,1894,1997.0
+Huittinen Raskala,101097,61.2,22.9,1992,2008.0
+Huittinen Sallila,101075,61.0,22.7,1961,
+Humppila Huhtaa,105841,60.9,23.4,1942,1958.0
+Humppila Koivisto,106345,60.9,23.4,1925,1932.0
+Humppila Venäjä,106151,61.0,23.3,1942,1943.0
+Hyrynsalmi Hakokylä,101818,64.7,28.7,1967,1970.0
+Hyrynsalmi Hannula,101825,64.7,28.5,1946,1989.0
+Hyrynsalmi Hoikka,101828,64.7,28.6,1991,2008.0
+Hyrynsalmi Hoikka,101819,64.7,28.7,1961,1989.0
+Hyrynsalmi Kirkonkylä,105540,64.7,28.6,1926,1954.0
+Hyrynsalmi Kytömäki,101829,64.8,28.2,1992,2009.0
+Hyrynsalmi Lietekylä,105691,64.7,28.2,1939,1942.0
+Hyrynsalmi Luvankylä,106551,64.6,28.8,1941,1944.0
+Hyrynsalmi Moisio,105978,64.6,29.1,1939,1941.0
+Hyrynsalmi Moisiovaara,101835,64.6,29.1,1968,2012.0
+Hyrynsalmi Tapanivaara,101765,64.5,29.1,1934,1974.0
+Hyrynsalmi kirkonkylä,106565,64.7,28.6,1909,1910.0
+Hyrynsalmi kk,101823,64.7,28.6,1959,1991.0
+Hyrynsalmi kk Jussila,101820,64.7,28.5,1968,1978.0
+Hyvinkää,106160,60.6,24.9,1924,1925.0
+Hyvinkää,104058,60.6,24.9,2008,2022.0
+Hyvinkää 2,104059,60.6,24.9,2008,2008.0
+Hyvinkää Hyvinkäänkylä,101130,60.6,24.8,1930,
+Hyvinkää Kruununpuisto,107166,60.6,24.9,2019,
+Hyvinkää lentokenttä,101148,60.7,24.8,1954,1974.0
+Hämeenkoski Käikälä,101170,61.1,25.2,1968,1999.0
+Hämeenkoski Palomaa,101159,61.1,25.2,1968,2008.0
+Hämeenkyrö Kyröskoski,105935,61.7,23.2,1942,1948.0
+Hämeenkyrö Kyröspohja,101309,61.6,23.2,1986,2000.0
+Hämeenkyrö Laitila,105883,61.6,23.2,1942,1945.0
+Hämeenkyrö Muotiala,105958,61.7,23.4,1935,1945.0
+Hämeenkyrö Vesajärvi,105558,61.7,22.9,1942,1966.0
+Hämeenlinna Cygnaeuksenkadun puisto,104015,61.0,24.4,2002,2003.0
+Hämeenlinna Kaivokatu,104022,61.0,24.5,2003,2011.0
+Hämeenlinna Katinen,101150,61.0,24.5,2001,
+Hämeenlinna Kotinen,101188,61.2,25.1,1987,
+Hämeenlinna Lammi Iso-Evo,101184,61.2,25.0,1988,2009.0
+Hämeenlinna Lammi Pappila,101154,61.1,25.0,1963,
+Hämeenlinna Niittykatu,103109,61.0,24.5,2011,
+Hämeenlinna Pirttikoski,101143,61.0,23.9,1939,
+Hämeenlinna Raatihuoneenkatu,104329,61.0,24.5,1997,2002.0
+Hämeenlinna Viipurintie,104261,61.0,24.5,1993,1996.0
+Ii As,105837,65.3,25.4,1934,1949.0
+Ii Etelä-Ii,107600,65.3,25.4,1937,1942.0
+Ii Yli-Olhava,101859,65.5,25.5,1936,2008.0
+Iisalmi Hernejärvi,105838,63.6,27.5,1942,1945.0
+Iisalmi Pörsämäki,105968,63.3,27.0,1948,1951.0
+Iisalmi Ruotaamäki,106308,63.5,27.0,1942,1947.0
+Iisalmi Sourunsalo,105709,63.5,27.1,1948,1966.0
+Iisalmi Sukeva,106459,64.0,27.4,1908,1913.0
+Iisalmi Ulmala,106385,63.6,27.4,1937,1938.0
+Iisalmi keskusta,101727,63.6,27.2,1893,2008.0
+Iitti Kausala,106158,60.9,26.4,1942,1945.0
+Iitti Kausala,101210,60.9,26.4,1968,2018.0
+Iitti Kausalan Paloasema,104100,60.9,26.4,2016,2017.0
+Iitti Kirkonkylä,105891,60.9,26.4,1944,1951.0
+Iitti Perheniemi Sääskjärvi,101200,60.9,26.2,1967,1993.0
+Ikaalinen Hakumäki,101312,61.8,23.1,1994,2022.0
+Ikaalinen Kauppala,105460,61.8,23.0,1942,1946.0
+Ikaalinen Kurkela,101274,61.7,22.8,1960,1995.0
+Ikaalinen Riitiala,106560,61.8,24.1,1920,1924.0
+Ikaalinen Vahojärvi,101298,61.9,23.1,1961,2015.0
+Ikaalinen Varpee,101276,61.7,22.8,1967,1988.0
+Ikaalinen kirkonkylä,106559,61.8,24.1,1896,1917.0
+Ilmajoki Hiiripelto,101491,62.8,22.6,1967,2009.0
+Ilmajoki Korpisaari,106508,62.7,22.5,1908,1943.0
+Ilmajoki Peurala,101489,62.7,22.6,1960,1989.0
+Ilmajoki Puskala,106509,62.7,22.6,1911,1917.0
+Ilmajoki Seinäjoki lentoasema,137188,62.7,22.8,2012,
+Ilomantsi Hattuvaara,106463,62.9,31.3,1934,1939.0
+Ilomantsi Huhus,105498,62.9,30.8,1942,1966.0
+Ilomantsi Käenkoski,105733,62.9,30.9,1942,1945.0
+Ilomantsi Laukkuvaara,106372,63.1,31.1,1935,1940.0
+Ilomantsi Lehtovaara,101640,62.8,31.1,1964,1974.0
+Ilomantsi Megrinkylä,106462,62.8,32.3,1934,1939.0
+Ilomantsi Mekrijärvi,101651,62.8,31.0,1999,
+Ilomantsi Naarva,105708,63.0,31.0,1942,1945.0
+Ilomantsi Ontronvaara,106464,62.6,31.5,1937,1939.0
+Ilomantsi Pahkalampi,106176,62.9,31.7,1934,1939.0
+Ilomantsi Pötsönvaara,101649,63.1,31.0,1997,2025.0
+Ilomantsi Vuottoniemi,105865,62.9,31.9,1936,1940.0
+Ilomantsi Välivaara,101645,62.9,31.2,1976,1989.0
+Ilomantsi kirkonkylä,106619,62.7,30.9,1908,1939.0
+Ilomantsi kirkonkylä Salakan talo,106620,62.7,30.9,1942,1965.0
+Ilomantsi kk,101634,62.7,30.9,1959,2002.0
+Imatra Mansikkala,103118,61.2,28.8,1998,
+Imatra Pelkola,104298,61.1,28.8,1992,1995.0
+Imatra Pelkolan tulliasema Raja,103119,61.1,28.8,1991,
+Imatra Rautionkylä,103121,61.2,28.9,1987,
+Imatra Sairaala,104269,61.2,28.8,1990,1996.0
+Imatra Siitola,101240,61.2,28.8,1902,1991.0
+Imatra Teppanala,103122,61.2,28.8,1994,
+Impilahti Haukkaselkä,108143,61.6,31.2,1929,1933.0
+Impilahti Kirkonkylä,106033,61.7,31.1,1936,1940.0
+Impilahti Kitilä,108144,61.7,31.3,1933,1934.0
+Impilahti Pitkäranta,105463,61.6,31.5,1931,1940.0
+Inari Angeli,102024,68.9,25.7,1950,2017.0
+Inari Angeli Lintupuoliselkä,102026,68.9,25.7,2008,
+Inari Ivalo,102037,68.7,27.6,1909,2007.0
+Inari Ivalo lentoasema,102033,68.6,27.4,1957,
+Inari Ivalonmatti,101996,68.4,25.9,1981,1997.0
+Inari Kaamanen,102041,69.1,27.2,1955,1988.0
+Inari Kaamanen,102047,69.1,27.3,2008,
+Inari Kiellajoki,102030,69.3,26.7,1970,1972.0
+Inari Kiilopää,102004,68.4,27.4,1967,1979.0
+Inari Kirakkajärvi,102055,69.6,28.9,2009,
+Inari Kirakkajärvi Sanilanlampi,102053,69.6,28.8,1993,2011.0
+Inari Kuttura,101999,68.4,26.5,1985,2004.0
+Inari Laanila,106501,68.3,27.3,1903,1904.0
+Inari Laanila,102002,68.4,27.4,1960,1971.0
+Inari Menesjärvi,102031,68.7,26.4,1980,1996.0
+Inari Nellim,102048,68.8,28.3,1951,1999.0
+Inari Nellim,102052,68.8,28.3,1951,
+Inari Näätämö,102056,69.7,29.1,1949,2007.0
+Inari Paadar,102027,68.8,26.2,1949,1978.0
+Inari Partakko,102038,69.2,27.9,1969,1985.0
+Inari Pikku-Säytsjärvi,102039,69.4,27.3,1969,1980.0
+Inari Raja-Jooseppi,102009,68.5,28.3,1992,2025.0
+Inari Raja-Jooseppi Kontiojärvi,102008,68.5,28.3,1960,
+Inari Repojoki,101992,68.4,25.9,1968,1979.0
+Inari Riutula,102028,68.9,26.8,1924,2003.0
+Inari Saariselkä Kaunispää,102006,68.4,27.4,1995,
+Inari Saariselkä matkailukeskus,102005,68.4,27.4,1976,
+Inari Seitalaassa,129963,69.0,27.8,2011,
+Inari Sevettijärvi,102050,69.6,28.6,1971,1978.0
+Inari Sevettijärvi,102051,69.5,28.6,1985,2009.0
+Inari Solojärvi,102029,68.9,26.8,1968,1996.0
+Inari Thule,106531,69.1,27.2,1907,1922.0
+Inari Toivoniemi,102034,69.1,27.1,1956,1996.0
+Inari Väylä,102042,69.1,27.5,1990,2025.0
+Inari kirkonkylä,102046,68.9,27.0,2003,2025.0
+Inari kk,102043,68.9,27.0,1994,1996.0
+Inkoo,106282,60.1,23.9,1922,1925.0
+Inkoo Bågaskär,100969,59.9,24.0,1954,
+Inkoo Fagervik,106492,60.0,23.8,1894,1900.0
+Inkoo Heimgård,103150,60.0,24.0,1980,2013.0
+Inkoo Jakobramsjö,108020,60.0,24.0,2023,
+Inkoo Västankvarn,106382,60.1,24.0,1922,1954.0
+Isojoki Isojoenkylä,106302,62.1,22.0,1942,1943.0
+Isojoki Kärjenkoski,101258,62.1,21.7,1942,
+Isojoki Sarviluoma,101286,62.1,22.0,1968,1996.0
+Isojoki Vanhakylä,101259,62.2,21.8,1922,2004.0
+Isojoki Vesijärvi,105638,62.1,21.7,1942,1966.0
+Isokyrö Ikola,106610,63.0,22.3,1928,1936.0
+Isokyrö kirkonkylä,106609,63.0,22.3,1921,1923.0
+Jaakkima Vaara,106315,61.5,30.2,1925,1945.0
+Jaala,105702,61.1,26.5,1922,1923.0
+Jaala Kimola,105902,61.0,26.3,1931,1941.0
+Jaala Kirkonkylä,105549,61.1,26.5,1942,1950.0
+Jaala Siikava,105435,61.1,26.5,1935,1951.0
+Jaala Uimila,105956,61.2,26.4,1942,1949.0
+Jalasjärvi Keskikylä,105962,62.5,22.7,1942,1943.0
+Jalasjärvi Koskue,101283,62.3,22.9,1942,2008.0
+Janakkala,106268,60.9,24.7,1925,1929.0
+Janakkala Kiipula,101140,60.9,24.7,1962,1973.0
+Janakkala Leppäkoski,106002,60.9,24.7,1948,1956.0
+Janakkala Tapiola,106528,60.9,24.6,1902,1903.0
+Janakkala Turenki,105864,60.9,26.7,1949,1951.0
+Janakkala Turenki,101141,60.9,24.7,1949,1991.0
+Jepua,106235,63.4,22.7,1924,1933.0
+Jepua Jungar,105721,63.4,22.7,1942,1951.0
+Joensuu Huhtilampi,101460,62.4,30.4,1956,
+Joensuu Keskijärvi,101648,62.6,30.3,1985,2008.0
+Joensuu Koskikatu 1,103148,62.6,29.8,2003,
+Joensuu Linnunlahti,101632,62.6,29.7,2008,
+Joensuu Pyhäselkä,101610,62.5,29.8,1908,
+Joensuu kaupunki,107545,62.6,29.8,1933,1956.0
+Joensuu kaupunki,106495,62.6,29.8,1895,1898.0
+Johannes Kaislahti,106170,60.6,28.7,1933,1940.0
+Jokioinen,105769,60.8,23.5,1923,1924.0
+Jokioinen Ilmala,101104,60.8,23.5,1928,
+Jokioinen Maatal.Tutk.Kesk.,106342,60.8,23.5,1961,1962.0
+Jokioinen kirkonkylä,106564,60.8,23.5,1902,1923.0
+Jomala Jomalaby,100917,60.2,20.0,1971,
+Jomala Maarianhamina lentoasema,100907,60.1,19.9,1950,
+Joroinen Häyrilä,105564,62.2,27.8,1942,1949.0
+Joroinen Järvikylä,106120,62.2,27.7,1942,1947.0
+Joroinen Kiekka,101419,62.2,27.6,1995,2008.0
+Joroinen Kotkatlahti,101406,62.2,27.9,1908,1979.0
+Joroinen Montolanmäki,101414,62.2,27.6,1979,1995.0
+Joroinen Ruokojärvi,107599,62.3,27.8,1952,1953.0
+Joroinen Tuomaala,106527,62.2,27.8,1895,1896.0
+Joutsa,105747,61.8,26.1,1958,1966.0
+Joutsa Jousa,101378,61.7,26.1,1967,1999.0
+Joutsa Leivonmäki,101394,61.9,26.1,1977,2010.0
+Joutsa Mieskonmäki Kälä,101383,61.9,26.3,1967,2008.0
+Joutsa Mieskonmäki Säynätniemi,101381,61.8,26.2,1967,2008.0
+Joutsa Pärnämäki,101379,61.8,26.4,1945,1970.0
+Joutsa Pärnämäki,105546,61.8,26.4,1945,1965.0
+Joutsa Savenaho,101367,61.9,26.1,1946,
+Joutsa Tammilahti,105603,61.8,26.0,1926,1959.0
+Joutsa Uimaniemi,101377,61.7,26.3,1967,2008.0
+Joutsa kirkonkylä,106581,61.8,26.1,1913,1954.0
+Joutsa kk,101382,61.8,26.1,1926,1977.0
+Joutseno,105643,61.1,28.5,1927,1966.0
+Joutseno Honkalahti,101239,61.1,28.5,1956,1973.0
+Joutseno Pätilä,106588,61.1,28.5,1927,1934.0
+Joutseno Pätilä,106383,61.1,28.5,1942,1943.0
+Joutseno Ravattila,105629,61.1,28.5,1936,1961.0
+Juankoski Muuruvesi Vehkasaari,101607,63.1,28.1,1937,1966.0
+Jurva kirkonkylä,101627,62.7,22.0,1937,1948.0
+Juuka Halivaara,101602,63.0,29.0,1974,1977.0
+Juuka Järvikylä,101620,63.1,29.5,1968,1996.0
+Juuka Niemelä,101609,63.2,29.2,1914,
+Juuka Nunnanlahti,106479,63.2,29.4,1908,1910.0
+Juuka Timovaara,105600,63.1,29.3,1945,1966.0
+Juupajoki Heinäjärvi,106549,61.8,24.6,1936,1941.0
+Juupajoki Hyytiälä,101317,61.8,24.3,1956,
+Juupajoki Höyde,101323,61.8,24.5,1935,1996.0
+Juupajoki Kokkila,106026,61.8,24.5,1942,1959.0
+Juupajoki Sahrajärvi,101324,61.8,24.5,1936,2008.0
+Juva Ahola,105799,61.7,27.9,1942,1945.0
+Juva Hatsola,105654,61.9,27.8,1942,1956.0
+Juva Hatsola,101405,61.9,27.8,1942,1990.0
+Juva Paatela,106150,61.9,28.0,1934,1940.0
+Juva Partala,101418,61.9,27.9,1992,
+Juva Tuhkala,105746,61.8,27.6,1939,1962.0
+Juva Vuorenmaa,107598,62.0,27.5,1935,1942.0
+Juva kirkonkylä,106555,61.9,27.9,1909,1929.0
+Juva kk Partala,101417,61.9,27.9,1991,1993.0
+Jyväskylä Hannikaisenkatu,106796,62.2,25.7,2018,
+Jyväskylä Jyskä,107401,62.2,25.8,2022,
+Jyväskylä Keljo,101361,62.2,25.7,1954,2000.0
+Jyväskylä Kortepohja,104135,62.2,25.7,1988,1999.0
+Jyväskylä Kuokkala,104267,62.2,25.8,1992,1995.0
+Jyväskylä Kypärämäki,101354,62.2,25.7,1968,1981.0
+Jyväskylä Lyseo,104131,62.2,25.7,1980,2000.0
+Jyväskylä Lyseo 2,103127,62.2,25.7,2000,2018.0
+Jyväskylä Muuratjärvi,101352,62.2,25.4,1958,
+Jyväskylä Nyrölä,106399,62.4,25.3,1928,1929.0
+Jyväskylä Palokka,104146,62.3,25.7,1990,1994.0
+Jyväskylä Palokka 2,103128,62.3,25.7,2000,2022.0
+Jyväskylä Pupuhuhta,104132,62.3,25.8,1988,2001.0
+Jyväskylä Säynätsalo 2,104338,62.1,25.8,1995,1998.0
+Jyväskylä Taulumäki,106181,62.2,25.7,1942,1944.0
+Jyväskylä Vaajakoski,104145,62.2,25.9,1988,1994.0
+Jyväskylä Vaajakoski 2,104337,62.2,25.9,1995,1999.0
+Jyväskylä keskusta,101341,62.2,25.7,1883,1981.0
+Jyväskylä lentoasema,101339,62.4,25.7,1945,
+Jyväskylä lentoasema AWOS,137208,62.4,25.7,1999,
+Jyväskylä lentoasema AWOS,137208,62.4,25.7,1999,
+Jyväskylän mlk Tikkakoski,101360,62.4,25.6,1978,1988.0
+Jämijärvi Kontti,105742,61.8,22.8,1922,1924.0
+Jämijärvi Lahden talo,100695,61.8,22.8,1928,1966.0
+Jämijärvi Peijari,106127,61.8,22.7,1922,1946.0
+Jämijärvi Pirttijärvi,101278,61.7,22.7,1965,2009.0
+Jämsä Halli Lentoasemantie,101338,61.9,24.8,1964,
+Jämsä Halli lentoasema,101315,61.9,24.8,1964,
+Jämsä Himos,101364,61.9,25.3,1994,2011.0
+Jämsä Honkola,106059,61.9,25.2,1942,1948.0
+Jämsä Juokslahti,107596,61.9,25.3,1955,1956.0
+Jämsä Kaipola,107597,61.8,25.2,1955,1956.0
+Jämsä Lääkäritalo,104113,61.9,25.2,1978,2020.0
+Jämsä Seppola,101349,61.9,25.2,1909,1993.0
+Jämsä Seppolantie,103129,61.9,25.2,2013,2024.0
+Jämsä Taidetalo,104265,61.9,25.2,1978,2002.0
+Jämsä Yläaste,104026,61.9,25.2,2003,2011.0
+Jämsän maatalous- Ja puutarhaoppilaitos,101366,61.9,25.2,2001,2002.0
+Jämsänkoski,101340,61.9,25.1,1955,1966.0
+Jäppilä Peräselkä,106183,62.4,27.3,1941,1947.0
+Järvenpää,101016,60.5,25.1,1959,1963.0
+Järvenpää,104038,60.5,25.1,2006,2006.0
+Järvenpää Helsingintie,107400,60.5,25.1,2022,2023.0
+Järvenpää Helsingintie,103154,60.5,25.1,2012,2016.0
+Järvenpää Sorto,103786,60.5,25.1,2015,
+Jääski Hämälälä,106023,61.1,28.9,1931,1940.0
+Jääski Kostiala,106403,61.1,28.9,1942,1944.0
+Jääski Rouhiala,105999,61.1,28.9,1928,1935.0
+Kaarina Kaarina,100823,60.4,22.4,2004,
+Kaarina Yltöinen,100934,60.4,22.6,1927,
+Kaarinan keskusta,103993,60.4,22.4,1999,2002.0
+Kaavi Hirvisaari,106163,63.1,28.4,1925,1926.0
+Kaavi Kaavinkylä,106238,63.0,28.5,1942,1946.0
+Kaavi Maarianvaara Peltola,105917,62.9,28.9,1936,1953.0
+Kaavi Maarianvaara Pietarila,105925,62.8,28.9,1942,1945.0
+Kaavi Sivakkavaara,101624,63.0,29.0,1977,2006.0
+Kaavi kirkonkylä,106510,63.0,28.5,1908,1956.0
+Kajaani Keskusta,778656,64.2,27.7,2008,2018.0
+Kajaani Kuluntalahti,106298,64.2,27.9,1923,1924.0
+Kajaani Paltaniemi,101742,64.3,27.6,2000,
+Kajaani Petäisenniska,126736,64.2,27.8,2010,
+Kajaani Pöllyvaara,104127,64.2,27.7,1991,1997.0
+Kajaani Seminaari,106578,64.2,27.8,1925,1926.0
+Kajaani kpki,101731,64.2,27.7,1886,1975.0
+Kajaani lentoasema,101725,64.3,27.7,1956,
+Kajaanin keskusta,104126,64.2,27.7,1991,2008.0
+Kajaanin keskusta 2,104016,64.2,27.7,1997,2008.0
+Kalajoki Käännänkylä,101682,64.2,24.1,1965,2002.0
+Kalajoki Maakalla,103808,64.3,23.6,2015,
+Kalajoki Mehtäkylä,101685,64.3,24.2,1961,
+Kalajoki Pauha,103931,64.2,23.7,2015,
+Kalajoki Pitkäsenkylä,101683,64.2,24.0,1958,
+Kalajoki Pohjankylä,106272,64.3,24.0,1934,1950.0
+Kalajoki Rahja,101672,64.2,23.7,1977,1993.0
+Kalajoki Rahja,105920,64.2,23.8,1930,1947.0
+Kalajoki Tynkä,105847,64.2,24.0,1941,1951.0
+Kalajoki Ulkokalla,101673,64.3,23.4,1876,
+Kalanti Kylähiisi,105505,60.9,21.6,1941,1966.0
+Kalanti Varhela,105557,60.8,21.7,1939,1966.0
+Kalvola Pirttikoski,105487,61.1,24.1,1939,1966.0
+Kangasala Herttuala,106119,61.5,24.1,1942,1946.0
+Kangasala Jokiranta,101335,61.5,24.0,1986,2008.0
+Kangasala Kirkonkylä,105707,61.5,24.1,1922,1951.0
+Kangasala Köyrä,101316,61.6,24.2,1965,1989.0
+Kangaslampi Harjula,105850,62.3,28.2,1924,1931.0
+Kangaslampi Kirkonkylä,106290,62.3,28.3,1942,1945.0
+Kangaslampi Viljolahti,105884,62.3,28.5,1924,1942.0
+Kangasniemi Istruala,101384,61.9,26.4,1949,1972.0
+Kangasniemi Kutemajärvi,101387,62.1,26.7,1937,1985.0
+Kangasniemi Lukkarinmäki,101395,62.1,26.8,1985,2008.0
+Kangasniemi Pölläkkä,105866,62.2,26.6,1941,1966.0
+Kangasniemi kirkonkylä,101385,62.0,26.6,1909,
+Kankaanpää,105705,61.9,22.5,1923,1933.0
+Kankaanpää,105996,61.9,22.5,1922,1923.0
+Kankaanpää Alahonkajoki,105503,61.9,22.2,1946,1959.0
+Kankaanpää Alahonkajoki Lepola,107595,61.9,22.3,1930,1945.0
+Kankaanpää Kirkonkylä,105834,61.8,22.4,1942,1946.0
+Kankaanpää Niinisalo,105793,61.9,22.5,1934,1944.0
+Kankaanpää Niinisalo lentokenttä,101291,61.8,22.5,1940,
+Kankaanpää Ylisenharju,107307,61.8,22.5,2021,
+Kanneljärvi Kirkonkylä,105794,60.4,29.4,1925,1943.0
+Kannonkoski Pudasjärvi,106365,63.0,25.3,1935,1939.0
+Kannonkoski kk,101542,63.0,25.3,1922,2008.0
+Kannus,106393,63.9,24.0,1926,1928.0
+Kannus Ylikannus,101680,63.9,24.0,1960,1991.0
+Kannus kirkonkylä,106215,63.9,23.9,1934,1950.0
+Karhula Eskola,105631,60.5,26.9,1951,1966.0
+Karijoki Kankalo,101266,62.3,21.8,1993,2008.0
+Karijoki Myrkky,105990,62.4,21.6,1935,1966.0
+Karijoki Ylikylä,106118,62.3,21.7,1942,1945.0
+Karjaa Knapsby Mustio,100960,60.2,23.8,1957,1996.0
+Karjala Kalela,106596,60.8,22.2,1930,1944.0
+Karjala Tl,105827,60.8,22.1,1922,1927.0
+Karjalohja,105651,60.3,23.7,1922,1930.0
+Karjalohja Särkijärvi,105528,60.2,23.7,1942,1947.0
+Karjalohja Wikkarais,106496,60.3,23.7,1896,1907.0
+Karkkila,104090,60.5,24.2,2015,
+Karkkila Nyhkälä,105735,60.5,24.2,1942,1943.0
+Karkku,106240,61.4,23.0,1928,1930.0
+Karkku Heinoo,101087,61.4,23.0,1909,1970.0
+Karkku Palviala,105565,61.5,23.0,1942,1966.0
+Karstula Kangasaho,105597,62.8,24.7,1948,1955.0
+Karstula Korpela,106477,62.9,24.6,1907,1917.0
+Karstula kk,101525,62.9,24.8,1967,2008.0
+Karttula Airaksela,106191,62.7,27.4,1936,1939.0
+Karttula Lyytikkälä,105892,62.9,27.1,1936,1943.0
+Karttula kk,101560,62.9,27.0,1913,2008.0
+Karuna Kasklahti,105598,60.3,22.6,1942,1966.0
+Karuna Maalu,105445,60.3,22.6,1926,1958.0
+Karunki,106219,66.0,24.0,1927,1930.0
+Karunki Kirkonkylä,105972,66.0,24.0,1927,1951.0
+Karvia,105840,62.2,22.6,1923,1930.0
+Karvia Alkkia,101272,62.2,22.8,1966,
+Karvia Kirkonkylä,106255,62.2,22.6,1926,1927.0
+Karvia kk,101281,62.1,22.6,1924,2008.0
+Kaskinen,671968,62.3,21.2,1907,
+Kaskinen,104332,62.4,21.2,1993,2009.0
+Kaskinen Kummelgrund,100654,62.2,21.3,1949,
+Kaskinen Sundet,100660,62.4,21.2,1907,
+Kaskinen Sälgrund,101256,62.3,21.2,1876,
+Kaskinen Ådskär,134251,62.3,21.2,1926,
+Kaskö Stad,107613,62.4,21.2,1917,1917.0
+Kauhajoki Kainasto,101292,62.5,22.0,1900,1965.0
+Kauhajoki Kirkonkylä,105914,62.4,22.2,1922,1946.0
+Kauhajoki Kuja-Kokko,101289,62.4,22.2,1986,
+Kauhajoki Muurahainen,101290,62.2,22.3,1987,2009.0
+Kauhajoki Muurahainen,101287,62.2,22.2,1969,1987.0
+Kauhajoki Nummijärvi,106116,62.3,22.4,1931,1953.0
+Kauhajoki Nummijärvi,101282,62.3,22.4,1949,2008.0
+Kauhajoki Nummijärvi,106249,62.4,22.2,1929,1934.0
+Kauhajoki Nummijärvi,105644,62.2,22.5,1942,1954.0
+Kauhajoki Nummikoski,105576,62.3,22.3,1942,1951.0
+Kauhajoki Nummikoski,106400,62.2,22.5,1939,1950.0
+Kauhajoki Parjakanneva,106589,62.4,22.1,1946,1947.0
+Kauhajoki Päntäne,105918,62.2,22.0,1941,1949.0
+Kauhajoki Turja,106543,62.5,22.2,1922,1945.0
+Kauhajoki kaupunki,101284,62.4,22.2,1942,2018.0
+Kauhava Alakylä,106124,63.1,23.0,1942,1949.0
+Kauhava kirkonkylä,106507,63.1,23.1,1907,1942.0
+Kauhava lentokenttä,101503,63.1,23.0,1931,
+Kaukola Seppää,105488,61.1,29.8,1925,1940.0
+Kauniainen,104243,60.2,24.7,1987,1992.0
+Kauniainen 2,104012,60.2,24.7,2000,2000.0
+Kauniainen 4,104075,60.2,24.7,2012,2013.0
+Kauniainen Kauniaistentie,105405,60.2,24.7,2018,
+Kaustinen,105588,63.6,23.8,1925,1930.0
+Kaustinen Tastula,101665,63.6,23.7,1925,2025.0
+Kaustinen kirkonkylä,107593,63.6,23.7,1909,1920.0
+Kauvatsa Yttilä,105993,61.4,22.5,1943,1946.0
+Keikyä Aarikkala,105729,61.3,22.7,1942,1962.0
+Keitele,105685,63.2,26.4,1923,1933.0
+Keitele Hamula,106101,63.1,26.5,1942,1944.0
+Keitele Tossavanlahti,106065,63.3,26.2,1924,1946.0
+Keitele Vuonamo,105497,63.2,26.3,1923,1947.0
+Keitele kk,101568,63.2,26.3,1981,1987.0
+Kemi Ajos,101846,65.7,24.5,1973,
+Kemi Ajos,100539,65.7,24.5,1922,
+Kemi Ajos Luotsiasema,669794,65.7,24.5,1907,
+Kemi Ajos Luotsipaikka,669795,65.6,24.5,1915,
+Kemi Biotuotetehdas,107284,65.8,24.5,2021,
+Kemi I majakka,101783,65.4,24.1,1978,
+Kemi Karihaara,106273,65.8,24.5,1929,1935.0
+Kemi Kemi-Tornio lentoasema,101840,65.8,24.6,1945,
+Kemi Keskusta,107218,65.7,24.6,2020,
+Kemi Mlk Alapaakkola,106053,65.9,24.6,1942,1943.0
+Kemi Paattio,104258,65.8,24.5,1992,2011.0
+Kemi Paloasema,104356,65.7,24.6,1992,2011.0
+Kemi Syväkangas,106416,65.7,24.6,2013,2014.0
+Kemi Takajärvi,104257,65.7,24.6,1992,2011.0
+Kemi Veitsiluoto,106470,65.7,24.6,1955,1962.0
+Kemi aaltopoiju,108499,65.5,24.3,2025,
+Kemi kpki,108064,65.7,24.6,1901,1903.0
+Kemijärvi Halosenranta,101948,66.7,27.5,1974,2006.0
+Kemijärvi Isokylä,106062,66.7,27.6,1939,1943.0
+Kemijärvi Joutsijärvi,105780,66.7,28.0,1939,1948.0
+Kemijärvi Jumisko,101944,66.5,27.8,1953,1981.0
+Kemijärvi Lehtosalmi,101949,66.6,27.7,1981,2008.0
+Kemijärvi Tapionniemi,105680,66.9,27.4,1949,1958.0
+Kemijärvi Tohmo,106237,66.8,27.4,1942,1943.0
+Kemijärvi kirkonkylä,107594,66.7,27.4,1909,1933.0
+Kemijärvi lentokenttä,101950,66.7,27.2,2006,
+Kemin mlk Liedakkala,108515,65.9,24.6,1942,1942.0
+Keminmaa,104292,65.8,24.5,1992,2011.0
+Keminmaa,101849,65.8,24.6,1995,2000.0
+Keminmaa Liedakkala,101842,65.9,24.6,1951,2009.0
+Keminmaa Puukkokumpu,101854,65.9,25.1,1969,2002.0
+Kemiö Mattkärr,105788,60.1,22.6,1946,1966.0
+Kemiö Mattkärr,100938,60.1,22.6,1946,2004.0
+Kemiö Vreta,105444,60.2,22.7,1922,1946.0
+Kemiönsaari Kalvören,654923,59.9,22.6,2013,2025.0
+Kemiönsaari Kemiö,100951,60.2,22.8,2009,
+Kemiönsaari Vänö,100945,59.9,22.2,1990,
+Kempele,104655,64.9,25.5,1933,1959.0
+Kerava,104104,60.4,25.1,2005,
+Kerava,106169,60.4,25.1,1927,1928.0
+Kerimäki,106224,61.9,29.3,1922,1930.0
+Kerimäki Kirkonkylä,106391,62.0,29.2,1924,1926.0
+Kerimäki Punkaharju,106627,61.8,29.3,1904,1928.0
+Kerimäki Rauvanniemi,101445,62.0,29.5,1953,2008.0
+Kerimäki Tuunaansaari,106465,61.8,29.3,1900,1912.0
+Kerimäki Yläkuona,105848,62.0,29.3,1934,1937.0
+Kerimäki Yläkuona,101444,61.9,29.3,1920,1998.0
+Kesälahti Mäntyniemi,101454,61.9,29.8,1989,2000.0
+Kesälahti Salokylä,105994,62.0,29.8,1936,1939.0
+Kesälahti kk,101443,61.9,29.8,1948,2005.0
+Keuruu,105807,62.3,24.5,1923,1925.0
+Keuruu Pihlajavesi,101332,62.3,24.3,1947,2008.0
+Keuruu Pihlajavesi Lapin koulu,101331,62.3,24.1,1932,1982.0
+Keuruu Pohjoislahti,105752,62.2,24.8,1932,1942.0
+Keuruu Riiho,101329,62.2,24.4,1961,1999.0
+Keuruu Suolahti,105859,62.3,24.6,1929,1945.0
+Keuruu Suolahti,101330,62.3,24.7,1909,1993.0
+Kihniö Aitoneva,101294,62.2,23.3,1943,1993.0
+Kihniö Kankari,101302,62.2,23.1,1910,1993.0
+Kiihtelysvaara,105516,62.6,30.2,1922,1930.0
+Kiihtelysvaara Huhtilampi,106285,62.4,30.4,1936,1938.0
+Kiihtelysvaara Kiihtelyksenkylä,105591,62.5,30.3,1942,1966.0
+Kiihtelysvaara Ruskeakoski,101461,62.4,30.4,1969,1980.0
+Kiikala Kirkonkylä,105696,60.5,23.6,1943,1947.0
+Kiikala Kruusila,100962,60.4,23.4,1970,1996.0
+Kiikka,105561,61.3,22.8,1922,1932.0
+Kiikoinen Jaara,101084,61.4,22.6,1970,1996.0
+Kiikoinen Kuorsmaa,105909,61.5,22.6,1925,1945.0
+Kiiminki Hannus,106089,65.2,26.0,1935,1944.0
+Kirkkonummi,100998,60.2,24.4,1991,1997.0
+Kirkkonummi Haapajärvi,100696,60.3,24.5,1941,1951.0
+Kirkkonummi Kylmälä,105544,60.2,24.4,1938,1941.0
+Kirkkonummi Masaby,105795,60.2,24.5,1942,1945.0
+Kirkkonummi Mäkiluoto,100997,59.9,24.4,1989,
+Kirkkonummi Pickala,100977,60.1,24.3,1962,1988.0
+Kirkkonummi Porkkala,103933,60.0,24.3,2015,
+Kirkkonummi Porkkala Luotsiaseman edusta,671993,60.0,24.4,1898,
+Kirkkonummi Porkkala majakka,104668,59.9,24.4,1900,1924.0
+Kirkkonummi Upinniemi,103934,60.0,24.3,2015,
+Kirkkonummi Veikkola,105418,60.3,24.4,2017,2018.0
+Kirkkonummi keskusta,106953,60.1,24.4,2019,
+Kirkkonummi kirkonkylä,106502,60.1,24.5,1903,1905.0
+Kirkkonummi Österby,106246,60.2,24.4,1941,1945.0
+Kirvu,106145,61.2,29.1,1926,1931.0
+Kirvu Kirkonkylä,106011,61.1,29.3,1942,1945.0
+Kisko Orijärvi,106153,60.2,23.6,1956,1966.0
+Kisko Tieksmäki,105486,60.3,23.4,1935,1957.0
+Kisko kirkonkylä,107592,60.3,23.5,1915,1933.0
+Kitee,106000,61.9,30.1,1925,1930.0
+Kitee Kesälahti,100690,61.9,29.8,2014,
+Kitee Närsäkkälä,100694,61.9,30.1,1925,1958.0
+Kitee Puhossalo,101449,62.1,29.7,1916,1971.0
+Kitee Päätye,105642,62.1,30.1,1936,1956.0
+Kitee Syrjäsalmi,101455,62.0,29.9,1997,1999.0
+Kitee kk,101458,62.1,30.1,1936,1988.0
+Kittilä Alakylä,101911,67.3,24.9,1909,2003.0
+Kittilä Hukkakumpu,101977,67.7,24.8,1962,1973.0
+Kittilä Kaukonen,101915,67.5,24.9,1973,1999.0
+Kittilä Kenttärova,101987,68.0,24.2,2002,
+Kittilä Kiistala,101993,67.9,25.3,1956,1991.0
+Kittilä Kinisjärvi,106069,67.2,25.2,1948,1949.0
+Kittilä Köngäs,106078,66.9,24.8,1939,1940.0
+Kittilä Levitunturi,101981,67.8,24.9,1995,2016.0
+Kittilä Lompolonvuoma,778135,68.0,24.2,2013,
+Kittilä Matorova,101985,68.0,24.2,1995,
+Kittilä Pakatti,101990,67.7,24.9,2009,
+Kittilä Pallasjärvi,101978,68.0,24.2,1936,1973.0
+Kittilä Pallasjärvi,101984,68.0,24.2,1996,2002.0
+Kittilä Pokka,101991,68.2,25.8,1949,1979.0
+Kittilä Pokka,101994,68.2,25.8,1971,
+Kittilä Pulju,101980,68.2,24.8,1970,
+Kittilä Sirkka,101989,67.9,24.6,1949,1960.0
+Kittilä Tepsa,101995,67.6,25.7,1977,2009.0
+Kittilä kk,101979,67.7,24.9,1968,1968.0
+Kittilä lentoasema,101986,67.7,24.9,1999,
+Kiukainen Mäkelä,101082,61.2,22.1,1967,1983.0
+Kiukainen Panelia,105452,61.3,22.0,1922,1966.0
+Kiuruvesi Hautajoki Lappala,101719,63.6,26.7,1968,1996.0
+Kiuruvesi Hautakylä,106128,63.7,26.6,1939,1948.0
+Kiuruvesi Korpijoki,101712,63.7,26.4,1958,
+Kiuruvesi Lapinsalo,101720,63.9,26.6,1915,1996.0
+Kiuruvesi Niemiskylä Honkaperä,101711,63.7,26.2,1967,1969.0
+Kiuruvesi Rytky,107591,63.5,26.6,1937,1941.0
+Kiuvaniemi As,106343,65.6,25.2,1963,1964.0
+Kivennapa Kirkonkylä,106311,60.4,29.7,1923,1945.0
+Kivennapa Liikola,106108,60.2,29.2,1939,1940.0
+Kivennapa Lipola,105436,60.5,30.0,1931,1938.0
+Kivennapa Raivola,108146,60.3,29.6,1932,1939.0
+Kivennapa Tonteri,106304,60.3,30.0,1931,1939.0
+Kivennapa Vehmainen,105803,60.4,30.0,1930,1939.0
+Kivijärvi Kannonkoski,106402,63.0,25.3,1931,1932.0
+Kivijärvi Kirkonkylä,106111,63.1,25.1,1922,1950.0
+Kivijärvi Peltokangas,101549,63.1,25.1,1968,1990.0
+Kivijärvi Risuperä,101534,63.2,24.8,2001,2005.0
+Kodisjoki,105725,61.0,21.5,1942,1961.0
+Koijärvi Matku,106041,61.0,23.5,1928,1948.0
+Koijärvi Raitoo,105873,61.0,23.7,1934,1956.0
+Koivisto Kauppala,106095,60.4,28.6,1923,1945.0
+Koivisto Patala,106092,60.3,28.6,1936,1940.0
+Koivulahti,105722,63.2,21.8,1922,1928.0
+Koivulahti Kirkonkylä,105458,63.2,21.8,1942,1951.0
+Koivulahti Köklot,105456,63.3,21.7,1935,1950.0
+Koivulahti Vassor,105581,63.2,22.0,1941,1955.0
+Kokemäki,105482,61.3,22.4,1922,1930.0
+Kokemäki Askola,101086,61.3,22.3,1967,2009.0
+Kokemäki Hyrkölä,105624,61.3,22.3,1933,1966.0
+Kokemäki Kartano,101078,61.2,22.3,1965,1995.0
+Kokemäki Krannila,106542,61.3,22.3,1961,1966.0
+Kokemäki Rausenkulma,101068,61.3,22.2,1931,
+Kokemäki Tulkkila,101103,61.3,22.3,1931,
+Kokemäki Tulkkila kk,106202,61.3,22.4,1912,1913.0
+Kokemäki Vähäaskola,106189,61.3,22.2,1933,1942.0
+Kokkola Halkokari 2,104320,63.9,23.1,1998,2000.0
+Kokkola Kauppatori,108131,63.8,23.1,2024,
+Kokkola Korplax,101667,63.9,23.2,1950,2015.0
+Kokkola Kälviä,101668,63.9,23.4,1967,2009.0
+Kokkola Märaskär,100652,63.9,22.9,2013,
+Kokkola Närvilä,106541,63.9,23.1,1950,1955.0
+Kokkola Närvilä,106357,63.9,23.1,1934,1935.0
+Kokkola Rautatienkatu,104023,63.8,23.1,2003,2006.0
+Kokkola Santahaka,101675,63.8,23.1,2007,
+Kokkola Tankar,101661,64.0,22.8,1889,
+"Kokkola Tehtaankatu, Rosso",104256,63.8,23.1,1992,1997.0
+Kokkola Ykspihlaja,103108,63.8,23.0,1990,
+Kokkola keskusta Pitkänsillankatu,103107,63.8,23.1,1998,
+Kolari Kattilamaa,101913,67.4,24.0,1968,
+Kolari Kelloniemi,101904,67.2,23.6,1936,1993.0
+Kolari Kirkonkylä,105625,67.4,23.9,1936,1953.0
+Kolari Kirkonkylä Kelloniemi,105612,67.2,23.6,1936,1950.0
+Kolari Kirkonkylä Lehtola A,105811,67.3,23.8,1936,1938.0
+Kolari Kirkonkylä Lehtola B,106337,67.3,23.8,1936,1937.0
+Kolari Kolarinkylä Alanko,105947,67.4,23.8,1935,1941.0
+Kolari Kolarinkylä Seppälä B,105912,67.4,23.9,1936,1943.0
+Kolari Lehtola,106590,67.3,23.8,1936,1956.0
+Kolari Rautuvaara,101905,67.5,23.9,1977,1984.0
+Kolari Ruokojärvi,106016,67.2,24.4,1926,1934.0
+Kolari Ruokojärvi Ruokorova,108084,67.2,24.4,1926,1932.0
+Kolari Sieppijärvi,106230,67.2,24.0,1936,1939.0
+Kolari Sieppijärvi Hietala,106275,67.1,23.7,1943,1944.0
+Kolari Teuravuoma,101902,67.3,23.8,1955,2007.0
+Kolari Venejärvi,101917,67.3,24.2,1995,2008.0
+Kolari tulli,101906,67.3,23.7,1983,1993.0
+Kolari Äkäsjoki,101973,67.5,23.9,1961,1971.0
+Kolisjoki,106376,61.0,21.7,1942,1943.0
+Konginkangas Kalaniemi,106455,62.9,25.8,1948,1959.0
+Konginkangas Kirkonkylä,105932,62.8,25.8,1935,1948.0
+Konnevesi Hytölä,101554,62.6,26.2,1959,1968.0
+Konnevesi Hytölä,106453,62.6,26.2,1949,1956.0
+Konnevesi Lahdenkylä,101559,62.6,26.3,1942,2008.0
+Konnevesi Lahdenkylä,105596,62.6,26.3,1942,1966.0
+Konnevesi Mertajärvi Särkisalo,101563,62.8,26.2,1968,1996.0
+Kontiolahti,105796,62.7,30.0,1924,1930.0
+Kontiolahti Paihola,101623,62.7,29.9,1973,1998.0
+Kontiolahti Paihola,107610,62.7,30.0,1924,1934.0
+Kontiolahti Pohjankylä,105449,62.8,29.6,1934,1966.0
+Kontiolahti Puso,105457,63.0,29.9,1920,1947.0
+Kontiolahti Varparanta,106390,62.9,29.8,1942,1943.0
+Korpilahti,106352,61.6,25.8,1923,1927.0
+Korpilahti Hirvimäki,106057,62.0,25.4,1932,1942.0
+Korpilahti Kirkonkylä,105915,62.0,25.6,1923,1944.0
+Korpilahti Muuratjärvi Varrasmäki,101350,62.1,25.4,1961,2009.0
+Korpilahti Raidanlahti,105786,62.0,25.7,1936,1943.0
+Korpilahti Ylä-Muuratjärvi Parkkola,101353,62.2,25.4,1965,1998.0
+Korpiselkä Kirkonkylä,106056,62.4,31.0,1943,1945.0
+Korpiselkä Korpiselkä,106229,62.4,31.0,1942,1944.0
+Korpiselkä Tolvajärvi,105851,62.3,31.5,1934,1944.0
+Korpiselkä Tsiipakka,106296,62.3,30.9,1934,1939.0
+Korppoo Korpogård,100911,60.2,21.6,1959,2008.0
+Korsnäs Bredskäret,101479,62.9,21.2,1991,
+Korsnäs Harrström,105465,62.7,21.2,1942,1947.0
+Korsnäs Korsbäck,105640,62.8,21.3,1939,1940.0
+Korsnäs kirkonkylä,101483,62.8,21.3,1900,1965.0
+Kortesjärvi Purmojärvi,106259,63.3,23.3,1942,1954.0
+Kortesjärvi Saarijärvi,101512,63.3,23.2,1934,1997.0
+Koskenpää Moiskala,105829,62.0,25.2,1945,1948.0
+Koskenpää Riihijärvi,106258,62.1,25.4,1935,1939.0
+Koskenpää Seppola,106260,62.1,25.0,1941,1943.0
+Koskenpää kirkonkylä,107589,62.1,25.2,1937,1945.0
+Koski,106256,60.6,23.1,1923,1929.0
+Koski Hl Hyrkkälä,101163,61.1,25.2,1969,1976.0
+Koski Hl Hyväneula,105715,61.0,25.2,1935,1945.0
+Koski Hl Toijala,101175,61.0,25.1,1970,1983.0
+Koski Sorvasto,101110,60.7,23.1,1957,2008.0
+Koski Tl,105753,60.7,23.1,1942,1951.0
+Kotka Haapasaari,101042,60.3,27.2,1986,
+Kotka Haapasaari majakka,107034,60.3,27.2,1980,1996.0
+Kotka Hakalanmäki,104155,60.5,27.0,1989,1999.0
+Kotka HaminaKotka Satama Oy/siirrettävä,104072,60.4,26.9,2013,2013.0
+Kotka Karhula,108070,60.5,26.9,2024,
+Kotka Kirjastotalo,103105,60.5,26.9,1983,
+Kotka Kirkkokatu,108159,60.5,26.9,2025,
+Kotka Kuusenkari,100761,60.3,27.1,2014,
+Kotka Kuusinen,100666,60.5,27.0,2014,
+Kotka Metsäkulma,107167,60.5,27.0,2020,2021.0
+Kotka Mussalo satama/siirrettävä,107164,60.4,26.9,2019,
+Kotka Pookinmäki,101040,60.5,26.9,1994,2007.0
+Kotka Rankki,101030,60.4,27.0,1933,
+Kotka Rauhala,103106,60.5,26.9,1999,2021.0
+Kotka Ruukinkatu,107285,60.5,27.0,2021,2022.0
+Kotka Sunila,101192,60.5,27.0,1954,1993.0
+Kotka Tammikatu,100667,60.5,27.0,2014,
+Kotka Tiutinen,107622,60.5,27.0,2022,
+Kotka Vanhakylänmaa,107035,60.3,27.1,1980,1989.0
+Kotka kaupunki,106517,60.5,26.9,1913,1914.0
+Kotka/Kirkkokatu/siirrettävä,104082,60.5,26.9,2014,2014.0
+Kouvola Anjala,101194,60.7,26.8,1941,
+Kouvola Inkeroinen,104278,60.7,26.8,1992,2001.0
+Kouvola Inkeroinen tehtaanmäen koulu,105409,60.7,26.8,2018,2021.0
+Kouvola Kaipiainen,101234,60.9,27.1,1994,
+Kouvola Kankaan Koulu,104078,60.9,26.7,2013,
+Kouvola Kuusankoski Mäkikylä,104042,60.9,26.6,2007,
+Kouvola Kuusankoski Urheilukentäntie,103112,60.9,26.6,1991,
+Kouvola Lappakosken koulu,104166,60.9,26.7,1991,2005.0
+"Kouvola Myllykoski, Paperitehtaantie 5",104277,60.8,26.8,1992,1997.0
+"Kouvola Myllykoski, Pappilantie 7",104321,60.8,26.8,1997,2005.0
+Kouvola Ravikylä,103978,60.9,26.7,1996,2000.0
+Kouvola Tornionmäki,101203,60.9,26.8,1967,1994.0
+Kouvola Ummeljoki,104279,60.8,26.8,1992,1995.0
+Kouvola Utti Lentoportintie,101219,60.9,26.9,1944,
+Kouvola Utti lentoasema,101191,60.9,26.9,1944,
+Kouvola Voikoski,101211,61.3,26.8,1968,
+Kouvola keskusta,101202,60.9,26.7,1967,1979.0
+Kristiina,106185,62.3,21.4,1945,1946.0
+Kristiinankaupunki,104365,62.3,21.4,1993,2003.0
+Kristiinankaupunki Karhusaari,101263,62.3,21.3,1974,2013.0
+Kristiinankaupunki Majakka,101268,62.2,21.2,1997,
+Kristiinankaupunki Yttergrund majakka,104693,62.0,21.3,1894,1960.0
+Kristiinankaupunki keskusta,101260,62.3,21.4,1952,1978.0
+Kristiinankaupunki3,104024,62.3,21.4,2003,2010.0
+Kruunupyy Kokkola-Pietarsaari lentoasema,101662,63.7,23.1,1960,
+Kruunupyy Teerijärvi keskusta,101674,63.6,23.5,1900,1965.0
+Kruunupyy kk,101666,63.7,23.1,1908,1982.0
+Kuhmalahti Haapasaari,105960,61.5,24.4,1944,1945.0
+Kuhmalahti Kivisalmi,105665,61.5,24.5,1942,1944.0
+Kuhmalahti Puntari,101333,61.5,24.6,1968,2005.0
+Kuhmalahti Vähä-Pento,105634,61.5,24.6,1942,1966.0
+Kuhmo,106156,64.1,29.5,1942,1966.0
+Kuhmo Apaja,101771,64.1,29.2,1997,
+Kuhmo Härmänkylä,101769,64.4,29.1,1985,2009.0
+Kuhmo Jonkeri,101766,63.8,29.8,1941,1988.0
+Kuhmo Kalliojoki,101773,64.3,30.2,1997,
+Kuhmo Katerma,105770,64.1,29.0,1942,1952.0
+Kuhmo Korpisalmi,105976,64.1,29.6,1952,1959.0
+Kuhmo Kuusijärvi,106452,63.9,30.2,1934,1939.0
+Kuhmo Lammasperä,106446,64.0,30.0,1942,1944.0
+Kuhmo Lentiira,103971,64.4,29.9,1934,1941.0
+Kuhmo Lentiira,105798,64.4,29.8,1942,1948.0
+Kuhmo Matovaara,105899,63.8,29.9,1934,1941.0
+Kuhmo Paloniemi,101767,64.1,29.3,1968,1997.0
+Kuhmo Sumsa,101768,64.3,29.8,1968,1997.0
+Kuhmo Vieksi,105961,64.3,29.0,1942,1951.0
+Kuhmo keskusta,101762,64.1,29.5,1942,2008.0
+Kuhmo kirkonkylä,101764,64.1,29.5,1908,1981.0
+Kuhmoinen Lästilä,101345,61.7,25.3,1911,1997.0
+Kuhmoinen Puukkoinen Kiviniemi,101357,61.7,25.2,1968,1996.0
+Kuhmoniemi Matovaara,105846,63.8,29.9,1934,1937.0
+Kuivaniemi As,105801,65.6,25.2,1942,1966.0
+Kuivaniemi Kontioaho,105772,65.7,25.8,1946,1966.0
+Kuivaniemi Oijärvi,101857,65.7,25.9,1968,2005.0
+Kuivaniemi Oijärvi,106216,65.7,25.8,1942,1943.0
+Kuivaniemi kk,103812,65.6,25.2,1908,1938.0
+Kullaa,106292,61.5,22.1,1922,1931.0
+Kullaa Levanpelto,106090,61.5,22.2,1941,1950.0
+Kullaa Saarijärvi,101085,61.5,22.1,1980,1980.0
+Kullaa Saarijärvi,101288,61.5,22.3,1970,1996.0
+Kumlinge,106437,60.3,20.8,1937,1946.0
+Kumlinge,106074,60.3,20.8,1924,1928.0
+Kumlinge Bärö,100920,60.3,20.7,1983,2000.0
+Kumlinge kirkonkylä,100928,60.3,20.7,2000,
+Kuolajärvi Kairala,106519,66.9,29.6,1924,1936.0
+Kuolajärvi Kurtinkylä,106334,66.9,30.3,1935,1938.0
+Kuolajärvi Lampela,106518,67.0,29.2,1909,1917.0
+Kuolajärvi Tuutikylä,105992,66.6,29.7,1935,1937.0
+Kuolajärvi Vuorikylä,106287,66.8,30.2,1935,1938.0
+Kuolajärvi kunnalliskoti,106520,66.9,28.9,1930,1935.0
+Kuolemajärvi Huumola,106031,60.6,29.0,1935,1940.0
+Kuolemajärvi Pentikkälä,108147,60.4,29.0,1938,1939.0
+Kuopio Haapaniemi 2,104301,62.9,27.7,1993,1995.0
+Kuopio Haminalahti,100882,62.8,27.5,2012,
+Kuopio Haminalahti,105704,62.9,27.5,1936,1964.0
+Kuopio Haminalahti Suovu,106037,62.9,27.4,1936,1947.0
+Kuopio Inkilänmäki,101571,62.9,27.7,1951,1998.0
+Kuopio Itkonniemi,104236,62.9,27.7,1984,2005.0
+Kuopio Jynkänkylä,106374,62.9,27.6,1936,1937.0
+Kuopio Karttula,101579,62.9,27.3,1982,
+Kuopio Kasarmipuisto,102102,62.9,27.7,1994,
+Kuopio Kehvo,106353,63.0,27.6,1936,1937.0
+Kuopio Kelloniemi 3,103983,62.9,27.7,1997,1997.0
+Kuopio Kurkimäki,107541,62.8,27.5,2021,
+Kuopio Maaherrankatu,103093,62.9,27.7,2004,
+Kuopio Maaninka,101572,63.1,27.3,1930,
+Kuopio Niirala,104098,62.9,27.7,2015,
+Kuopio Pappilankylä,105810,62.9,27.7,1936,1940.0
+Kuopio Pirtti,108297,62.8,27.7,2025,
+Kuopio Puijo,101587,62.9,27.7,2010,
+Kuopio Puijo,107551,62.9,27.7,1924,1951.0
+Kuopio Puistokatu,104006,62.9,27.7,2001,2001.0
+Kuopio Puutossalmi,105471,62.7,27.7,1936,1966.0
+Kuopio Ranta-Toivala,106325,63.0,27.8,1936,1938.0
+Kuopio Riistavesi,101601,62.9,28.1,1968,1989.0
+Kuopio Ritoniemi,101580,62.8,27.9,1980,
+Kuopio Rytky,101582,62.9,27.4,1995,
+Kuopio Savilahti,101586,62.9,27.6,2005,
+Kuopio Savilahti,105904,62.9,27.9,1942,1960.0
+Kuopio Savilahti KYS,106954,62.9,27.6,2019,
+Kuopio Sorsasalo,103094,63.0,27.7,1991,
+Kuopio Särkiniemi,104124,62.9,27.6,1985,1998.0
+Kuopio Tasavallankatu,103095,62.9,27.7,2009,
+Kuopio Vaajasalo,105760,62.9,27.8,1936,1945.0
+Kuopio Vehmasmäki,101581,62.7,27.5,1990,
+Kuopio Vehmersalmi,106146,62.8,28.0,1926,1927.0
+Kuopio Väänälänranta,105614,63.0,27.4,1936,1955.0
+Kuopio keskusta,101584,62.9,27.7,2001,2005.0
+Kuopio-Siilinjärvi lentoas. Sade,101585,63.0,27.8,2005,2006.0
+Kuorevesi Kaltila,105647,62.0,24.7,1922,1966.0
+Kuorevesi Särkilahti,105677,62.0,24.7,1927,1931.0
+Kuortane,106397,62.8,23.6,1922,1924.0
+Kuortane kk,101513,62.8,23.5,1968,1980.0
+Kurikka Hirvijärvi,101285,62.5,22.9,1920,
+Kurikka Luopa,106159,62.6,22.6,1924,1932.0
+Kurikka Pyörni,101478,62.7,22.0,1981,
+Kurikka keskusta,101488,62.6,22.4,1960,1999.0
+Kurkijoki Elisenvaara,106349,61.4,29.8,1937,1940.0
+Kuru Keihäslahti,106327,61.9,23.7,1935,1947.0
+Kuru Länsi-Aure,101293,61.9,23.4,1958,2008.0
+Kuru Riuttaskylä,101300,62.1,23.6,1912,1995.0
+Kustavi,105666,60.6,21.4,1923,1930.0
+Kustavi Isokari,101059,60.7,21.0,1974,
+Kustavi Kivimaa,101048,60.6,21.4,1923,2008.0
+Kuusamo Irni,101896,65.7,29.2,1970,1976.0
+Kuusamo Juuma,101899,66.3,29.4,1989,
+Kuusamo Kiutaköngäs,101887,66.4,29.3,1966,
+Kuusamo Kurvinen,101894,65.6,29.5,1949,1998.0
+Kuusamo Kärpänkylä,101889,65.9,29.9,1952,1990.0
+Kuusamo Maanselkä Kurkijärvi,101880,65.9,29.0,1961,2009.0
+Kuusamo Maanselkä Ronkainen,101888,65.9,29.1,1967,1997.0
+Kuusamo Nissinvaara,101892,66.1,29.2,1947,1996.0
+Kuusamo Paanajärvi,106307,66.3,30.0,1939,1940.0
+Kuusamo Pistojoki,106444,65.8,30.3,1934,1939.0
+Kuusamo Ruka Talvijärvi,806428,66.2,29.1,2013,2025.0
+Kuusamo Rukajärvi Rukahovi,108063,66.2,29.1,1966,1968.0
+Kuusamo Rukajärvi Rukan huippu,101895,66.2,29.1,1966,1993.0
+Kuusamo Rukajärvi Rukatupa,101893,66.2,29.1,1966,1977.0
+Kuusamo Rukatunturi,101897,66.2,29.2,1990,
+Kuusamo Teeriranta,101898,65.5,29.5,1998,2025.0
+Kuusamo Toranginaho,101891,66.0,29.1,1966,2016.0
+Kuusamo Virrankylä,106244,66.2,29.0,1948,1957.0
+Kuusamo Välikangas,107081,66.0,29.2,2019,
+Kuusamo kk Ronkainen,101890,65.9,29.2,1958,1993.0
+Kuusamo lentoasema,101886,66.0,29.2,1908,
+Kuusankoski,106067,60.9,26.7,1943,1958.0
+Kuusankoski keskusta,101195,60.9,26.6,1940,1991.0
+Kuusjoki Kurkela,105942,60.5,23.2,1942,1957.0
+Kuusjoki Kuttila,105683,60.6,23.3,1940,1966.0
+Kuusjoki Raatala,105592,60.6,23.2,1952,1961.0
+Kuusjärvi Kirkonkylä,106276,62.7,28.9,1942,1944.0
+Kuusjärvi Maljasalmi,106447,62.7,28.8,1929,1957.0
+Kuusjärvi Outokumpu,105845,62.7,29.0,1931,1939.0
+Kuusjärvi Perttilahti,106445,62.8,29.2,1958,1958.0
+Kuusjärvi Sysmäjärvi,106458,62.7,29.0,1933,1941.0
+Kylmäkoski Hautaa,105836,61.2,23.7,1943,1963.0
+Kylmäkoski Jokihaavisto,101112,61.1,23.7,1945,2008.0
+Kylmäkoski Kurisjärvi,106162,61.1,23.8,1947,1956.0
+Kylmäkoski Nauli,101120,61.1,23.7,1987,2001.0
+Kylmäkoski Raidisto,105686,61.2,23.6,1952,1966.0
+Kymi Karhula,106130,60.5,26.9,1942,1952.0
+Kyyjärvi kk,101529,63.0,24.6,1968,2006.0
+Käkisalmi Vuohensalmi,106295,61.0,30.3,1936,1940.0
+Kälviä Jokikylä,105682,63.9,23.5,1925,1966.0
+Kälviä Maunumäki,101669,63.9,23.4,1961,2009.0
+Kälviä Ridankylä,105602,63.8,23.5,1935,1966.0
+Kälviä Ruotsalo,101670,63.9,23.4,1965,2009.0
+Kälviä Vuolle,105660,63.9,23.6,1942,1963.0
+Kärkölä,105809,60.9,25.2,1922,1930.0
+Kärkölä Hongisto,105966,60.8,25.4,1935,1944.0
+Kärkölä Hähkäniemi,101157,60.9,25.3,1942,1979.0
+Kärkölä Järvelä,101179,60.9,25.3,1980,2008.0
+Kärkölä Lappila,101190,60.8,25.1,1922,1965.0
+Kärkölä Maavehmaa,105710,61.0,25.3,1941,1966.0
+Kärsämäki kk,101701,64.0,25.7,1907,1978.0
+Kökar Bogskär,104664,59.5,20.4,1884,1959.0
+Kökar Bogskär,100921,59.5,20.3,1982,
+Kökar Karlby,100918,59.9,20.9,1976,1979.0
+Köyliö Ehtamo,105982,61.2,22.3,1933,1953.0
+Köyliö Kalliosaari,107587,61.1,22.5,1937,1940.0
+Köyliö Kankaanpää,106242,61.1,22.4,1947,1948.0
+Köyliö Karhia,106144,61.1,22.4,1947,1958.0
+Köyliö Puolimatka,105812,61.1,22.3,1933,1957.0
+Köyliö Vanhakartano,105974,61.1,22.3,1942,1966.0
+Köyliö Voitoinen,105911,61.2,22.2,1933,1946.0
+Köyliö Yttilä,101077,61.1,22.4,1933,2019.0
+Lahti Holma,104092,61.0,25.7,2010,
+Lahti Jalkaranta,101187,61.0,25.6,1995,2009.0
+Lahti Kisapuisto,103130,61.0,25.6,1981,
+Lahti Kujala,101158,61.0,25.7,1939,1986.0
+Lahti Laune Pohjoinen Liipolankatu,103131,61.0,25.7,2000,
+Lahti Mustamäenkatu,107282,61.0,25.6,2020,
+Lahti Saimaankatu,103132,61.0,25.7,2013,
+Lahti Satulakatu,103133,61.0,25.6,2011,
+Lahti Sopenkorpi,104796,61.0,25.6,2016,
+Lahti Tori,104161,61.0,25.7,1986,2013.0
+Lahti Vesku 11,103134,61.0,25.7,1990,
+Lahti Yrittäjänkatu,104094,61.0,25.7,2015,2016.0
+Laihia Jokikylä,106064,62.9,22.2,1939,1945.0
+Laihia Kirkonkylä,105556,63.0,22.0,1942,1963.0
+Laihia Poola,105522,62.9,21.9,1942,1966.0
+Laitila Haukka,101050,60.8,21.8,1942,2020.0
+Laitila Katinhäntä,105504,60.9,21.9,1945,1958.0
+Laitila Kirkonkylä,105826,60.9,21.7,1930,1957.0
+Laitila Kirkonkylä Osuuskauppa,106193,60.9,21.7,1942,1946.0
+Laitila Kodisjoki,105868,61.0,21.7,1951,1966.0
+Laitila Pahojoki,105586,60.7,22.0,1942,1966.0
+Laitila Palttila,101060,60.9,21.7,1987,2000.0
+Laitila Valko,106141,60.9,21.7,1941,1945.0
+Lammi Evo,101176,61.2,25.2,1971,1996.0
+Lammi Evo,101180,61.2,25.1,1986,1988.0
+Lammi Evo,106395,61.2,25.1,1936,1944.0
+Lammi Evo,101155,61.2,25.1,1949,1964.0
+Lammi Evon metsäopisto,106497,61.2,25.3,1897,1905.0
+Lammi Jahkola,101161,61.1,25.0,1929,1942.0
+Lammi Jahkola,101174,61.0,25.0,1967,2009.0
+Lammi Jahkola Ojastenmäki,106233,61.0,25.0,1929,1942.0
+Lammi Kirkonkylä,106072,61.1,25.1,1929,1950.0
+Lammi Kostila,101173,61.1,25.1,1968,2008.0
+Lammi Niipala,101142,61.1,25.0,1967,1978.0
+Lammi Ronni,101172,61.1,25.1,1968,1993.0
+Lammi Tirmula,101162,61.1,25.0,1967,2009.0
+Lammi Urjankangas,101177,61.1,25.1,1969,1988.0
+Lammi Vestola,101164,61.2,25.2,1970,2000.0
+Lapinjärvi Ingermanninkylä,101193,60.6,26.1,1955,1996.0
+Lapinjärvi Kimonkylä,105888,60.7,26.3,1923,1966.0
+Lapinjärvi Kirkonkylä,106172,60.6,26.2,1938,1945.0
+Lapinjärvi kirkonkylä,106504,60.6,26.2,1903,1913.0
+Lapinlahti Lamminkäyrä,101577,63.4,27.4,1968,
+Lapinlahti Naarvanlahti,105439,63.2,27.6,1939,1966.0
+Lapinlahti Ollikkala,105869,63.5,27.7,1941,1942.0
+Lappajärvi Kirkonkylä,105967,63.2,23.6,1927,1964.0
+Lappajärvi Kärnä,101516,63.2,23.6,1977,1996.0
+Lappajärvi kirkonkylä,106500,63.2,23.6,1908,1911.0
+Lappee Hirvisaari,106569,61.6,28.3,1937,1938.0
+Lappee Iitiä,106241,61.1,28.0,1942,1943.0
+Lappee Rikkilä,105658,60.9,28.2,1942,1945.0
+Lappee Simola,106567,60.9,28.1,1910,1910.0
+Lappeenrannan keskusta,104362,61.1,28.2,1995,2002.0
+Lappeenrannan keskusta 2,104018,61.1,28.2,2002,2007.0
+Lappeenrannan keskusta 3,104043,61.1,28.2,2007,2008.0
+Lappeenranta Hiekkapakka,101252,61.2,28.5,2009,
+Lappeenranta Ihalainen,103114,61.0,28.2,1991,2022.0
+Lappeenranta Ihalainen 2,107563,61.0,28.2,2022,
+Lappeenranta Joutsenon keskusta,103115,61.1,28.5,1997,
+Lappeenranta Konnunsuo,101246,61.0,28.6,1991,
+Lappeenranta Lauritsala,103117,61.1,28.3,1994,
+Lappeenranta Lepola,101247,61.1,28.2,1995,2024.0
+Lappeenranta Ojala-Tuomela,107379,61.0,28.2,2021,
+"Lappeenranta Palolaitos, Joutseno",104262,61.1,28.5,1990,2011.0
+Lappeenranta Pulp,103120,61.1,28.5,1996,
+Lappeenranta Pulpin K-lähikauppa,104306,61.1,28.4,1990,2010.0
+Lappeenranta Pulpin kirjasto,104357,61.1,28.4,1990,1996.0
+Lappeenranta Tirilä Pekkasenkatu,103123,61.1,28.2,1989,
+Lappeenranta kaupunki,107547,61.1,28.2,1882,1958.0
+Lappeenranta kaupunki,106568,61.1,28.2,1913,1913.0
+Lappeenranta keskusta 4,103116,61.1,28.2,2008,
+Lappeenranta lentoasema,101237,61.0,28.1,1950,
+Lappi Kaukola,101052,61.1,21.9,1923,2008.0
+Lappi Kulanperä,101053,61.1,21.8,1958,2008.0
+Lappi Tl Kaukola,106063,61.1,21.9,1923,1951.0
+Lapua,106303,62.9,23.2,1927,1928.0
+Lapua Haapakoski,101510,63.0,23.1,1960,1974.0
+Lapua Siirilä,101504,63.0,23.0,1935,1984.0
+Lapua Tiistenjoki,101515,62.9,23.3,1974,2001.0
+Lapua Tiistenjoki,101517,62.9,23.3,1978,1996.0
+Lapväärti,105455,62.3,21.5,1942,1953.0
+Lapväärti Härkmeri,105555,62.2,21.5,1954,1966.0
+Lapväärti Korsbäck,105745,62.2,21.7,1932,1939.0
+Laukaa Kuusa,101359,62.5,25.9,1958,1980.0
+Laukaa Lievestuore,107586,62.3,26.2,1949,1953.0
+Laukaa Nurmijärvi,101557,62.5,26.0,1966,1998.0
+Laukaa Nurmijärvi Jokihaara,101538,62.6,26.0,1961,1970.0
+Laukaa Pellosniemi,105700,62.4,26.0,1930,1951.0
+Laukaa Savio,101396,62.3,26.0,1988,1997.0
+Laukaa Äijälä Hyyppäänmäki,101558,62.5,26.0,1965,2005.0
+Laukaa Äijälä Häppälä,101556,62.5,26.0,1958,2002.0
+Lauritsala Mälkiä,107584,61.1,28.3,1944,1944.0
+Lavia,105867,61.6,22.6,1942,1966.0
+Lehtimäki,106060,62.8,23.9,1928,1930.0
+Lehtimäki,106356,62.8,24.0,1924,1928.0
+Lehtimäki Keskikylä,105977,62.8,23.9,1942,1951.0
+Leivonmäki,106264,61.9,26.1,1932,1935.0
+Leivonmäki,105950,61.9,26.1,1924,1926.0
+Leivonmäki Savanaho,105781,61.9,26.1,1938,1946.0
+Lemi Nuppola,105858,61.1,28.0,1936,1951.0
+Lemi Sairala,106143,61.0,27.7,1942,1952.0
+Lemland Nyhamn,100909,60.0,20.0,1958,
+Lempäälä Kaakila,106404,61.4,23.6,1964,1965.0
+Lempäälä Kaakila,101115,61.4,23.6,1949,1997.0
+Lempäälä Miemola,105530,61.3,23.8,1942,1958.0
+Leppävirta,105493,62.5,28.0,1922,1930.0
+Leppävirta Konnus,106384,62.6,27.8,1936,1939.0
+Leppävirta Kotalahti,106131,62.5,27.7,1942,1943.0
+Leppävirta Kotalahti,101573,62.6,27.6,1958,1989.0
+Leppävirta Leppävirta,105469,62.5,27.8,1936,1957.0
+Leppävirta Mustinmäki,106538,62.5,28.0,1922,1933.0
+Leppävirta Näädänmaa,106253,62.5,28.3,1942,1943.0
+Leppävirta Petromäki,105732,62.6,27.9,1935,1950.0
+Leppävirta Sorsakoski Osmajärvi,101408,62.5,27.7,1908,2000.0
+Lestijärvi kk,101678,63.5,24.7,1908,2001.0
+Lieksa Hattusaari,101618,63.2,29.7,1936,1974.0
+Lieksa Hattusaari,101625,63.2,29.7,1980,2002.0
+Lieksa Hattuvaara,101644,63.3,30.5,1974,2002.0
+Lieksa Hietajärvi,101650,63.2,30.7,1987,
+Lieksa Kivivaara,101774,63.6,30.2,2004,2009.0
+Lieksa Koli,101616,63.1,29.8,1969,
+Lieksa Lampela,101636,63.3,30.0,1946,
+Lieksa Ruunaa,101643,63.4,30.4,1958,2004.0
+Lieksa kpki,101642,63.3,30.0,1969,1984.0
+Lieto,106006,60.6,22.4,1942,1948.0
+Lieto Tammentaka,101070,60.6,22.4,1947,2017.0
+Liljendahl Michelspilton,106043,60.6,26.0,1960,1966.0
+Liljendal Mickelspiltom,101215,60.6,26.0,1900,1965.0
+Liljendal Sävträsk,105475,60.6,26.2,1925,1958.0
+Liminka,106250,64.8,25.5,1942,1945.0
+Liminka Aavikko,101798,64.9,25.5,1900,1966.0
+Liminka Konttinen,101795,64.8,25.5,1997,1998.0
+Liperi Ahonkylä Kulmala,101622,62.7,29.1,1941,1973.0
+Liperi Ahonkylä Leppilampi,101591,62.6,29.0,1965,1978.0
+Liperi Honkavaara,106563,62.7,29.5,1937,1953.0
+Liperi Joensuu lentoasema,101608,62.7,29.6,1955,
+Liperi Kaatamo,101611,62.5,29.2,1937,1999.0
+Liperi Liperinkylä,105450,62.5,29.4,1923,1966.0
+Liperi Liperinkylä Pitkäpelto,105951,62.5,29.4,1931,1942.0
+Liperi Tuiskavanluoto,101628,62.5,29.7,1997,
+Liperi Vaivio,101631,62.7,29.5,1923,1966.0
+Liperi Viinijärvi,101619,62.6,29.3,1970,1972.0
+Lohja Harjula,107147,60.2,24.1,2020,
+Lohja Leppäkorpi,100963,60.5,23.8,1968,
+Lohja Moisio,107543,60.3,24.1,2021,2022.0
+Lohja Nahkurintori,104331,60.3,24.1,1997,2006.0
+Lohja Nahkurintori 2,103144,60.3,24.1,2009,2020.0
+Lohja Outamo,106498,60.3,24.0,1900,1902.0
+Lohja Porla,100974,60.2,24.0,1949,
+Lohja Virkkalan terveysasema,104353,60.2,24.0,1988,2005.0
+Lohja kauppala,106577,60.3,24.1,1923,1955.0
+"Lohja, Keskusta",104106,60.3,24.1,2006,2009.0
+Lohtaja,106300,63.9,23.5,1925,1930.0
+Lohtaja Lohtajankylä,105667,64.0,23.5,1942,1962.0
+Lohtaja Marinkainen,105662,64.0,23.5,1938,1948.0
+Lohtaja Marinkainen,101671,64.0,23.5,1925,2008.0
+Lohtaja Marinkainen,105916,63.9,23.5,1950,1951.0
+Loimaa Karsattila,101121,60.9,23.0,1988,2008.0
+Loimaa Kauppala,105831,60.9,23.1,1943,1945.0
+Loimaa Vesikoski,101111,60.9,23.0,1961,1988.0
+Loimaa kaupunki,101099,60.9,23.0,1900,1965.0
+Loimaa rautatieasema,106491,60.9,23.1,1893,1895.0
+Lokalahti Varanpää,105759,60.7,21.4,1945,1953.0
+Loppi Halla,105657,60.7,24.4,1923,1924.0
+Loppi Hevosoja,101147,60.7,24.4,1968,2005.0
+Loppi Sajaniemi,106622,60.8,24.2,1945,1952.0
+Loppi Salonkylä,106550,60.8,24.2,1909,1914.0
+Loppi Vojakkala,101138,60.8,24.2,1943,2008.0
+Loviisa,104086,60.5,26.2,2014,2014.0
+Loviisa Boistö,100664,60.3,26.5,1915,
+Loviisa Kabböle,100661,60.3,26.1,2014,
+Loviisa Orrengrund,101039,60.3,26.4,1974,
+Loviisa Orrengrund aaltopoiju,108495,60.2,26.4,2025,
+Loviisa Valko,101031,60.4,26.2,1958,1971.0
+Loviisa keskusta,101032,60.5,26.2,1896,1979.0
+Luhanka Judinsalo,101362,61.7,25.5,1990,
+Luhanka Judinsalo,106030,61.7,25.7,1942,1966.0
+Luhanka Kirkonkylä,105566,62.8,25.7,1934,1941.0
+Luhanka Tammijärvi,101348,61.8,25.9,1967,2020.0
+Luhanka kirkonkylä,101347,61.8,25.7,1934,2009.0
+Lumijoki Ylipää,106044,64.9,25.2,1942,1943.0
+Lumparland Långnäs satama,151048,60.1,20.3,2012,
+Luopioinen Mustilahti,106105,61.4,24.7,1924,1951.0
+Luopioinen Padankoski,105577,61.4,24.8,1924,1966.0
+Luopioinen Säynäjärvi,107583,61.4,24.5,1946,1958.0
+Luoto Eugmo,101656,63.8,22.7,1955,2008.0
+Luoto Kirkonkylä,105778,63.7,22.8,1935,1950.0
+Luoto Risö,104330,63.7,22.8,1994,2001.0
+Luoto Vikarholmen,103153,63.7,22.8,2001,
+Luumäki Jurvola,106028,61.0,27.7,1942,1943.0
+Luumäki Kurvila,106113,60.9,27.4,1945,1948.0
+Luumäki Saareks,101227,61.0,27.2,1908,2007.0
+Luvia,105509,61.3,21.7,1925,1930.0
+Luvia Peränkylä,101055,61.3,21.7,1925,2010.0
+Längelmäki,106195,61.7,24.6,1925,1932.0
+Längelmäki Korvenkylä,105553,61.8,24.7,1942,1966.0
+Längelmäki Talviainen,106612,61.8,24.7,1943,1949.0
+Längelmäki Tunkelo,106054,61.7,24.7,1946,1953.0
+Längelmäki kirkonkylä,106611,61.7,24.7,1932,1934.0
+Maalahti,105963,62.9,21.5,1926,1934.0
+Maalahti Bergö,101473,63.0,21.2,1959,2008.0
+Maalahti Storskäret,107033,63.1,20.8,2019,
+Maalahti Strömmingsbådan,101481,63.0,20.7,1997,
+Maalahti Över-Malax,101472,63.0,21.6,1967,2001.0
+Maalahti Övermalax,105496,62.9,21.7,1942,1962.0
+Maaninka Haatala,106319,63.4,27.2,1936,1949.0
+Maaninka Halola,106047,63.2,27.3,1939,1966.0
+Maaninka Kurolanlahti,105926,63.1,27.2,1926,1939.0
+Maaninka Tuovilanlahti,105481,63.2,27.1,1936,1960.0
+Maaninka Varpasmaa,105726,63.2,27.0,1936,1939.0
+Maaninka Venäjänsaari,106299,63.1,27.3,1936,1937.0
+Maaria Hirvensalo,106584,60.4,22.2,1928,1928.0
+Maaria Hongastenranta,105814,60.4,22.2,1942,1944.0
+Maarianhamina Lotsberget,107383,60.1,19.9,2021,
+Maarianhamina Länsisatama,151029,60.1,19.9,2012,
+Maksamaa Kerklax,106254,63.2,22.1,1942,1943.0
+Maksamaa Maxmo,105478,63.2,22.1,1936,1937.0
+Mariehamn Ålandsvägen,108160,60.1,19.9,2025,
+Mariehamn Österleden,105404,60.1,19.9,2018,2019.0
+Marjaniemi majakka,106557,65.1,24.6,1911,1924.0
+Marttila Mäntsälä,105736,60.6,23.0,1942,1952.0
+Marttila Ollila,108518,60.6,23.0,1944,1944.0
+Marttila Prunkila,105876,60.6,22.8,1941,1966.0
+Masku,106369,60.5,22.0,1923,1928.0
+Masku Pappila,106035,60.6,22.1,1942,1948.0
+Masku tutka-asema,101098,60.6,22.1,1989,1997.0
+Mellilä Asema,106014,60.8,22.9,1942,1966.0
+Merijärvi Pirttimäki,101686,64.4,24.3,1909,1996.0
+Merijärvi Pirttimäki,101693,64.3,24.4,1908,1966.0
+Merikarvia,671969,61.8,21.5,1914,
+Merikarvia Alagrund,106468,61.9,21.4,1925,1957.0
+Merikarvia Köörtilä,106015,61.8,21.5,1937,1966.0
+Merikarvia Tuorila,101257,61.8,21.7,1958,
+Merimasku Sannainen,100916,60.5,21.8,1942,2008.0
+Messukylä Vehmainen,106048,61.5,23.8,1942,1945.0
+Metsäpirtti Hatakkala,106027,60.5,30.5,1931,1936.0
+Metsäpirtti Paukunmäki,105815,60.5,30.6,1931,1940.0
+Metsäpirtti Tappari,106266,60.6,30.7,1931,1934.0
+Miehikkälä Hauhia,101225,60.7,27.7,1922,2008.0
+Miehikkälä Saivikkala,105575,60.7,27.7,1922,1950.0
+Miehikkälä Suur-Miehikkälä,106449,60.7,27.5,1941,1944.0
+Mietoinen Ravea,101056,60.7,21.8,1969,1984.0
+Mietoinen Saari,101046,60.6,21.9,1958,2007.0
+Mikkeli Anttola Pihlajasalo,101404,61.7,27.8,1941,2009.0
+Mikkeli Harjumaa,105896,61.9,27.0,1942,1945.0
+Mikkeli Koskentaipale,106396,61.9,27.4,1942,1947.0
+Mikkeli Lentoasema AWOS,855522,61.7,27.2,1959,
+Mikkeli Liukkola,101409,61.7,27.1,1954,1979.0
+Mikkeli Otava,101403,61.7,27.1,1914,2011.0
+Mikkeli Pitkäaho,107590,62.0,27.3,2022,
+Mikkeli Pitkäaho,101415,62.0,27.3,1979,2007.0
+Mikkeli Pitkähiekka,101410,62.0,27.2,1956,2022.0
+Mikkeli Porrassalmenkatu,103149,61.7,27.3,2003,
+Mikkeli Rantakylä,101402,61.7,27.2,1926,2014.0
+Mikkeli Suonsaari,107573,61.7,27.3,1968,2000.0
+Mikkeli Tuppurala,106245,61.7,27.3,1942,1946.0
+Mikkeli Vilhonkatu,103984,61.7,27.3,1996,1996.0
+Mikkeli kaupunki,106556,61.7,27.3,1908,1929.0
+Mikkeli lentoasema,101398,61.7,27.2,1951,
+Mikkelin mlk Liukkola Ketola,101401,61.7,27.1,1953,1979.0
+Mouhijärvi Selkee,101271,61.5,23.0,1934,1994.0
+Mouhijärvi kirkonkylä,106552,61.5,23.0,1909,1915.0
+Muhos,105806,64.8,26.0,1922,1930.0
+Muhos Leppiniemi,101802,64.8,26.0,1968,2012.0
+Muhos kk Laitasaari,101788,64.8,26.0,1922,2008.0
+Multia Karhila,101536,62.5,24.8,2008,
+Multia Multiankylä,105874,62.4,24.8,1942,1948.0
+Multia Pirttiperä,101363,62.4,25.1,1991,
+Multia Sahrajärvi,101358,62.4,25.0,1968,2004.0
+Multia Sahrajärvi Linjala,101550,62.5,25.2,1982,1991.0
+Multia Sinervämäki,106320,62.4,24.9,1947,1949.0
+Multia Vehkoo,101523,62.5,24.7,1937,2008.0
+Multia Vehkoo Kangasaho,105945,62.6,24.8,1925,1947.0
+Multia Vehkoo Kivelä,105789,62.5,24.7,1941,1945.0
+Munsala Monäs,105570,63.5,22.3,1942,1961.0
+Munsala Storsved,105985,63.4,22.5,1935,1946.0
+Muolaa Kirkonkylä,105719,60.6,29.6,1925,1938.0
+Muolaa Koirala,105791,60.6,29.5,1931,1934.0
+Muolaa Kuusa,105711,60.6,29.0,1926,1928.0
+Muolaa Kyyrölä,105862,60.6,29.5,1942,1945.0
+Muolaa Leipäsuo,105434,60.6,29.1,1931,1945.0
+Muolaa Pölläkkälä,106083,60.7,29.6,1922,1927.0
+Muolaa Vihola,105983,60.5,29.4,1931,1938.0
+Muonio Alamuonio,101969,68.0,23.7,1946,2015.0
+Muonio Laukukero,101982,68.1,24.0,1996,
+Muonio Oustajärvi,106435,67.9,23.7,2013,
+Muonio Sammaltunturi,101983,68.0,24.1,1991,
+Muonio Särkijärvi,101975,67.9,23.9,1991,1999.0
+Muonio Tapojärvi,101970,67.5,23.7,1965,1995.0
+Muonio kirkonkylä,106511,68.0,23.7,1908,1944.0
+Muonio kk Alaniemi,101971,68.0,23.7,1946,1970.0
+Mustasaari,106029,63.1,21.7,1942,1947.0
+Mustasaari Björköby,101476,63.4,21.3,1951,1977.0
+Mustasaari Riimala,101474,63.0,21.8,1967,
+Mustasaari Sulva Forsbacken,101475,63.0,21.7,1962,2009.0
+Mustasaari Sulva Långmossen,101471,63.0,21.7,1965,2002.0
+Mustasaari Valassaaret,101464,63.4,21.1,1895,
+Mustasaari Vallgrund,106956,63.2,21.3,2019,
+Mynämäki Tiuvainen,105562,60.7,22.0,1942,1966.0
+Myrskylä Myllykylä,105545,60.7,25.8,1942,1951.0
+Mäntsälä Hirvihaara,103794,60.6,25.2,2015,
+Mäntsälä Ohkola,107609,60.6,25.1,1949,1952.0
+Mäntsälä Purola,101183,60.6,25.5,1987,2006.0
+Mänttä Raja-Aho,101327,62.0,24.7,1950,1995.0
+Mänttä kpki,101318,62.0,24.6,1950,1974.0
+Mäntyharju Halmeniemi,106007,61.3,27.2,1948,1953.0
+Mäntyharju Halmeniemi,101229,61.3,27.2,1948,2008.0
+Mäntyharju Paasola,101206,61.4,26.8,1903,1971.0
+Mäntyharju Pärnämäki,101205,61.3,26.6,1960,1970.0
+Mäntyharju Toivola,101208,61.5,26.7,1955,2008.0
+Mäntyharju Vanonen,105694,61.2,27.3,1943,1966.0
+Märket/Storby,100910,60.3,19.1,1885,1977.0
+Naantali Karvetti,104149,60.5,22.1,1989,1998.0
+Naantali Raula,100923,60.4,21.9,1987,2009.0
+Naantali keskusta,100936,60.5,22.0,1954,1988.0
+Naantali keskusta Asematori,100824,60.5,22.0,1999,
+Nakkila Järvikylä,105648,61.4,22.0,1942,1947.0
+Nakkila Kivialho,101083,61.4,22.1,1970,1996.0
+Nastola Kirkonkylä,106122,61.0,25.9,1942,1944.0
+Nastola Kukkasen koulu,104097,60.9,25.9,2015,
+Nastola Pajulahti,107582,61.0,26.0,1954,1956.0
+Nastola Rakokiventie siirrettävä,104091,60.9,26.0,2016,
+Nastola Ruuhijärvi,106138,61.0,26.0,1942,1945.0
+Nastola Villähti,106252,61.0,25.8,1927,1935.0
+Nauvo,106271,60.2,22.0,1942,1944.0
+Nauvo,105948,60.2,22.0,1922,1923.0
+Nauvo Seili,100665,60.2,22.0,2008,
+Nauvo Seili tutkimuslaitos,107145,60.2,22.0,1970,1975.0
+Nilsiä Konttimäki,106147,63.2,27.9,1942,1943.0
+Nilsiä Nilsiänkylä,105674,63.2,28.1,1942,1944.0
+Nilsiä Pieksä,101596,63.1,28.1,1948,2008.0
+Nilsiä Vuotjärvi,101604,63.2,28.3,1961,2009.0
+Nilsiä Vuotjärvi,101598,63.2,28.3,1929,1974.0
+Nilsiä kk Uitti,101597,63.2,28.1,1967,1993.0
+Nivala,105615,64.0,24.9,1924,1929.0
+Nokia Tottijärvi,101116,61.4,23.3,1959,
+Nokia Välikatu,108074,61.5,23.5,2025,
+Noormarkku Finpyy,105697,61.6,21.9,1935,1964.0
+Noormarkku Lassila,105490,61.6,22.2,1952,1966.0
+Norrskär,106265,63.2,20.6,1943,1944.0
+Norrskär/Mustasaari,101466,63.3,20.7,1904,1980.0
+Nousiainen Koljola,101071,60.6,22.1,1927,2009.0
+Nuijamaa Hiirenkylä,105687,61.0,28.6,1933,1940.0
+Nuijamaa Liiri,108148,60.9,28.7,1933,1945.0
+Nuijamaa Löysilampi,105633,61.0,28.7,1933,1940.0
+Nuijamaa Räihä,106070,61.0,28.5,1942,1945.0
+Nummi Huhti,106125,60.4,23.9,1941,1945.0
+Nummi-Pusula Kärkölä,101108,60.6,23.9,1942,2008.0
+Nurmes Höljäkkä,106621,63.5,29.5,1942,1944.0
+Nurmes Lipinlahti,101621,63.5,29.3,1968,1996.0
+Nurmes Mujejärvi,101763,63.8,29.5,1966,
+Nurmes Mujejärvi Riihivaara,107131,63.8,29.4,2019,
+Nurmes Palojärvi,105741,63.4,28.9,1942,1947.0
+Nurmes Porokylä,101770,63.6,29.1,1984,1993.0
+Nurmes Porokylä,106623,63.6,29.3,1942,1942.0
+Nurmes Valtimo,101743,63.7,28.8,1969,
+Nurmes Ylikylä,101761,63.6,29.1,1945,1971.0
+Nurmes Ylikylä,106533,63.7,29.1,1908,1940.0
+Nurmes keskusta,101772,63.6,29.1,1956,1967.0
+Nurmijärvi Kirkonkylä,105980,60.5,24.8,1942,1948.0
+Nurmijärvi Rajamäki,101136,60.5,24.7,1949,2009.0
+Nurmijärvi Röykkä,101149,60.5,24.7,1952,
+Nurmijärvi Röykkä,106454,60.5,24.6,1910,1920.0
+Nurmijärvi kirkonkylä,106566,60.5,24.8,1910,1912.0
+Nurmo,106222,62.9,22.9,1926,1928.0
+Nurmo Latikankylä,106174,62.9,23.0,1925,1927.0
+Närpiö 2,104077,62.5,21.3,2012,2012.0
+Närpiö Norrnäs,105595,62.6,21.1,1936,1951.0
+Närpiö Piolahti,104334,62.4,21.4,1993,2003.0
+Närpiö Pirttikylä,101470,62.7,21.7,1908,2008.0
+Närpiö Skrattnäs,106188,62.3,21.4,1924,1951.0
+Närpiö Ylimarkku,101467,62.6,21.5,1960,1993.0
+Närpiö Ylimarkku,101468,62.6,21.5,1961,2025.0
+Närpiö Ylimarkku Bodbacka,101469,62.7,21.3,1965,2004.0
+Närpiö Ylimarkku Räfsbäck,101484,62.6,21.5,1900,1965.0
+Närpiö Yttermark,105728,62.5,21.4,1942,1951.0
+Oravainen,106283,63.3,22.4,1922,1926.0
+Oravainen Karvat,106305,63.3,22.3,1941,1944.0
+Oravainen Kimo,101487,63.3,22.4,1943,2008.0
+Oravainen Kirkonkylä,105585,63.3,22.4,1942,1945.0
+Oravais Baggas,107581,63.2,22.5,1947,1950.0
+Orimattila Keituri,101167,60.8,25.4,1937,1996.0
+Orimattila Käkelä,101153,60.8,25.8,1952,2008.0
+Orimattila Viljamaa,105663,60.8,25.8,1925,1966.0
+Oripää,105594,60.9,22.7,1922,1925.0
+Oripää Teinikivi,101081,60.9,22.7,1968,2025.0
+Oripää kk,101072,60.9,22.7,1922,1982.0
+Orivesi Haavisto,105635,61.7,24.5,1942,1948.0
+Orivesi Hiedanmäki,101336,61.6,24.3,1997,1998.0
+Orivesi Onnistaipale,105853,61.7,24.3,1941,1951.0
+Orivesi Paunula,105906,61.7,24.4,1959,1960.0
+Orivesi Pehula,107580,61.7,24.3,1967,1969.0
+Orivesi Siitama,105489,61.6,24.2,1942,1966.0
+Orivesi Uiherla,101320,61.6,24.5,1909,2001.0
+Orivesi Vehkalahti,105822,61.7,24.4,1935,1938.0
+Orivesi Yliskylä,101321,61.6,24.3,1965,2009.0
+Orivesi keskusta,101322,61.7,24.3,1958,2006.0
+Orre,108494,60.2,26.4,2025,2025.0
+Oulainen Kirkonkylä,106152,64.3,24.8,1922,1949.0
+Oulainen Ohineva,101687,64.2,24.9,1969,2008.0
+Oulainen Oulaistenkylä,106368,64.3,24.8,1945,1947.0
+Oulainen Petäjäkoski,105521,64.3,24.6,1924,1925.0
+Oulainen keskusta,101684,64.3,24.9,1946,1980.0
+Oulainen rautatieasema,106525,64.3,24.8,1893,1895.0
+Oulu / Oulunsalo,101796,64.9,25.4,2000,2006.0
+Oulu Kaukovainio,108040,65.0,25.5,2023,
+Oulu Linnanmaa,101789,65.0,25.5,1959,1996.0
+Oulu Mustasuo,104286,65.1,25.4,1991,1995.0
+Oulu Nokela,103124,65.0,25.5,1979,
+Oulu Oulunsalo Pellonpää,101799,64.9,25.4,2007,2024.0
+Oulu Pateniemi,101791,65.1,25.4,1958,1981.0
+Oulu Pyykösjärvi,103126,65.0,25.5,1991,
+Oulu Santapankki,103807,65.2,25.0,2015,
+Oulu Simssi,104130,65.0,25.5,1979,1990.0
+Oulu Toppila,134248,65.0,25.4,1922,
+Oulu Vihreäsaari satama,101794,65.0,25.4,1996,
+Oulu Välivainio,104129,65.0,25.5,1979,1990.0
+Oulu kaupunki,107607,65.0,25.5,1883,1983.0
+Oulu keskusta 2,103125,65.0,25.5,1997,
+Oulu lentoasema,101786,64.9,25.3,1953,
+Oulun keskusta,104128,65.0,25.5,1988,1997.0
+Oulunkylä,106046,60.2,25.0,1922,1929.0
+Outokumpu Kokonvaara,101613,62.8,29.1,1967,2002.0
+Outokumpu Kuokkala,101593,62.7,28.9,1962,1998.0
+Outokumpu Kuusjärvi Sysmänkylä,101630,62.8,29.1,1937,1967.0
+Outokumpu Lukanvaara,101592,62.7,29.0,1967,1974.0
+Outokumpu Maljasalmi Sarvijärvi,101595,62.7,28.9,1965,2002.0
+Outokumpu Maljasalmi Voutilainen,101594,62.7,28.9,1967,2009.0
+Outokumpu Sukkulansalo,101615,62.8,29.1,1967,1987.0
+Outokumpu Sysmänkylä Suvisranta,101612,62.7,29.0,1933,2012.0
+Outokumpu Viuruniemi,101590,62.6,28.9,1961,
+Outokumpu keskusta,101588,62.7,29.0,1958,1979.0
+Paavola Pehkola Koskenkangas,105880,64.6,25.2,1942,1955.0
+Padasjoki Kellosalmi,105946,61.4,25.0,1942,1944.0
+Padasjoki Nikula,103810,61.3,25.3,1907,1944.0
+Padasjoki Syrjäntaka,101165,61.4,25.2,1956,2008.0
+Padasjoki Vesijako,107578,61.4,25.1,1948,1955.0
+Paimio Kajanoja,105621,60.5,22.7,1941,1966.0
+Paimio Ruokolinna,106212,60.5,22.8,1942,1966.0
+Paimio Taatila,101066,60.5,22.8,1949,1972.0
+Paltamo Keräsenvaara,101739,64.4,27.6,1987,1990.0
+Paltamo Uura,106192,64.5,27.9,1942,1946.0
+Parainen,104064,60.3,22.3,2010,
+Parainen Fagerholm,100924,60.1,21.7,1989,
+Parainen Parainen,100843,60.3,22.3,2013,2015.0
+Parainen Rumar,100926,60.1,21.6,1997,
+Parainen Utö,100908,59.8,21.4,1881,
+Parainen keskusta,100939,60.3,22.3,1958,1993.0
+Parikkala Kangaskylä,101456,61.5,29.5,1959,1972.0
+Parikkala Koitsanlahti,101254,61.4,29.5,1991,
+Parikkala Tarvaslampi,101451,61.7,29.4,1983,1992.0
+Parikkala kk,101442,61.6,29.5,1946,1982.0
+Parkano,105524,62.0,23.0,1926,1966.0
+Parkano Jokiharju,106091,62.0,23.0,1943,1959.0
+Parkano Kuivasjärvi,106050,62.1,23.0,1942,1947.0
+Parkano Lamminkoski,101299,62.1,23.0,1952,1998.0
+Parkano Sydänmaa,106269,62.0,22.8,1942,1954.0
+Parkano Vahojärvi,106210,61.9,23.2,1942,1949.0
+Parola lentokenttä,105390,61.0,24.4,1950,1962.0
+Pattijoki Jokela,101778,64.7,24.6,1958,1993.0
+Pattijoki Ylipää Nikkari,101777,64.7,24.7,1961,1993.0
+Pattijoki Ylipää Sorttanen,101780,64.7,24.7,1965,1971.0
+Pedersöre Lappfors,101664,63.5,23.2,1960,1988.0
+Pedersöre Vestersund,105890,63.7,22.7,1942,1959.0
+Pelkosenniemi Kirkonkylä,105514,67.2,27.5,1939,1940.0
+Pelkosenniemi Pyhätunturi,101958,67.0,27.2,1995,
+Pelkosenniemi Pyhätunturi / Energia,101960,67.0,27.2,1993,2010.0
+Pelkosenniemi Pyhätunturi / Mowie,101962,67.0,27.2,1999,2010.0
+Pelkosenniemi Pyhätunturi /Mowie/Polar,101961,67.0,27.2,1999,2010.0
+Pelkosenniemi kirkonkylä,101947,67.1,27.5,1968,
+Pello Alisen-Alposjärvi,106239,66.6,24.2,1960,1961.0
+Pello Ruuhijärvi,101910,66.9,24.7,1936,2004.0
+Pello Sirkkakoski,101912,66.7,24.4,1968,1988.0
+Pello Turtolankylä,101903,66.6,23.9,1908,2004.0
+Pello kirkonkylä,101914,66.8,24.0,1970,
+Perho,105661,63.2,24.4,1922,1930.0
+Perho Jänkä,106363,63.3,24.5,1942,1943.0
+Perho Salamajärvi,105693,63.3,24.5,1945,1965.0
+Perho Salamajärvi,101526,63.3,24.6,1945,1982.0
+Perho kk,101531,63.2,24.4,1922,1975.0
+Pernaja Sarvilahti,101038,60.5,26.1,1973,1985.0
+Perniö,105613,60.2,23.1,1942,1966.0
+Pertteli Haali,105552,60.5,23.4,1933,1966.0
+Pertteli Kaivola,105808,60.5,23.2,1942,1966.0
+Pertteli Kaivola Artela,106139,60.5,23.2,1950,1955.0
+Pertteli Kajala,106227,60.4,23.3,1942,1945.0
+Pertunmaa Laukkala,101393,61.5,26.3,1970,2006.0
+Pertunmaa Ruorasmäki,101370,61.6,26.4,1967,1991.0
+Perämeri aaltopoiju,137228,64.7,23.2,2012,
+Peräseinäjoki,106328,62.6,23.1,1928,1930.0
+Peräseinäjoki Haukineva,101502,62.6,22.9,1975,1993.0
+Peräseinäjoki Viitala,105605,62.6,23.0,1942,1953.0
+Peräseinäjoki pappila,106438,62.6,23.1,1929,1933.0
+Petolahti Nyby,105731,62.8,21.6,1943,1966.0
+Petsamo Maattivuono,106309,69.7,31.8,1935,1940.0
+Petäjävesi,105468,62.3,25.2,1924,1926.0
+Petäjävesi Kintaus,103813,62.3,25.4,2015,
+Petäjävesi Kuivasmäki,101355,62.3,25.1,1955,2008.0
+Petäjävesi Kuivasmäki,105579,62.4,25.3,1931,1966.0
+Petäjävesi Kumpu,105754,62.3,25.2,1942,1945.0
+Petäjävesi Petäjävedenkylä,105690,62.3,25.2,1942,1948.0
+Pieksämä Nikkarila,106288,62.3,27.2,1935,1947.0
+Pieksämäen mlk Naarajärvi,101413,62.3,27.0,1974,1993.0
+Pieksämäki,105776,62.2,26.8,1924,1930.0
+Pieksämäki,101411,62.3,27.1,1968,1996.0
+Pieksämäki Bovallius ammattiopisto,101407,62.3,27.2,1935,2008.0
+Pieksämäki Nikkarila,101399,62.3,27.2,1957,1971.0
+Pieksämäki Savontie,104108,62.3,27.2,2007,
+Pielavesi Rannankylä,105965,63.2,26.7,1922,1965.0
+Pielavesi Säviä,101564,63.2,26.7,1968,2009.0
+Pielavesi Säviä,101561,63.2,26.5,1958,1977.0
+Pielavesi Venetmäki,101562,63.3,27.0,1936,1977.0
+Pielavesi Venetmäki,106267,63.3,27.0,1936,1947.0
+Pielavesi Venetmäki,101569,63.3,27.0,1986,
+Pielavesi kk,101567,63.2,26.7,1977,1986.0
+Pielavesi kk liiketalo,101566,63.2,26.8,1976,1981.0
+Pielisjärvi,101635,63.3,30.0,1946,1971.0
+Pielisjärvi Aittokoski,106088,63.5,30.5,1934,1940.0
+Pielisjärvi Hattusaari,105885,63.2,29.7,1936,1947.0
+Pielisjärvi Jaakonvaara,106448,63.1,30.4,1937,1939.0
+Pielisjärvi Jongunjoki,107585,63.5,30.0,1953,1957.0
+Pielisjärvi Kivivaara,106441,63.6,30.2,1934,1939.0
+Pielisjärvi Kokkojärvi,106310,63.4,30.8,1934,1940.0
+Pielisjärvi Koli matkailuhotelli,101617,63.1,29.8,1966,1970.0
+Pielisjärvi Kuorajärvi,106098,63.1,30.3,1942,1950.0
+Pielisjärvi Nurmijärvi,105688,63.5,30.0,1935,1940.0
+Pielisjärvi Pankakoski,106440,63.3,30.1,1940,1944.0
+Pielisjärvi Partalanmäki,107577,63.3,30.0,1953,1960.0
+Pielisjärvi Sikovaara,105670,63.3,30.5,1948,1966.0
+Pielisjärvi Vieki,106136,63.5,29.6,1939,1942.0
+Pietarsaari,105860,63.7,22.7,1950,1966.0
+Pietarsaari Bottenviksvägen,103152,63.7,22.7,1994,
+Pietarsaari Kallan,101660,63.8,22.5,1995,
+Pietarsaari Korsgrundet,103979,63.7,22.7,1995,1996.0
+Pietarsaari Leppäluoto,101655,63.7,22.6,1955,1996.0
+Pietarsaari Leppäluoto,134250,63.7,22.7,1922,
+Pietarsaari Mässkär,100653,63.7,22.5,2013,
+Pietarsaari Östanlid,101658,63.7,22.7,1979,1995.0
+Pihlajavesi,105739,62.4,24.4,1930,1931.0
+Pihlajavesi Karhula,105526,62.3,24.2,1942,1966.0
+Pihlajavesi Lapin Koulu,105560,62.3,24.1,1932,1966.0
+Pihlajavesi Pihlajavedenkylä,105924,62.4,24.2,1942,1946.0
+Pihtipudas Ilosjoki,101547,63.3,25.6,1968,2003.0
+Pihtipudas Kirkonkylä,105987,63.4,25.6,1942,1944.0
+Pihtipudas Muurasjärvi,106134,63.5,25.2,1942,1945.0
+Pihtipudas Sydänmaa,105623,63.4,25.8,1935,1944.0
+Pihtipudas Tapiola,101548,63.4,25.6,1970,1996.0
+Piikkiö Yltöinen vertailuas,100942,60.4,22.5,1927,1973.0
+Piippola,105534,64.2,26.0,1924,1966.0
+Pirkkala Haga,106009,61.5,23.7,1922,1938.0
+Pirkkala Tampere-Pirkkala lentoasema,101118,61.4,23.6,1979,
+Pohja Fiskars,105897,60.1,23.5,1941,1948.0
+Pohja Kuovila,100964,60.1,23.4,1980,1982.0
+Pohja Pinjainen,100958,60.1,23.7,1910,1991.0
+Pohja Pohjankuru,106332,60.1,23.5,1942,1944.0
+Pohja Pohjankuru,100954,60.1,23.5,1941,1994.0
+Pohjankurun asema,100966,60.1,23.6,1997,1998.0
+Pohjois-Itämeri aaltopoiju,134220,59.2,21.0,1996,
+Polvijärvi Haapavaara,106485,62.9,29.3,1941,1946.0
+Polvijärvi Kinahmo,105973,62.9,29.5,1931,1936.0
+Polvijärvi Martonvaara,105518,63.0,29.4,1926,1949.0
+Polvijärvi Rauanlahti,106171,62.9,29.4,1931,1934.0
+Polvijärvi Sotkuma,105805,62.7,29.5,1942,1943.0
+Polvijärvi Teyrivaara,106316,63.0,29.1,1934,1937.0
+Polvijärvi Teyrivaara Ahola,106344,63.0,29.2,1934,1939.0
+Polvijärvi Teyrivaara Purola,106173,63.0,29.2,1937,1940.0
+Polvijärvi Vasaraniemi,106483,62.9,29.3,1909,1920.0
+Pomarkku,105571,61.7,22.0,1937,1966.0
+Pomarkku Längelmäki,106038,61.7,22.1,1942,1943.0
+Pomarkku kk,101275,61.7,22.0,1942,2004.0
+Pori Ahlainen,104288,61.7,21.6,1992,2004.0
+Pori Aittaluoto,104000,61.5,21.8,1999,2000.0
+Pori Hyvelä,105903,61.5,21.8,1941,1955.0
+Pori Isomäki,108440,61.5,21.8,2025,
+Pori Itätulli,104208,61.5,21.8,1988,2003.0
+Pori Itätulli 2,104101,61.5,21.8,2003,2005.0
+Pori Kaijakari,104600,61.6,21.4,2016,
+Pori Lampaluoto,104289,61.6,21.5,1993,2012.0
+Pori Lavia,101273,61.6,22.5,1903,2017.0
+Pori Mäntyluoto Kallo,134266,61.6,21.5,1925,
+Pori Paanakedonkatu,106420,61.5,21.8,2016,
+Pori Pastuskeri,103135,61.7,21.5,2012,
+Pori Tahkoluoto satama,101267,61.6,21.4,1996,
+Pori keskusta,103136,61.5,21.8,2006,2016.0
+Pori lentoasema,101044,61.5,21.8,1945,
+Pori lentoasema,101044,61.5,21.8,1945,
+Pori rautatieasema,101064,61.5,21.8,2008,2025.0
+Pornainen Halkia,106100,60.5,25.3,1943,1944.0
+Porvoo Bengtsby,101017,60.3,25.6,1937,2008.0
+Porvoo Emäsalo,101023,60.2,25.6,1974,
+Porvoo Emäsalo Vaarlahti,100669,60.2,25.6,2014,
+Porvoo Harabacka,101028,60.4,25.6,2006,
+Porvoo Hindhår,106075,60.4,25.5,1937,1966.0
+Porvoo Jernböle,101014,60.4,25.7,1957,2006.0
+Porvoo Kalbådagrund,101022,60.0,25.6,1977,
+Porvoo Kaupunki,106331,60.4,25.7,1942,1943.0
+Porvoo Kerkkoo,105578,60.5,25.6,1942,1966.0
+Porvoo Kiiala N-17,104214,60.4,25.6,1983,1994.0
+Porvoo Kilpilahti satama,100683,60.3,25.5,2014,
+Porvoo Lehtimäki,101027,60.4,25.6,2006,2006.0
+Porvoo Mannerheiminkatu,104029,60.4,25.7,2004,
+Porvoo Mustijoki,103139,60.4,25.6,1991,
+Porvoo Norrveckoski,101018,60.4,25.4,1942,2007.0
+Porvoo Nyby,103140,60.3,25.5,2011,
+Porvoo Riemari,104308,60.3,25.5,1992,2012.0
+Porvoo Svartbäck,103141,60.3,25.5,2013,
+Porvoo Svartbäck,106081,60.3,25.5,1931,1936.0
+Porvoo Svartså,105580,60.4,25.6,1942,1944.0
+Porvoo Vanha Porvoo,107625,60.4,25.7,2022,2023.0
+Posio,101883,66.1,28.1,1968,2004.0
+Posio Lehtiniemi,105907,66.2,28.0,1942,1945.0
+Posio Miekkasaari,106407,66.2,28.1,1930,1932.0
+Posio Perä-Posio,101874,66.2,27.9,1950,1993.0
+Posio Raistakka,101881,66.0,28.2,1968,
+Pudasjärvi Aittojärvi,105748,65.3,26.8,1927,1929.0
+Pudasjärvi Jaurakkajärvi,101812,65.2,27.6,1968,
+Pudasjärvi Kollaja,105494,65.4,26.7,1930,1962.0
+Pudasjärvi Korpinen,105582,65.2,27.8,1942,1956.0
+Pudasjärvi Korpisenkylä,101810,65.1,27.5,1911,2001.0
+Pudasjärvi Kurenalus,101806,65.4,27.0,1949,1999.0
+Pudasjärvi Livonkylä,106398,65.5,26.8,1930,1932.0
+Pudasjärvi Pudasjärvenkylä,106226,65.4,27.0,1942,1948.0
+Pudasjärvi Sarajärvi,105740,65.8,27.3,1939,1940.0
+Pudasjärvi Sarakylä,101877,65.8,27.3,1968,
+Pudasjärvi Simojärvi,106469,65.9,27.2,1909,1913.0
+Pudasjärvi Sotkajärvi,101811,65.3,27.3,1934,1988.0
+Pudasjärvi Syöte,101878,65.6,27.7,1979,1989.0
+Pudasjärvi kirkonkylä,107576,65.4,26.9,1908,1911.0
+Pudasjärvi lentokenttä,101805,65.4,27.0,1999,
+Pudasjärvi maatalousoppilaitos,101804,65.4,27.0,1999,2007.0
+Pukkila Kanteleenkylä,105483,60.7,25.7,1935,1962.0
+Pulkkila kk,101703,64.3,25.9,1933,2008.0
+Punkalaidun Haviokoski,105894,61.2,23.0,1937,1947.0
+Punkalaidun Koskioinen,106313,61.1,23.2,1952,1966.0
+Punkalaidun Kostila,107564,61.1,23.1,1946,1962.0
+Punkalaidun Liitsola,105618,61.2,23.2,1954,1966.0
+Punkalaidun Oriniemi,101113,61.2,23.2,1967,2002.0
+Punkalaidun Parrila,105767,61.2,23.0,1937,1938.0
+Puolanka Kotila,101830,64.7,28.0,1992,
+Puolanka Kotila,101813,64.6,27.7,1968,1989.0
+Puolanka Paljakka,101831,64.7,28.1,2009,
+Puolanka Rasinkylä,101815,64.8,27.9,1987,1991.0
+Puolanka Rasinkylä,101827,64.8,28.0,1990,1992.0
+Puolanka kirkonkylä,101808,64.8,27.7,1908,1972.0
+Puolanka kk,101814,64.9,27.7,1971,1988.0
+Purmo Ylipurmo,105659,63.5,23.1,1942,1966.0
+Pusula Karisjärvi,105550,60.5,24.0,1935,1966.0
+Pusula Kirkonkylä,106140,60.5,24.0,1942,1945.0
+Pusula Kärkölä,106532,60.6,24.0,1907,1907.0
+Pusula Kärkölä,105856,60.6,24.0,1941,1966.0
+Pusula Suomela,107575,60.5,24.1,1952,1954.0
+Puumala,105898,61.6,28.2,1927,1930.0
+Puumala Hurissalo,105889,61.5,27.9,1934,1948.0
+Puumala Sorjola,101422,61.6,28.1,1969,2008.0
+Puumala Vesiniemi,101429,61.6,28.2,1968,1998.0
+Puumala kirkonkylä,150168,61.5,28.2,2012,
+Puumala kirkonkylä Hiisivuori,101435,61.5,28.2,1990,2014.0
+Pyhtää Kangasmäki siirrettävä,106414,60.5,26.7,2015,2015.0
+Pyhtää Siltakylä,101216,60.5,26.7,1935,1965.0
+Pyhtää lentokenttä,107029,60.5,26.6,2019,
+Pyhäjoki Limingankylä,108519,64.4,24.6,1942,1942.0
+Pyhäjoki Pirttikoski,106177,64.4,24.4,1924,1931.0
+Pyhäjoki Yppäri,105627,64.4,24.1,1948,1966.0
+Pyhäjärvi Hiidenkylä,105878,63.6,25.7,1941,1966.0
+Pyhäjärvi Hiidenniemi,101706,63.6,25.5,1992,2024.0
+Pyhäjärvi Kirkonkylä,106386,63.7,26.0,1945,1947.0
+Pyhäjärvi Mäkikylä,101718,63.5,26.1,1968,1996.0
+Pyhäjärvi Ojakylä,101705,63.7,25.7,1990,
+Pyhäjärvi Ol Hiidenkylä,101696,63.6,25.7,1941,1993.0
+Pyhäjärvi Ol Liittoperä,101713,63.8,26.2,1961,2001.0
+Pyhäjärvi Ol Lohvanperä,101714,63.8,26.1,1965,2009.0
+Pyhäjärvi Ol Pyhäsalmi,101709,63.7,26.0,1959,1982.0
+Pyhäjärvi Ol Ramila Kuusenmäki,101723,63.7,26.2,1971,2009.0
+Pyhäjärvi Ol Vuohtomäki,101710,63.6,26.1,1908,1981.0
+Pyhäjärvi Pohjankylä,105863,64.5,24.3,1940,1943.0
+Pyhäjärvi Pyhäsalmi,106387,63.7,26.0,1942,1944.0
+Pyhäjärvi Salitsanranta,106628,60.8,30.2,1942,1944.0
+Pyhäntä Ahokylä,101715,64.1,26.5,1967,1986.0
+Pyhäntä Leiviskä,106243,64.1,26.3,1942,1943.0
+Pyhäntä Tavastkenkä,101716,64.1,26.1,1964,1972.0
+Pyhäntä Tavastkenkä,101724,64.1,26.5,1974,2006.0
+Pyhäntä Viitamäki,105750,64.0,26.3,1928,1935.0
+Pyhäntä Viitamäki,101722,63.9,26.4,1971,2002.0
+Pyhäntä kirkonkylä,108517,64.1,26.3,1928,1928.0
+Pyhäranta Rohdainen,105842,61.0,21.5,1942,1966.0
+Pyhäselkä Mulo,106360,62.5,29.8,1924,1929.0
+Pylkönmäki Kukankylä,105589,62.7,24.8,1925,1953.0
+Pylkönmäki Kukonkylä,106571,62.6,24.7,1941,1952.0
+Pylkönmäki kirkonkylä,106570,62.7,24.8,1910,1911.0
+Pälkäne Kirpu,105703,61.4,24.2,1954,1967.0
+Pälkäne Myttäälä,101134,61.3,24.2,1928,2006.0
+Pälkäne Onkkaala,106595,61.4,24.3,1925,1932.0
+Pälkäne Padankoski,101146,61.4,24.8,1936,2008.0
+Pöytyä Kaulanperä,105442,60.8,22.8,1930,1965.0
+Pöytyä Kyöstilä,101080,60.8,22.7,1967,1975.0
+Pöytyä Vauranoja,105461,60.8,22.7,1942,1966.0
+Pöytyä Yläne,101093,60.9,22.4,1975,
+Raahe,105995,64.7,24.5,1924,1956.0
+Raahe Heikinkari,100651,64.7,24.4,1908,
+Raahe Lapaluoto,100540,64.7,24.4,1922,
+Raahe Lapaluoto,103145,64.7,24.4,1982,
+Raahe Lapaluoto satama,101785,64.7,24.4,1990,
+Raahe Nahkiainen,101775,64.6,23.9,1997,
+Raahe Ollinsaari,104315,64.7,24.5,1967,2001.0
+Raahe Pattijoki,101782,64.7,24.7,1973,2009.0
+Raahe Saloinen,101781,64.6,24.5,1972,1977.0
+Raahe Saloinen,104314,64.7,24.5,1977,2004.0
+Raahe Varikko,104294,64.7,24.5,1982,2009.0
+Raahe keskusta,103147,64.7,24.5,2005,
+Raasepori Jussarö,100965,59.8,23.6,1990,
+Raasepori Karjaa,108098,60.1,23.7,2023,
+Raippaluoto,105467,63.2,21.4,1942,1966.0
+Raisio Ihala,106630,60.5,22.2,2017,
+Raisio Kaanaa,104347,60.5,22.1,1989,2007.0
+Raisio Kaanaa Sakunpiha,106419,60.5,22.1,2016,
+Raisio Kaanaan koulu,100804,60.5,22.1,2008,2015.0
+Raisio keskusta,100844,60.5,22.2,1989,2017.0
+Rantasalmi Huvila,106375,62.0,28.3,1920,1957.0
+Rantasalmi Kolkonpää,105737,62.0,28.3,1933,1948.0
+Rantasalmi Kolkontaipale,105833,62.0,28.2,1933,1966.0
+Rantasalmi Niemelä,106576,62.0,28.3,1933,1945.0
+Rantasalmi Osikonmäki,101427,62.0,28.3,1965,1972.0
+Rantasalmi Parkumäki,105441,62.0,28.5,1939,1951.0
+Rantasalmi Repomäki,105900,62.2,28.3,1942,1944.0
+Rantasalmi Rukkasluoto,101436,62.1,28.6,1997,
+Rantasalmi Tuusmäki,101426,62.0,28.1,1942,2008.0
+Rantsila,106175,64.5,25.7,1927,1966.0
+Ranua,101867,65.9,26.6,1968,1996.0
+Ranua Aho,108133,66.2,26.1,2024,
+Ranua Palovaara,101871,66.1,26.1,1976,2005.0
+Ranua Ranuankylä,106034,65.9,26.5,1942,1947.0
+Ranua Ruona,106591,66.0,26.1,1920,1921.0
+Ranua Simojärvi,105539,65.9,27.0,1930,1963.0
+Ranua Suhanko Palovaara,108156,66.1,26.1,2024,
+Ranua Ylimaa Palovaara,107603,66.2,26.1,1933,1952.0
+Ranua Yliportimo,101862,66.1,26.2,1933,1971.0
+Ranua kk,101861,65.9,26.5,1962,2008.0
+Ranua lentokenttä,101873,66.0,26.4,2008,
+Raualampi Toholahti,106293,62.6,26.9,1941,1942.0
+Rauma Kulamaa,106123,61.0,21.7,1932,1949.0
+Rauma Kuuskajaskari,101045,61.1,21.4,1955,1999.0
+Rauma Kylmäpihlaja,101061,61.1,21.3,1990,
+Rauma Petäjäs,134224,61.1,21.4,1933,
+Rauma Pidesluoto,671970,61.1,21.4,1908,
+Rauma Pyynpää,105427,61.1,21.5,2018,
+Rauma Sampaanala 2,104361,61.1,21.5,1996,1997.0
+Rauma Sinisaari,778578,61.1,21.5,1986,
+Rauma Sorkka,105637,61.2,21.6,1942,1947.0
+Rauma Tarvonsaari Hallikatu,103113,61.1,21.5,2002,
+Rauma aaltopoiju,107169,61.2,21.1,2020,2020.0
+Rauma kpki,101047,61.1,21.5,1951,1976.0
+Rauma Äyhö,101054,61.2,21.6,1951,2008.0
+Raumanväylä aaaltopoiju,107215,61.1,21.2,2020,2020.0
+Rautalampi,105681,62.8,26.7,1925,1930.0
+Rautalampi Hankamäki,105816,62.5,26.9,1936,1937.0
+Rautalampi Kerkonjoensuu,106347,62.8,26.7,1943,1944.0
+Rautalampi Rastu,101565,62.7,26.8,1975,2008.0
+Rautalampi Rautalamminkylä,106297,62.6,26.7,1938,1939.0
+Rautalampi Toholahti,106110,62.6,26.9,1932,1948.0
+Rautavaara Ala-Luosta,101599,63.3,28.5,1968,
+Rautavaara Kirkonkylä Jukola,105857,63.5,28.3,1927,1941.0
+Rautavaara Kirkonkylä Pappila,106208,63.5,28.3,1936,1941.0
+Rautavaara Saarela,108520,63.5,28.3,1927,1927.0
+Rautavaara Tiilikka,101752,63.5,28.5,1948,1970.0
+Rautavaara Ylä-Luosta,101603,63.4,28.7,1976,
+Rautavaara pappila,106613,63.5,28.3,1908,1921.0
+Rautio,105970,64.1,24.2,1927,1949.0
+Rautio kk,101688,64.1,24.2,1986,1992.0
+Rautjärvi,106364,61.3,29.1,1926,1966.0
+Rautjärvi Ilmee,108521,61.3,29.4,1926,1927.0
+Rautjärvi Simpele Kangaskoski,101253,61.4,29.4,1908,2016.0
+Rautjärvi kirkonkylä,106547,61.3,29.3,1909,1912.0
+Reisjärvi,101676,63.7,24.8,1946,1965.0
+Reisjärvi Kalaja,106284,63.7,25.1,1934,1937.0
+Reisjärvi Kirkonkylä,106340,63.6,24.9,1942,1943.0
+Reisjärvi Levonperä,101697,63.7,25.0,1934,2008.0
+Renko,106281,60.9,24.3,1928,1930.0
+Renko Uusikylä,106346,60.9,24.3,1942,1945.0
+Revonlahti,105462,64.7,24.9,1942,1966.0
+Riihimäki Kara,101137,60.8,24.8,1956,1973.0
+Ristiina Heimari,106574,61.5,27.2,1913,1915.0
+Ristiina Himalansaari,101235,61.4,27.5,1900,1965.0
+Ristiina Isopappila,106135,61.5,27.3,1926,1931.0
+Ristiina Korpelankylä,105959,61.4,27.4,1935,1940.0
+Ristiina Kylälahti,105771,61.4,27.4,1939,1947.0
+Ristijärvi Hiisijärvi,101744,64.4,28.6,1939,1968.0
+Ristijärvi Hiisijärvi,101748,64.4,28.6,1938,2015.0
+Ristijärvi Kivikylä,101751,64.5,28.2,1968,2005.0
+Ristijärvi Koskenkylä,101817,64.5,28.4,1960,1984.0
+Ristijärvi Mustavaara,101753,64.5,28.6,1978,
+Ristijärvi Pyhäntä Karhuvaara,101750,64.4,28.5,1969,1978.0
+Ristijärvi kirkonkylä,106573,64.5,28.2,1911,1941.0
+Rovaniemen mlk Hirvas,101858,66.4,25.4,1955,1971.0
+Rovaniemen mlk Marrasjärvi,101925,66.9,25.2,1982,1991.0
+Rovaniemen mlk Meltaus,101921,66.9,25.2,1960,1981.0
+Rovaniemen mlk Pekkala Kivalokangas,101865,66.3,26.8,1967,1996.0
+Rovaniemen mlk Pekkala Telkkälä,101869,66.3,26.9,1968,1991.0
+Rovaniemen mlk Pisavaara,101855,66.3,25.2,1963,1985.0
+Rovaniemen mlk Pisavaara,101853,66.3,25.2,1963,1968.0
+Rovaniemen mlk Törmänki,101916,66.9,25.0,1992,1999.0
+Rovaniemen mlk Vanttauskoski,101866,66.4,26.7,1967,1975.0
+Rovaniemi Apukka,101933,66.6,26.0,1939,
+Rovaniemi Etelärinne,103815,66.5,25.7,2015,2017.0
+Rovaniemi Jaatila,101856,66.3,25.3,1958,2008.0
+Rovaniemi Juotasniemi,101864,66.3,26.9,1961,2010.0
+Rovaniemi Jääskö,101923,67.0,25.1,1968,1996.0
+Rovaniemi Kilvenaapa,101870,66.2,26.2,1974,2008.0
+Rovaniemi Korkalovaara,101924,66.5,25.6,1975,1985.0
+Rovaniemi Lehtojärvi,101922,66.6,25.4,1948,2008.0
+Rovaniemi Lehtojärvi,106051,66.6,25.4,1962,1966.0
+Rovaniemi Misi,101935,66.6,26.7,1959,2013.0
+Rovaniemi Pekkala,101868,66.4,26.8,1957,1996.0
+Rovaniemi Pirttikoski,101875,66.4,27.1,1957,2008.0
+Rovaniemi Rovakatu,103816,66.5,25.7,2015,
+Rovaniemi Saarijärvi,105620,66.2,26.3,1934,1966.0
+Rovaniemi Vennivaara,101927,66.5,25.6,1991,
+Rovaniemi Viirinkylä,106580,66.4,26.6,1928,1944.0
+Rovaniemi Vikajärvi,105500,66.6,26.3,1949,1962.0
+Rovaniemi keskusta,101931,66.5,25.7,1900,1965.0
+Rovaniemi kirkonkylä,106505,66.5,25.8,1905,1916.0
+Rovaniemi lentoasema,101920,66.6,25.8,1951,
+Rovaniemi lentoasema AWOS,137190,66.6,25.8,1999,
+Rovaniemi mlk Marrasjärvi,101926,66.9,25.1,1991,1992.0
+Rovaniemi ratapiha länsipää,107574,66.5,25.7,1957,1959.0
+Rovaniemi rautatieasema,101928,66.5,25.7,1997,
+Rovaniemi tutka-asema,101929,66.6,25.8,1989,2001.0
+Ruokolahti Immola,108525,61.2,28.9,1944,1944.0
+Ruokolahti Inkilänmäki,105508,61.4,28.7,1935,1952.0
+Ruokolahti Kalpiinviita,106107,61.4,28.8,1935,1962.0
+Ruokolahti Kietävälä,103892,61.4,28.3,1909,1935.0
+Ruokolahti Kotalahti Sipinen,101242,61.4,28.7,1967,2009.0
+Ruokolahti Kotaniemi,101248,61.4,28.7,1998,
+Ruokolahti Kotaniemi,101249,61.4,28.7,1900,1965.0
+Ruokolahti Kotaniemi,101238,61.4,28.7,1935,1998.0
+Ruokolahti Kotaniemi,105652,61.4,28.7,1941,1942.0
+Ruokolahti Kotaniemi Latosuo,101241,61.4,28.7,1935,1973.0
+Ruokolahti Kurrola,106582,61.4,28.7,1935,1952.0
+Ruokolahti Rasila,106012,61.3,28.8,1942,1946.0
+Ruokolahti Syyspohja,105782,61.4,28.6,1935,1966.0
+Ruokolahti Syyspohja,101243,61.4,28.6,1967,1983.0
+Ruokolahti Tainionkoski,105653,61.2,28.8,1931,1937.0
+Ruokolahti Valkjärvi,101244,61.4,28.6,1935,1995.0
+Ruokolahti Virmutjoki,106094,61.4,28.8,1935,1966.0
+Ruotsinpyhtää Keitala,101033,60.4,26.4,1970,2008.0
+Ruotsinpyhtää Reimars,101034,60.4,26.4,1971,1993.0
+Ruotsinpyhtää Ruotsinkylä,106373,60.6,26.5,1942,1948.0
+Ruotsinpyhtää Tesjoki,101035,60.4,26.4,1971,1981.0
+Ruovesi Kekkonen,101334,61.9,24.0,1986,2008.0
+Ruovesi Tuuhonen,105764,62.1,24.2,1937,1966.0
+Ruovesi Visuvesi,106280,62.1,23.9,1942,1943.0
+Ruskeala Haapavaara,105699,61.9,30.4,1936,1940.0
+Ruskeala Jänisjärvi,106579,61.9,31.0,1927,1927.0
+Ruskeala Kirkkolahti,105832,62.0,30.8,1935,1940.0
+Ruskeala Matkaselkä,105768,62.0,30.6,1930,1940.0
+Rymättylä,105984,60.4,22.0,1925,1930.0
+Rymättylä kk,100915,60.4,22.0,1925,2008.0
+Räisälä Räisälänkylä,106058,60.9,29.8,1942,1945.0
+Rääkkylä,105964,62.3,29.6,1927,1930.0
+Rääkkylä Iso-pappila,106537,62.3,29.6,1927,1935.0
+Rääkkylä kirkonkylä,101450,62.3,29.6,1971,
+Saari Kirkonkylä,106289,61.7,29.8,1942,1944.0
+Saarijärvi Häkkilä,101546,62.8,25.5,1968,1973.0
+Saarijärvi Kalmari,105773,62.8,25.0,1942,1948.0
+Saarijärvi Kalmari,101551,62.8,25.0,1992,2008.0
+Saarijärvi Lannevesi,105766,62.6,25.4,1942,1943.0
+Saarijärvi Leuhunkoski,101540,62.7,25.3,1960,1992.0
+Saarijärvi Tarvaala,106001,62.7,25.3,1942,1944.0
+Saarijärvi Tarvaala,101552,62.7,25.3,1939,1966.0
+Sahalahti Tursola,105559,61.5,24.4,1942,1944.0
+Sakkola Petäjärvi,106381,60.6,30.2,1931,1940.0
+Salla Hirvasvaara,105971,66.5,28.6,1942,1943.0
+Salla Kelloselkä,101956,66.9,29.0,1949,
+Salla Kursu,101953,66.8,28.1,1948,2004.0
+Salla Kurtinkylä,105601,66.9,30.3,1936,1940.0
+Salla Naruska,101966,67.2,29.2,1999,
+Salla Naruska,101964,67.2,29.2,1960,2002.0
+Salla Naruskajärvi,101965,67.4,29.4,1954,1992.0
+Salla Salmivaara Lakijänkä,101955,66.8,28.3,1965,2010.0
+Salla Salmivaara Lumimaa,101954,66.8,28.3,1961,1991.0
+Salla Tuntsa,102010,67.6,29.8,1970,1974.0
+Salla Tuutikylä,106234,66.6,29.8,1936,1940.0
+Salla Vuorikylä,106351,66.8,30.2,1936,1940.0
+Salla Värriötunturi,102012,67.7,29.6,1971,
+Salla kirkonkylä,101959,66.8,28.7,1960,
+Salla kk,101951,66.8,28.7,1960,1999.0
+Salmi,106166,62.4,31.8,1929,1930.0
+Salmi Käenselkä,106377,61.7,32.0,1931,1945.0
+Salmi Käsnäselkä,108149,61.7,32.0,1934,1943.0
+Salmi Manssila,105802,61.3,32.2,1931,1935.0
+Salmi Orusjärvi,105784,61.5,32.1,1931,1939.0
+Salmi Tulema,105871,61.4,31.9,1931,1944.0
+Salo Hakostaro,106109,60.4,23.1,1963,1966.0
+Salo Kiikala lentokenttä,100967,60.5,23.6,2002,
+Salo Kärkkä,100955,60.4,23.1,1936,
+Salo Suomusjärvi,100961,60.3,23.7,1970,2012.0
+Saloinen Savolahti,108524,64.7,24.5,1939,1941.0
+Saltvik Haga,106534,60.3,20.0,1908,1912.0
+Saltvik Kvarnbo,100913,60.3,20.0,1926,1999.0
+Saltvik Kvarnbo,106126,60.3,20.1,1926,1948.0
+Sammatti Kirkonkylä,105933,60.3,23.8,1942,1949.0
+Sauvo Koorila,105875,60.4,22.7,1942,1958.0
+Sauvo Osmalahti,103811,60.4,22.6,1909,1941.0
+Savitaipale,105480,61.2,27.7,1937,1966.0
+Savitaipale Hiidenmäki,108522,61.2,27.7,1945,1946.0
+Savitaipale Kirkonkylä,105939,61.2,27.7,1942,1950.0
+Savitaipale Kirkonkylä Raitola,106018,61.2,27.7,1943,1945.0
+Savitaipale Peltoinlahti,101228,61.2,27.7,1937,1993.0
+Savitaipale Turtiainen,108523,61.2,27.7,1947,1947.0
+Savonlinna,105929,61.9,28.9,1924,1926.0
+Savonlinna Haapasalmi,106418,61.9,28.9,2016,
+Savonlinna Juvola,101432,62.1,28.8,1986,1996.0
+Savonlinna Lataatsilta,101440,61.9,28.8,1900,1965.0
+Savonlinna Laukansaari,101423,61.8,28.8,1942,
+Savonlinna Olavinkatu,104045,61.9,28.9,2004,
+Savonlinna Punkaharju Laukansaari,101441,61.8,29.3,1904,
+Savonlinna Ruunavuori,101434,61.8,28.8,1990,2010.0
+Savonlinna Savonranta,101448,62.2,29.3,1908,
+Savonlinna Sääminki Niittylahti,101439,62.0,28.8,1936,1965.0
+Savonlinna kaupunki,106490,61.9,28.9,1892,1896.0
+Savonlinna lentoasema,101430,61.9,28.9,1974,
+Savonranta Leivonmäki,101447,62.3,29.1,1941,2006.0
+Savonranta Vihtari,105755,62.3,29.1,1939,1941.0
+Savonranta Vihtari,101457,62.2,29.4,1900,1965.0
+Savonranta Vuokala,106017,62.2,29.2,1942,1945.0
+Savukoski Ainijärvi,102013,67.8,29.4,1992,2009.0
+Savukoski Kemihaara RJV,102011,68.0,29.0,1960,1992.0
+Savukoski Martinkylä,106180,67.5,28.5,1942,1942.0
+Savukoski Tanhua,101946,67.4,27.7,1967,1976.0
+Savukoski Tulppio,107565,67.8,29.2,2022,
+Savukoski Värriö,101957,67.5,28.0,1939,2010.0
+Savukoski kirkonkylä,101952,67.3,28.2,1934,
+Seinäjoki Pelmaa,101486,62.9,22.5,1927,
+Seinäjoki Vapaudentie,104268,62.8,22.8,1993,2011.0
+Seinäjoki Vapaudentie 6a,103110,62.8,22.8,2011,
+Seinäjoki keskusta,101490,62.8,22.9,1926,1997.0
+Seinäjoki rautatieasema,106476,62.8,22.9,1893,1907.0
+Selkämeri aaltopoiju,134246,61.8,20.2,2011,
+Sievi Vanhakirkko,106330,64.0,24.4,1942,1943.0
+Siikainen Haapakoski,105473,61.8,21.9,1942,1966.0
+Siikainen Sammi,106049,61.9,22.0,1923,1944.0
+Siikajoki Kirkonkylä,106257,64.8,24.8,1922,1955.0
+Siikajoki Ruukki,101787,64.7,25.1,1911,
+Siikalatva Kestilä,101717,64.4,26.3,1908,
+Siilinjärvi Kolmisoppi,108123,63.2,27.7,2023,
+Siilinjärvi Kuopio lentoasema,101570,63.0,27.8,1945,
+Siilinjärvi Kuopio lentoasema,101570,63.0,27.8,1945,
+Siilinjärvi Kuusela,108481,63.1,27.7,2025,
+Siilinjärvi Kuuslahti,107026,63.1,27.8,2018,
+Siilinjärvi Murtomäki,106629,63.1,27.7,2017,
+Siilinjärvi Musti,105425,63.2,27.7,2019,
+Siilinjärvi Pahkamäki,104099,63.2,27.8,2015,
+Siilinjärvi Pöljä,108516,63.1,27.6,1937,1939.0
+Siilinjärvi Ranta,107542,63.1,27.8,2021,
+Siilinjärvi Sorakuja,104017,63.1,27.7,2002,
+Siilinjärvi Sulkavanniitty,107268,63.1,27.7,2020,2022.0
+Siilinjärvi Tarinaharju,105949,63.1,27.7,1925,1944.0
+Siilinjärvi Vuorela,104044,63.0,27.7,2008,2009.0
+Siilinjärvi Vuorelantie,107135,63.0,27.7,2019,2021.0
+Simo Maksniemi,101845,65.7,24.8,1976,2009.0
+Simo Maksniemi,105587,65.7,24.8,1942,1966.0
+Simo Ruona,106522,66.0,26.1,1916,1920.0
+Simo Simoniemi,101841,65.7,24.9,1926,2008.0
+Sipoo Eestiluoto,101029,60.1,25.2,2008,2021.0
+Sipoo Hindsby,105930,60.3,25.2,1924,1962.0
+Sipoo Itätoukki,105392,60.1,25.2,2017,
+Sipoo Löparö,104309,60.2,25.4,1987,2000.0
+Sipoo Löparö 2,103999,60.2,25.4,2000,2011.0
+Sipoo Martinkylä,101019,60.4,25.2,1968,1996.0
+Sipoo Nikkilä,106421,60.4,25.3,2016,2016.0
+Sipoo Norrkullalandet,105718,60.2,25.3,1942,1953.0
+Sipoo Talma,101020,60.4,25.2,1968,1979.0
+Sippola Hirvelä,108526,60.8,27.0,1942,1942.0
+Sippola Kaipiainen,106055,60.9,27.1,1942,1947.0
+Sippola Kaipiaisen asema,106526,60.9,27.1,1894,1895.0
+Sippola Savero,105734,60.8,27.0,1942,1951.0
+Sippola Sippolankylä,106020,60.8,27.0,1942,1950.0
+Sippola Viiala Kuusisto,105617,60.8,26.8,1939,1954.0
+Sippola Viiala Lepistö,105923,60.8,26.9,1942,1966.0
+Siuntio Bollstad,106082,60.2,24.2,1922,1945.0
+Siuntio Böle,106076,60.1,24.3,1942,1945.0
+Siuntio Fall Söderkulla,100990,60.1,24.2,1976,1997.0
+Siuntio Sjundby,105302,60.1,24.3,1995,
+Siuntio kk,100983,60.2,24.2,1971,1972.0
+Siuntio kk,100988,60.2,24.2,1972,1985.0
+Snappertuna,105438,60.0,23.6,1942,1949.0
+Soanlahti Sammalvaara,106168,62.2,30.9,1930,1939.0
+Sodankylä Heikinheimo-masto,101942,67.4,26.6,2000,
+Sodankylä Korvanen,107562,68.0,27.8,1949,1952.0
+Sodankylä Lisma-Aapa,101934,67.3,26.6,1970,1998.0
+Sodankylä Lisma-Aapa Juppura,101938,67.3,26.5,1967,1996.0
+Sodankylä Lisma-Aapa kansakoulu,101937,67.3,26.5,1961,1981.0
+Sodankylä Lokka,102000,67.8,27.7,1958,
+Sodankylä Luosto,101939,67.1,26.9,2000,
+Sodankylä Madetkoski,101997,67.8,26.8,1949,1980.0
+Sodankylä Madetkoski,101998,67.9,26.8,1981,2008.0
+Sodankylä Mutenia,106461,68.0,27.4,1909,1915.0
+Sodankylä Raudanjoki,101936,67.0,26.4,1969,1987.0
+Sodankylä Raudanjoki,101943,67.0,26.3,1949,1963.0
+Sodankylä Tähtelä,101932,67.4,26.6,1891,
+Sodankylä Uimaniemi,106616,67.2,26.2,1941,1942.0
+Sodankylä Unari,107602,67.2,25.7,1947,1947.0
+Sodankylä Vuotso,102001,68.1,27.2,1958,
+Sodankylä Vuotso virastotalo,102003,68.1,27.1,1934,2003.0
+Sodankylä kk,107572,67.4,26.6,1953,1955.0
+Soini Kirkonkylä,106217,62.9,24.2,1942,1946.0
+Soini Kivijärvi,105886,62.8,24.4,1942,1950.0
+Soini Laasala,108512,62.9,24.1,1931,1941.0
+Somerniemi Keltiäinen,106066,60.6,23.8,1942,1949.0
+Somero Hirsjärvi,101119,60.6,23.7,1984,1997.0
+Somero Joensuu,101109,60.6,23.5,1908,2004.0
+Somero Långsjö,106548,60.7,23.3,1912,1919.0
+Somero Salkola,101128,60.6,23.8,2010,
+Somero Suojoki,101107,60.5,23.7,1968,2008.0
+Sonkajärvi Aittokoski,101740,63.7,27.4,1995,2008.0
+Sonkajärvi Aittokoski,101738,63.7,27.4,1987,1989.0
+Sonkajärvi Jyrkkä,101732,63.8,27.8,1968,2002.0
+Sonkajärvi Kirkonkylä,106004,63.7,27.5,1922,1944.0
+Sonkajärvi Rutakko,101728,63.7,27.5,1937,1986.0
+Sonkajärvi Sonkajärvi,106401,60.7,27.4,1922,1935.0
+Sonkajärvi Sukeva,101733,63.9,27.4,1969,2005.0
+Sonkajärvi kk,101729,63.7,27.4,1956,1995.0
+Sortavala Kuokkaniemi,106079,61.7,30.4,1942,1945.0
+Sortavala Lahdenkylä,106306,61.7,30.7,1942,1943.0
+Sotkamo Kalliojärvi,106472,64.2,28.3,1933,1941.0
+Sotkamo Kalmomäki,106473,63.9,28.1,1915,1932.0
+Sotkamo Kirkonkylä,105821,64.1,28.4,1942,1944.0
+Sotkamo Kuninkaanniemi,106471,64.1,28.6,1933,1948.0
+Sotkamo Kuolaniemi,101756,64.1,28.3,1989,
+Sotkamo Laakajärvi,101758,63.8,28.2,2003,2005.0
+Sotkamo Nuas,101759,64.3,28.1,1934,1966.0
+Sotkamo Parkua,101737,64.1,27.9,1980,1996.0
+Sotkamo Saviaho,101745,64.0,28.4,1942,2016.0
+Sotkamo Siikaniemi,106080,64.1,28.8,1922,1933.0
+Sotkamo Tipasoja Saukko,101755,63.9,28.7,1978,1998.0
+Sotkamo Tuhkakylä,107113,64.0,28.1,2019,
+Sotkamo Vihtamojärvi,101747,64.2,28.3,1933,2008.0
+Sotkamo Vuokatti,107036,64.1,28.3,1970,1994.0
+Sotkamo Ylisotkamo,101746,64.1,28.5,1933,1993.0
+Sotkamo kirkonkylä,106524,64.1,28.5,1909,1920.0
+Suistamo Leppäsyrjä,105927,61.9,31.3,1933,1937.0
+Suistamo Suistamonkylä,105491,61.9,31.1,1942,1945.0
+Sulkava Halttula,101425,61.9,28.3,1933,2025.0
+Sulkava Iitlahti,106604,61.8,28.5,1937,1947.0
+Sulkava Iitlahti,105506,61.8,28.5,1935,1937.0
+Sulkava Kaipola,101424,61.8,28.4,1947,2008.0
+Sulkava Lohilahti,106605,61.6,28.7,1937,1948.0
+Sulkava Tiittala,106545,61.8,28.3,1903,1903.0
+Sulkava kirkonkylä,106546,61.8,28.3,1907,1913.0
+Sulva Munsmo,106600,63.0,21.6,1933,1939.0
+Sulva Sundom,106598,63.0,21.6,1933,1936.0
+Sulva Söderfjärden,106599,63.0,21.6,1933,1939.0
+Sulva kirkonkylä,106601,63.0,21.6,1936,1937.0
+Sumiainen Saarikas,105941,62.6,26.0,1923,1966.0
+Sund Tranvik,105751,60.2,20.1,1942,1966.0
+Suodenniemi,106389,61.6,22.8,1933,1945.0
+Suojärvi,106322,62.2,32.4,1926,1927.0
+Suojärvi Ignoila,105818,61.9,32.6,1931,1940.0
+Suojärvi Kaitajärvi,105877,62.3,32.6,1931,1940.0
+Suojärvi Kivijärvi,106099,62.2,32.0,1936,1939.0
+Suojärvi Korpijärvi,105609,61.9,31.9,1931,1940.0
+Suojärvi Leppäniemi,106371,62.2,32.5,1931,1939.0
+Suojärvi Suvilahti,105727,62.1,32.4,1931,1940.0
+Suojärvi Varpakylä,105698,62.3,32.4,1942,1944.0
+Suojärvi Warpakylä,108241,62.1,32.4,1901,1913.0
+Suolahti,104327,62.6,25.9,1986,2003.0
+Suomenlahti aaltopoiju,134221,60.0,25.2,1990,
+Suomenniemi Kirkonkylä,106097,61.3,27.5,1945,1948.0
+Suomenniemi Kirkonkylä,105800,61.3,27.4,1950,1958.0
+Suomenniemi Luotolahti,101236,61.3,27.6,1908,1965.0
+Suomenniemi Punkankylä,101230,61.4,27.5,1948,1995.0
+Suomenniemi Saramäki,106359,61.4,27.4,1926,1933.0
+Suomusjärvi Arpalahti,105527,60.3,23.7,1922,1941.0
+Suomusjärvi Laperla,106286,60.4,23.6,1942,1943.0
+Suomussalmi Aittokoski,101821,64.8,28.8,1968,1976.0
+Suomussalmi Alanäljänkä,106024,65.1,28.4,1942,1948.0
+Suomussalmi Alavuokki,101838,64.9,29.5,1968,1978.0
+Suomussalmi Alavuokki Raatteen vartio,106516,64.8,29.7,1938,1939.0
+Suomussalmi Haapovaara,101837,65.3,29.0,1968,2013.0
+Suomussalmi Hossa,105952,65.5,29.6,1934,1938.0
+Suomussalmi Hulkonniemi,101816,64.9,28.9,1960,1970.0
+Suomussalmi Juntusranta,105584,65.2,29.5,1934,1940.0
+Suomussalmi Kiannanniemi,106554,65.2,29.1,1909,1943.0
+Suomussalmi Kuivajärvi,104014,64.6,30.1,1999,2007.0
+Suomussalmi Pesiö,101826,64.9,28.7,1981,
+Suomussalmi Pesiö,106338,65.0,28.6,1942,1944.0
+Suomussalmi Piispajärvi,106515,65.3,29.1,1926,1939.0
+Suomussalmi Piispajärvi Selkoskylä,101834,65.4,29.2,1967,2008.0
+Suomussalmi Raate,105706,64.8,29.7,1935,1938.0
+Suomussalmi Ruhtinaansalmi Hossan vartio,106487,65.5,29.6,1938,1939.0
+Suomussalmi Ruhtinaansalmi Kylmäjärvi,106553,65.2,29.5,1908,1909.0
+Suomussalmi Ruhtinansalmi,101836,65.2,29.5,1968,1996.0
+Suomussalmi Saarivaara,106513,64.7,29.2,1934,1939.0
+Suomussalmi Ylinäljänkä,106514,65.2,28.4,1938,1944.0
+Suomussalmi Ylivuokki,101833,64.7,29.7,1943,1995.0
+Suomussalmi Ämmänsaari,101824,64.9,28.9,1976,2008.0
+Suonenjoki,105849,62.6,27.1,1924,1926.0
+Suonenjoki,105650,62.6,27.2,1942,1962.0
+Suonenjoki Iisvesi,101578,62.7,27.0,1978,
+Suonenjoki Iisvesi,101576,62.7,27.0,1968,1978.0
+Suonenjoki Jauhomäki,106251,62.6,27.1,1936,1937.0
+Suonenjoki Lempyy,105957,62.7,27.4,1938,1942.0
+Suonenjoki Sairaalakatu,106425,62.6,27.1,2016,2017.0
+Suonenjoki Sydänmaa,105502,62.7,27.3,1928,1950.0
+Suonenjoki Viippero,106617,62.5,27.0,1937,1938.0
+Suonenjoki kpla,101574,62.6,27.2,1942,1976.0
+Sysmä Joutsjärvi,101342,61.5,25.8,1947,
+Sysmä Kirkonkylä,106326,61.5,25.7,1937,1938.0
+Sysmä Onkiniemi,105606,61.4,26.0,1942,1953.0
+Sysmä Saari,106096,61.5,25.5,1942,1946.0
+Sysmä Suurkylä,105944,61.5,25.7,1942,1947.0
+Sysmä Taipale,105501,61.6,25.8,1923,1931.0
+Sysmä Valittula,101356,61.5,25.9,1971,1972.0
+Säkkijärvi Jokikylä,105931,60.6,28.1,1936,1938.0
+Säkkijärvi Muhulahti,105716,60.6,28.3,1939,1940.0
+Säkylä Huovinrinne,101095,61.0,22.5,1975,1980.0
+Säkylä Iso-Säkylä,107571,61.1,22.3,1955,1966.0
+Säkylä Isokylä,106121,61.1,22.3,1942,1944.0
+Säkylä Pyhäjoki,101091,61.0,22.4,1971,1975.0
+Säkylä Sydänmaa,105730,61.0,22.5,1923,1965.0
+Särkisalo Hakkala,106536,60.1,23.0,1911,1951.0
+Säräisniemi,106380,64.5,26.6,1922,1924.0
+Säräisniemi Kirkonkylä,105756,64.5,26.7,1934,1944.0
+Säräisniemi Oterma,105492,64.7,27.1,1938,1954.0
+Säräisniemi Pelso Lintukumpu,105535,64.5,26.5,1943,1950.0
+Säräisniemi Pelso Pallonperä,105991,64.5,26.5,1943,1948.0
+Säräisniemi Veneheitto,106323,64.4,26.6,1930,1932.0
+Säyneinen Viitaniemi,105943,63.1,28.5,1923,1951.0
+Sääksmäki Ritvala,105825,61.2,24.2,1942,1945.0
+Sääksmäki Terissaari,106073,61.2,24.1,1924,1925.0
+Sääksmäki pappila,106583,61.2,24.1,1924,1925.0
+Sääminki Juvola,106106,62.1,28.8,1942,1945.0
+Sääminki Kallislahti,105593,61.9,28.6,1942,1966.0
+Sääminki Laitaatsilta,106198,61.9,28.8,1927,1936.0
+Sääminki Laukansaari,105569,61.8,28.9,1942,1966.0
+Sääminki Likaistenlahti,106278,61.6,29.0,1929,1934.0
+Sääminki Saukonsaari,105542,61.7,29.0,1942,1958.0
+Söderskär majakka,104657,60.1,25.4,1866,1936.0
+Taipalsaari Kirkonkylä,105870,61.2,28.0,1929,1947.0
+Taipalsaari Kyläniemi,101245,61.3,28.2,1980,2011.0
+Taipalsaari Kylänniemi,105533,61.3,28.2,1942,1963.0
+Taipalsaari Reinikkala,106154,61.2,28.0,1945,1946.0
+Taivalkoski,106392,65.7,28.4,1933,1934.0
+Taivalkoski Inkee,101882,65.7,28.6,1968,2024.0
+Taivalkoski Jokijärvi,105761,65.5,28.8,1939,1944.0
+Taivalkoski Jokikylä,106603,65.8,28.5,1932,1944.0
+Taivalkoski Loukusa,107570,65.7,27.9,1948,1952.0
+Taivalkoski Mustavaara,101884,65.8,28.0,1975,1984.0
+Taivalkoski Taivalkoskenkylä,106148,65.6,28.2,1942,1949.0
+Taivalkoski kirkonkylä,101885,65.6,28.2,2002,
+Taivalkoski kirkonkylä,106602,65.6,28.3,1909,1927.0
+Taivalkoski kk,101879,65.6,28.2,1948,2003.0
+Taivassalo Karhula,105717,60.6,21.6,1942,1946.0
+Taivassalo Wiianen,106572,60.6,21.6,1911,1912.0
+Tammela Forssa,106561,60.8,23.6,1894,1898.0
+Tammela Kojo,106494,60.9,23.8,1894,1902.0
+Tammela Mustiala,101106,60.8,23.8,1932,1989.0
+Tammela Porras,101126,60.7,23.8,1900,1965.0
+Tammela Ruokojoki,106077,60.8,23.8,1942,1952.0
+Tammela Teuro,107561,60.8,23.9,1929,1931.0
+Tammela Torajärvi,105519,60.9,23.9,1942,1954.0
+Tammisaari Bromarv Vättlax,100937,59.9,22.9,1923,2008.0
+Tammisaari Tenhola,100957,60.1,23.3,1966,2000.0
+Tammisaari Österby,105937,60.0,23.4,1942,1958.0
+Tampere Epila 2,103096,61.5,23.7,2009,
+Tampere Haga,106184,61.5,23.7,1938,1941.0
+Tampere Hatanpää,101123,61.5,23.8,1992,2006.0
+Tampere Härmälä,101105,61.5,23.7,1944,1999.0
+Tampere Härmälä,101124,61.5,23.7,1948,
+Tampere Kaleva,103097,61.5,23.8,2009,
+Tampere Koivistonkylä,101117,61.5,23.8,1969,1976.0
+Tampere Koskikatu,104001,61.5,23.8,2000,2011.0
+"Tampere Lielahti, Isoniemenkatu",104283,61.5,23.7,1992,2005.0
+Tampere Linja-autoasema,103098,61.5,23.8,2008,
+Tampere Linnainmaa,104003,61.5,23.9,2001,2004.0
+Tampere Lintulampi,104034,61.5,23.7,2005,2006.0
+Tampere Messukylä,105919,61.5,23.8,1945,1966.0
+Tampere Messukylä,104297,61.5,23.8,1993,1996.0
+Tampere Niemi,104040,61.5,23.7,2006,2009.0
+Tampere Näsilinna,107566,61.5,23.8,1919,1924.0
+Tampere Papinkuja,107567,61.5,23.8,1924,1939.0
+Tampere Pirkankatu,103099,61.5,23.7,2003,
+Tampere Raatihuone,104285,61.5,23.8,1992,2003.0
+Tampere Rautaharkko,107568,61.5,23.8,1939,1948.0
+Tampere Santalahti,104107,61.5,23.7,2006,2009.0
+Tampere Siilinkari,101311,61.5,23.8,1989,
+Tampere Veisu,104027,61.5,23.8,2004,2006.0
+Tampere kpki,101307,61.5,23.7,1883,1970.0
+"Tampere, keskustori",104228,61.5,23.8,1981,2000.0
+Tankar/Öja,101654,64.0,22.8,1889,1977.0
+Tarvasjoki Eura,101069,60.6,22.8,1917,1986.0
+Tarvasjoki Liedonperä,101090,60.6,22.6,1971,2005.0
+Teerijärvi Kirkonkylä,105762,63.6,23.5,1942,1946.0
+Teisko Kovero,105936,61.7,23.9,1946,1947.0
+Teisko Saarlahti,105656,61.8,23.9,1930,1958.0
+Teisko Uskali,106247,61.6,23.6,1942,1946.0
+Temmes,105611,64.7,25.6,1922,1934.0
+Tenhola Bergby,106036,60.1,23.2,1951,1966.0
+Tenhola Harparskog,105517,59.9,23.3,1957,1961.0
+Tenhola Högböle,105724,60.0,23.2,1935,1961.0
+Terijoki Kuokkala,106324,60.2,29.9,1931,1936.0
+Terijoki Puhtula,106008,60.3,29.7,1943,1945.0
+Tervo Ruokolahti,105744,62.9,26.9,1945,1956.0
+Tervola Koivu,106489,66.2,23.5,1939,1942.0
+Tervola Kätkävaara,101848,66.2,24.8,1993,2002.0
+Tervola Loue,107201,66.2,25.0,2020,
+Tervola Runkaus,104641,59.4,25.5,1924,1962.0
+Teuva Kauppilankylä,101262,62.5,21.8,1960,
+Teuva kk,101261,62.5,21.7,1909,1970.0
+Tikkurila Jokiniemi,106521,60.3,25.1,1910,1938.0
+Tohmajärvi Kemie,101459,62.2,30.3,1925,
+Tohmajärvi Kemien suoviljelyskoeasema,106575,62.2,30.7,1915,1925.0
+Tohmajärvi Onkamo,106405,62.4,30.1,1942,1943.0
+Toholampi Alakylä,105484,63.9,24.2,1924,1935.0
+Toholampi Kaattari,105713,63.8,24.2,1942,1944.0
+Toholampi Laitala,101689,63.8,24.2,1988,
+Toijala Pätsiniemi,105887,61.3,23.9,1946,1954.0
+Toijala Satama,101114,61.2,23.9,1957,1998.0
+Toivakka kk,101386,62.1,26.1,1916,1996.0
+Tornio Aapajärvi,101850,66.1,24.1,2002,2017.0
+Tornio Kaakkuri,101851,65.9,24.2,2008,
+Tornio Keskusta,107142,65.8,24.1,2019,
+Tornio Könölä,101844,66.0,24.5,1971,1993.0
+Tornio Liakka,101847,65.9,24.3,1992,2008.0
+Tornio Näätsaari,107141,65.8,24.2,2019,
+Tornio Pudas,104201,65.8,24.2,1989,1993.0
+Tornio Röyttä Koivuluoto,669461,65.8,24.2,1918,
+Tottijärvi Pohjanloukko,105804,61.4,23.4,1937,1947.0
+Turku Aninkaistenkatu,104287,60.5,22.3,1991,2002.0
+Turku Aninkaistensilta,104363,60.5,22.3,1997,2004.0
+Turku Artukainen,100949,60.5,22.2,2003,
+Turku Artukainen lentoasema,107556,60.5,22.2,1937,1955.0
+Turku Hirvensalo,105824,60.4,22.2,1944,1966.0
+Turku Hämeenkatu,104307,60.5,22.3,1994,1995.0
+Turku Kaarninko,100940,60.4,22.3,1952,1996.0
+Turku Kakskerta,100663,60.3,22.2,2009,
+Turku Kauppatori,100862,60.5,22.3,1981,2018.0
+Turku Kauppatori 2,107569,60.5,22.3,2022,
+Turku Kauppatori väliaikainen,106797,60.5,22.3,2018,
+Turku Korppolaismäki,104323,60.4,22.2,1995,1995.0
+Turku Kupittaa,100948,60.5,22.3,1989,2003.0
+Turku Oriketo,100842,60.5,22.3,2008,2016.0
+Turku Puistokatu,104324,60.4,22.3,1996,1997.0
+Turku Rajakari,100947,60.4,22.1,1991,
+Turku Ruissalo,100941,60.4,22.2,1971,1990.0
+Turku Ruissalo,103935,60.4,22.1,2015,
+Turku Ruissalo Kallanpää,104226,60.4,22.1,1989,1998.0
+Turku Ruissalo Saaronniemi,134225,60.4,22.1,1922,
+Turku Ruissalo Saarontie,100845,60.4,22.1,1999,
+Turku Uudenmaantie,104336,60.4,22.3,1998,1999.0
+Turku Varissuo,104325,60.4,22.4,1995,1996.0
+Turku kaupunki,107555,60.4,22.3,1873,1937.0
+Turku lentoasema,101065,60.5,22.3,1955,
+Turtola Alpasjärvi,105567,66.6,24.2,1936,1960.0
+Turtola Matinlompolo,106607,66.8,24.3,1936,1941.0
+Turtola Pello,106132,66.8,24.0,1942,1945.0
+Tuulos Sydänmaa,105839,61.1,24.9,1942,1945.0
+Tuulos Teuro,101144,61.1,24.8,1946,2008.0
+Tuusniemi,106274,62.9,28.5,1939,1966.0
+Tuusniemi Kosula,106218,62.7,28.5,1926,1954.0
+Tuusula,106003,60.4,25.0,1942,1943.0
+Tuusula (Järvenpääntie),104110,60.4,25.0,2009,2010.0
+Tuusula Hyrylä,101015,60.4,25.0,1946,1992.0
+Tuusula Ruotsinkylä,101013,60.4,25.0,1925,1999.0
+Tuusula Ruotsinkylä Lehtola,100985,60.4,25.0,1968,1982.0
+Tuusula Vaunukangas,107280,60.4,25.0,2020,2021.0
+Tyrnävä Leppioja,101793,64.8,25.6,1990,2005.0
+Tyrvää,106378,61.3,22.8,1926,1927.0
+Tyrvää Sammaljoki,106209,61.2,23.1,1942,1943.0
+Tyrvää Varila,106236,61.3,22.9,1942,1944.0
+Töysä Tuuri,105684,62.6,23.8,1922,1966.0
+Töysä kk,108511,62.6,23.8,1922,1923.0
+Ullava Kirkonkylä Videnoja,106178,63.7,23.9,1942,1955.0
+Ullava Rahkonen,105882,63.6,24.0,1937,1952.0
+Urjala Huhdinkylä,105513,61.1,23.6,1922,1935.0
+Urjala Laukeela,106157,61.1,23.5,1943,1946.0
+Urjala Matku,106493,61.0,23.5,1894,1896.0
+Urjala Uusi-Salmi,105448,61.1,23.7,1950,1966.0
+Uskela Hakostaro,106179,60.4,23.1,1928,1934.0
+Uskela Isokylä,105440,60.4,23.1,1928,1966.0
+Uskela Salonkylä,105872,60.4,23.1,1952,1966.0
+Utajärvi Korkiakangas,101872,64.8,26.3,1997,
+Utajärvi Naamankylä,105975,64.7,26.8,1939,1954.0
+Utajärvi Sariniemi,105454,64.8,26.4,1942,1943.0
+Utajärvi Sotkajärvi,103929,64.8,26.3,1909,1916.0
+Utajärvi Särkijärvi,101809,64.9,27.3,1916,
+Utajärvi Utajärvenkylä,106021,64.8,26.4,1945,1959.0
+Utajärvi Vaala,106406,64.6,26.8,1945,1946.0
+Utajärvi Vaala,103930,64.6,26.8,1894,1930.0
+Utsjoki Karigasniemi,102025,69.4,25.8,2001,2008.0
+Utsjoki Karigasniemi,102022,69.4,25.8,1953,2001.0
+Utsjoki Kevo,102035,69.8,27.0,1961,
+Utsjoki Kevo,102045,69.8,27.0,1999,2000.0
+Utsjoki Kevo Kevojärvi,126737,69.8,27.0,2010,
+Utsjoki Leppälä,102040,69.7,27.1,1969,2016.0
+Utsjoki Nuorgam,102036,70.1,27.9,1929,
+Utsjoki Outakoski,102023,69.6,26.0,1909,2009.0
+Utö Svartbådarna,108126,59.7,21.4,2024,
+Utö majakka,106512,59.8,21.4,1908,1910.0
+Uukuniemi Latvasyrjä,105954,61.8,30.4,1942,1943.0
+Uukuniemi Ännikänniemi,108509,61.8,30.2,1939,1939.0
+Uurainen Höytiä,105669,62.4,25.3,1945,1966.0
+Uurainen Kirkonkylä,105572,62.5,25.4,1923,1948.0
+Uurainen Kotaperä,105828,62.4,25.2,1942,1944.0
+Uusikaarlepyy,106262,63.5,22.5,1942,1943.0
+Uusikaarlepyy Jepua Jungar,101501,63.4,22.6,1957,2008.0
+Uusikaarlepyy keskusta,101657,63.5,22.5,1957,1993.0
+Uusikaupunki,106103,60.8,21.4,1942,1945.0
+Uusikaupunki Itätulli,101049,60.8,21.4,1908,
+Uusikaupunki Korsaari,101051,60.8,21.2,1948,2008.0
+Uusikaupunki Vekara,106631,60.9,21.0,2017,
+Uusikirkko Jukkola,105574,60.2,29.2,1931,1940.0
+Uusikirkko Kanneljärvi,106506,60.4,29.4,1907,1920.0
+Uusikirkko Kirkkojärvi,106223,60.3,29.3,1942,1945.0
+Vaajakoski Leppävesi,101365,62.2,26.0,1997,1999.0
+Vaala Jaalanka,101807,64.6,27.2,1926,1989.0
+Vaala Jylhämä,101801,64.6,26.8,1936,2001.0
+Vaala Manamansalo,101736,64.4,27.1,1976,2008.0
+Vaala Manamansalo,101735,64.4,27.2,1968,1974.0
+Vaala Oterma,106086,64.7,27.1,1953,1964.0
+Vaala Pelso,101800,64.5,26.4,1943,
+Vaala Pelso Hallakoeasema,105446,64.5,26.5,1961,1966.0
+Vaala Pelso Puutteenperä,134522,64.5,26.5,2011,2014.0
+Vaasa Hietalahti,101465,63.1,21.6,1882,1979.0
+Vaasa Klemettilä,101485,63.1,21.6,2010,
+Vaasa Palosaari,101480,63.1,21.6,1989,2001.0
+Vaasa Rönnbuskören,100671,63.1,21.5,2014,
+Vaasa Vaskiluoto,134223,63.1,21.6,1922,
+Vaasa Vesitorni,103103,63.1,21.6,2006,
+Vaasa keskusta Koulukatu,101482,63.1,21.6,2001,2011.0
+Vaasa keskusta Vaasanpuistikko,103104,63.1,21.6,2001,
+Vaasa lentoasema,101462,63.1,21.8,1946,
+Vaasan Sähkö,104260,63.1,21.6,1992,2005.0
+Vahviala pappila,105908,60.8,28.4,1925,1936.0
+Valkeakoski Hiekkatekonurmi,103137,61.3,24.0,1998,2015.0
+Valkeakoski Myttäälä,101145,61.3,24.0,1954,1986.0
+Valkeakoski Roukko,104013,61.3,24.0,2001,2002.0
+"Valkeakoski Terveyskeskus, linja 2",104276,61.3,24.0,1990,2005.0
+Valkeakoski Valkeakosken terveyskeskus,103138,61.3,24.0,1980,2015.0
+Valkeakoski Vanhakylä,105940,61.3,24.0,1943,1966.0
+Valkeala Hillosensalmi,105590,61.2,26.8,1935,1966.0
+Valkeala Jokela,106379,60.9,26.7,1936,1937.0
+Valkeala Kouvola,101199,60.8,26.7,1961,1989.0
+Valkeala Kouvolankylä,101212,60.9,26.8,1961,2009.0
+Valkeala Saarento,101217,60.9,26.7,1907,1966.0
+Valkeala Selänpää,101218,61.1,26.8,1900,1966.0
+Valkeala Selänpää,105628,61.1,26.7,1941,1966.0
+Valkeala Selänpää Verla,101213,61.1,26.6,1951,1968.0
+Valkeala Uro,101214,61.0,26.8,1993,1997.0
+Valkjärvi,106231,60.6,30.0,1923,1930.0
+Valtimo Elomäki,101749,63.8,28.6,1937,1996.0
+Valtimo Elomäki,105785,63.8,28.6,1937,1946.0
+Valtimo Haapakylä,106279,63.7,28.8,1942,1944.0
+Valtimo Koppelo,101754,63.8,28.6,1978,1998.0
+Vammala,105823,61.4,22.9,1942,1947.0
+Vammala Tyrvää Stormi,101127,61.3,23.1,1900,1965.0
+Vampula Sallila,105543,61.0,22.7,1942,1947.0
+Vantaa Askisto,104102,60.3,24.8,2003,2003.0
+Vantaa Hakunila,103996,60.3,25.1,1997,1998.0
+Vantaa Hakunila2,104070,60.3,25.1,2011,2012.0
+Vantaa Helsingin pitäjän kk,104103,60.3,25.0,2004,2004.0
+Vantaa Helsinki-Vantaan lentoasema,100968,60.3,25.0,1952,
+Vantaa Hiekkaharju,106952,60.3,25.0,2018,2019.0
+Vantaa Hämeenlinnanväylä,104083,60.3,24.9,2015,
+Vantaa Itä-Hakkila,104056,60.3,25.1,2008,2019.0
+Vantaa Jätevoimala,104085,60.3,25.1,2014,
+Vantaa Kaivoksela,101001,60.3,24.9,1994,2021.0
+Vantaa Kehä III Varisto,104076,60.3,24.8,2013,2021.0
+Vantaa Kehä III Viinikkala,108157,60.3,24.9,2025,
+Vantaa Kivistö,104036,60.3,24.8,2006,2006.0
+Vantaa Koivuhaka,104051,60.3,25.0,2009,2009.0
+Vantaa Korso,104011,60.3,25.1,2000,2000.0
+Vantaa Korso koelaitos,107606,60.4,25.1,1909,1916.0
+Vantaa Lentoasema,104048,60.3,25.0,2006,2022.0
+Vantaa Martinlaakso,104242,60.3,24.8,1987,1992.0
+Vantaa Myyrmäki,103990,60.3,24.8,1999,1999.0
+Vantaa Myyrmäki2,104063,60.3,24.9,2010,2010.0
+Vantaa Päiväkumpu,104066,60.3,25.1,2010,
+Vantaa Rekola,106423,60.3,25.1,2016,2018.0
+Vantaa Rekola etelä,105417,60.3,25.3,2017,2018.0
+Vantaa Ruskeasanta,104021,60.3,25.0,2002,2002.0
+Vantaa Ruskeasanta 2,104080,60.3,25.0,2014,2022.0
+Vantaa Sotunki,104341,60.3,25.1,1995,1995.0
+Vantaa Tammisto 1,104342,60.3,25.0,1996,1996.0
+Vantaa Tammisto 2,104033,60.3,25.0,2005,2005.0
+Vantaa Tikkurila,101012,60.3,25.1,1909,1979.0
+Vantaa Tikkurila 2,104254,60.3,25.0,1989,2013.0
+Vantaa Tikkurila Neilikkatie,100763,60.3,25.0,1996,
+Vantaa Tikkurila Talvikkitie,106951,60.3,25.0,2019,
+"Vantaa Tikkurila, Asematie",104359,60.3,25.0,1993,1995.0
+Vantaa Ylästö,107281,60.3,24.9,2020,2021.0
+Varkaus Kommila,107382,62.3,27.9,2021,
+Varkaus Kommila terveyskeskus,107063,62.3,27.9,2019,2022.0
+Varkaus Kosulanniemi,101421,62.3,27.9,2007,
+Varkaus Kosulanniemi Rantalankatu,106417,62.3,27.9,2016,
+Varkaus Käpykangas,101400,62.3,27.8,1925,2008.0
+Varkaus Psaari,103986,62.3,27.9,1999,2003.0
+Varkaus Psaari 2,103100,62.3,27.9,2003,
+Varkaus Pääterveysasema,103101,62.3,27.9,1991,2019.0
+Varkaus Taulumäki (toripaviljonki),103102,62.3,27.9,2001,
+Varkaus Vesilaitos,104191,62.3,27.9,1992,1993.0
+Varkaus kaupungintalo,104188,62.3,27.9,1991,
+Varpaisjärvi Kärsämäki,101600,63.4,28.0,1968,2008.0
+Varpaisjärvi Pitkälänmäki,101575,63.4,27.6,1932,2006.0
+Varpaisjärvi Sutela,105459,63.4,27.7,1942,1966.0
+Vehkalahti Turkia,105645,60.7,27.1,1942,1962.0
+Vehmaa Ennyinen,105499,60.7,21.8,1930,1966.0
+Vehmaa Kiikoinen,105649,60.7,21.7,1930,1966.0
+Vehmaa Kirnuvuori,106587,60.7,21.7,1933,1938.0
+Vehmaa Korvenkylä,105997,60.7,21.7,1930,1938.0
+Vehmaa Saarikkala,105641,60.7,21.8,1930,1966.0
+Vehmaa Tanila,106354,60.7,21.7,1930,1932.0
+Vehmaa Tuomoistenkylä,105714,60.7,21.8,1929,1966.0
+Vehmaa Uhlunkylä,106362,60.7,21.8,1935,1938.0
+Vehmaa Vihtjärvi,106211,60.7,21.8,1930,1931.0
+Vehmaa Vinkkilä,106366,60.7,21.7,1930,1936.0
+Vehmaa Vinkkilä Reinilä,106586,60.7,21.7,1929,1941.0
+Vehmaa Vinkkilä Saarikko,105743,60.7,21.7,1930,1934.0
+Vehmaa Ylikylä,105757,60.7,21.7,1930,1966.0
+Vehmaa Ylikylä,106200,60.7,21.7,1937,1938.0
+Vehmaa kirkonkylä,106585,60.7,21.7,1929,1944.0
+Vehmersalmi,105695,62.8,28.1,1924,1934.0
+Vehmersalmi Puutosmäki,105510,62.7,27.9,1936,1959.0
+Vehmersalmi Ritoniemi Mökönpel,105913,62.9,28.0,1935,1937.0
+Vehmersalmi Ritoniemi Rautahar,105453,62.8,27.9,1936,1944.0
+Vehmersalmi Ritoniemi Sallilan,105531,62.8,28.0,1936,1944.0
+Vehmersalmi Räsälä,105479,62.7,27.9,1936,1949.0
+Vesanto Ilmola,106535,62.9,26.6,1908,1914.0
+Vesanto kirkonkylä,101555,62.9,26.4,1914,
+Vesilahti Halkivaha,105934,61.2,23.3,1935,1950.0
+Vesilahti Onkemäki,105536,61.3,23.6,1942,1966.0
+Veteli Klemola,106186,63.5,23.8,1922,1931.0
+Veteli Pappila,108508,63.5,23.8,1922,1922.0
+Veteli Pulkkinen,105619,63.4,24.0,1942,1962.0
+Veteli Tunkkari,105792,63.5,23.8,1941,1955.0
+Vieremä Kaarakkala,101726,63.8,27.2,1937,
+Vieremä Tuliniemi,108507,63.7,27.1,1944,1945.0
+Vieremä Valkeiskylä,105678,63.7,27.1,1942,1946.0
+Vihanti Alpua,106142,64.4,25.3,1942,1946.0
+Vihanti Korvenkylä,106248,64.4,25.0,1937,1944.0
+Vihanti Ristonaho,101704,64.4,25.1,1955,1978.0
+Vihti Hiiskula,101135,60.5,24.5,1924,
+Vihti Kotkaniemi,100980,60.4,24.4,1965,1983.0
+Vihti Maasoja,100976,60.4,24.4,1938,
+Vihti Nummela,107028,60.3,24.3,2018,2019.0
+Vihti Olkkala,106544,60.5,24.4,1903,1920.0
+Vihti Palojärvi,100987,60.3,24.4,1973,1984.0
+Vihti Siippoo,100981,60.4,24.5,1967,2007.0
+Vihti Siippoo Liiri,100989,60.4,24.4,1972,1981.0
+Vihti Suksela,100982,60.4,24.4,1965,1985.0
+Vihti Suontaka,100979,60.4,24.4,1924,2005.0
+Vihti Suontaka,105986,60.4,24.4,1924,1930.0
+Vihti Vanhala,100992,60.4,24.3,1946,2009.0
+Vihti Vanjärvi,106558,60.5,24.2,1920,1946.0
+Vihti Vihtijärvi,105817,60.5,24.6,1923,1947.0
+Vihti Ylimmäinen,107275,60.6,24.5,2021,
+Viipuri Kilpeenjoki,105893,60.9,28.8,1942,1944.0
+Viipurin Msk,105979,60.8,28.9,1922,1930.0
+Viitasaari Haapaniemi,101537,63.1,25.9,1969,
+Viitasaari Huopana,101543,63.1,25.5,1960,2008.0
+Viitasaari Keihärinkoski,106228,63.2,25.6,1937,1940.0
+Viitasaari Kolima,105568,63.3,25.9,1948,1951.0
+Viitasaari Vartiola,101553,63.1,25.9,1900,1965.0
+Viljakkala Ihantola,105998,61.7,23.3,1926,1931.0
+Vilppula Ajostaipale,106085,62.0,24.5,1942,1945.0
+Vilppula Pohjaslahti,101328,62.2,24.0,1942,1993.0
+Vilppula kk,101326,62.0,24.5,1932,2008.0
+Vimpeli Lakeaharju,101518,63.1,23.8,2005,
+Vimpeli kirkonkylä,104625,63.2,23.8,1908,1951.0
+Viro Prangli,101008,59.6,25.0,1993,2001.0
+Virolahti Harju,108036,60.5,27.6,2023,
+Virolahti Kirkonkylä,107144,60.5,27.7,1976,1987.0
+Virolahti Koivuniemi,101231,60.5,27.7,1976,
+Virolahti Koivuniemi Ääpälä,100656,60.5,27.7,2013,2024.0
+Virolahti Nopala,101223,60.6,27.4,1961,2009.0
+Virolahti Pajulahti/siirrettävä,104035,60.6,27.7,2005,2005.0
+Virolahti Ravijoki,101220,60.5,27.5,1894,2008.0
+Virolahti Ravijärvi,101221,60.6,27.5,1965,1993.0
+Virolahti urheilukenttä/siirrettävä,104060,60.6,27.7,2010,2010.0
+Virrat Jäähdyspohja,101303,62.2,23.8,1908,2007.0
+Virrat Killinkoski,101304,62.4,23.9,1915,1972.0
+Virrat Uuranen,101337,62.3,24.0,1900,1965.0
+Virrat Vaskivesi,101301,62.2,23.7,1960,1998.0
+Virrat keskusta,101314,62.2,23.7,1900,1965.0
+Virrat Äijänneva,101310,62.3,23.5,1986,
+Virtasalmi Tikkalanmäki,106348,62.2,27.5,1941,1943.0
+Vuoksenranta Kaskiselkä,106022,60.8,29.5,1933,1938.0
+Vuoksenranta Korpilahti,105777,60.9,29.4,1938,1945.0
+Vuolijoki Kuusiranta,106606,64.2,27.1,1936,1947.0
+Vuolijoki Myllylä,101734,64.2,27.0,1968,1996.0
+Vuolijoki Otanmäki,101730,64.1,27.0,1956,1984.0
+Vuolijoki Saaresmäki,106341,64.1,27.0,1936,1943.0
+Vähäkyrö,106335,63.0,22.1,1924,1932.0
+Vähäkyrö,105692,63.1,22.1,1963,1964.0
+Vähäkyrö Kuuttila,105599,63.0,22.1,1930,1956.0
+Vähäkyrö Ojaniemi,106093,63.1,22.1,1932,1963.0
+Vähäkyrö kk,101497,63.1,22.1,1924,2001.0
+Värtsilä,105905,62.2,30.6,1942,1945.0
+Värtsilä Värtsilä,105675,62.2,30.7,1935,1937.0
+Vöyri Koskenkylä,105701,63.1,22.2,1952,1959.0
+Vöyri Miemois,106045,63.1,22.3,1941,1944.0
+Yli-Ii kk,101792,65.4,25.8,1912,2008.0
+Yli-Ähtävä,106291,63.6,23.0,1924,1966.0
+Ylihärmä,105466,63.1,22.8,1922,1928.0
+Ylihärmä Haapoja,106539,63.1,22.8,1923,1947.0
+Ylihärmä Keskikylä,106361,63.2,22.8,1942,1944.0
+Ylikiiminki Hiltukylä,105981,65.1,26.2,1942,1952.0
+Ylikiiminki Nuoritta,101803,65.1,26.5,1971,2008.0
+Ylikiiminki Vepsä,108503,65.0,26.3,1942,1943.0
+Ylikiiminki kk,108504,65.0,26.2,1944,1944.0
+Ylilieksa Kangaskylä,106149,64.1,24.7,1943,1944.0
+Ylilieksa Ojakylä,106263,64.0,24.4,1941,1944.0
+Ylimarkku Brännback,105646,62.6,21.5,1929,1966.0
+Ylimarkku kk,108502,62.6,21.5,1942,1952.0
+Ylistaro,105879,62.9,22.8,1924,1930.0
+Ylistaro Jääskänjoki,101492,62.9,22.5,1961,2009.0
+Ylistaro Kainasto,105775,62.9,22.6,1942,1945.0
+Ylistaro Kainasto,101495,62.9,22.6,1965,2008.0
+Ylistaro Pelma,101496,62.9,22.5,1967,1979.0
+Ylistaro Varrasjärvi,101494,62.9,22.7,1967,1975.0
+Ylistaro asemanseutu,101493,62.9,22.5,1967,2009.0
+Ylitornio Alkkula,105921,66.3,23.7,1942,1966.0
+Ylitornio Armassaari,105512,66.3,23.7,1935,1945.0
+Ylitornio Meltosjärvi,101919,66.5,24.7,1900,1965.0
+Ylitornio Meltosjärvi,101908,66.5,24.6,1935,
+Ylitornio Meltosjärvi suo,106013,66.5,24.6,1936,1937.0
+Ylitornio Pakisjärvi,105835,66.6,24.3,1961,1966.0
+Ylitornio Portimojärvi,101839,66.4,23.9,1935,2002.0
+Ylitornio Törmäsjärvi,101843,66.4,24.1,1936,2002.0
+Ylivieska,106355,64.0,24.7,1926,1928.0
+Ylivieska Kangas,108501,64.1,24.7,1943,1943.0
+Ylivieska Ojakylä,105451,64.0,24.4,1934,1966.0
+Ylivieska Ojakylä,106432,64.1,24.4,1939,1949.0
+Ylivieska Pylväsjoki,107557,64.1,24.7,1950,1953.0
+Ylivieska lentokenttä,101690,64.1,24.7,2000,
+Ylämaa Lahnajärvi,106087,60.8,28.0,1943,1945.0
+Ylämaa Ylijärvi,101233,60.8,27.9,1991,2000.0
+Ylämaa Ylijärvi,106213,60.8,27.9,1942,1953.0
+Yläne,106161,60.9,22.4,1926,1930.0
+Yläne Kolinummi,101101,60.8,22.3,1930,1968.0
+Yläne Mynäjoen Varsi,101102,60.8,22.3,1933,1965.0
+Yläne Uusikartano,106475,60.8,22.5,1908,1913.0
+Ylöjärvi Kuusisto,106117,61.6,23.6,1942,1945.0
+Ylöjärvi Metsäkylä,101295,61.6,23.5,1955,2015.0
+Ylöjärvi Taivalpohja,101296,61.7,23.6,1946,1978.0
+Ylöjärvi Viljakkala,101308,61.8,23.5,1978,2008.0
+Ypäjä Varsanoja,105758,60.8,23.3,1942,1958.0
+Äetsä Pehula,101088,61.3,22.7,1949,1992.0
+Ähtäri Inha,101520,62.6,24.1,1912,
+Ähtäri Niemiskylä,100657,62.6,24.2,1972,2017.0
+Ähtäri Peränne,105861,62.5,24.0,1941,1946.0
+Ähtäri Peränne Rantamäki,108505,62.5,24.0,1942,1943.0
+Ähtäri Suihko,106207,62.5,24.0,1942,1944.0
+Ähtäri Tuomarniemi,101521,62.6,24.1,1893,1968.0
+Äyräpää Pölläkkälä,106618,60.7,29.5,1942,1944.0
+Äänekoski,105854,62.6,25.6,1942,1962.0
+Äänekoski,105779,62.6,25.7,1922,1934.0
+Äänekoski,104328,62.6,25.7,1982,2003.0
+Äänekoski Hiski,103151,62.6,25.7,2004,2020.0
+Äänekoski Kalaniemi,101541,62.9,25.9,1956,
+Äänekoski Paloasema,107168,62.6,25.7,2020,
+Äänekoski Parantola,106032,62.7,25.5,1941,1944.0
+Äänekoski Rotkola,104364,62.6,25.8,1985,2003.0
+Äänekoski Ruotinkylä,105901,62.6,25.8,1941,1943.0
+Äänekoski Taipale,105676,62.6,25.5,1933,1939.0
+Äänekoski keskusta,101539,62.6,25.7,1956,2008.0
